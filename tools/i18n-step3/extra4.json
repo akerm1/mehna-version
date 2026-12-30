@@ -1,0 +1,19 @@
+{
+  "receiptItemsCount": { "area": "receipt", "fr": "{{count}} articles", "ar": "{{count}} مقال", "key": "receiptItemsCount" },
+  "expenseEntriesCount": { "area": "expenses", "fr": "{{count}} dépense(s)", "ar": "{{count}} مصروف/مصاريف", "key": "expenseEntriesCount" },
+  "expenseFilteredCount": { "area": "expenses", "fr": "{{count}} dépense(s)", "ar": "{{count}} مصروف/مصاريف", "key": "expenseFilteredCount" },
+  "expenseVsLastMonth": { "area": "expenses", "fr": "vs mois dernier", "ar": "مقارنة بالشهر الماضي", "key": "expenseVsLastMonth" },
+  "expenseNoLastMonth": { "area": "expenses", "fr": "Aucune dépense le mois dernier", "ar": "لا توجد مصاريف للشهر الماضي", "key": "expenseNoLastMonth" },
+  "expensePlanned": { "area": "expenses", "fr": "Planifiée", "ar": "مخطّط لها", "key": "expensePlanned" },
+  "expenseRecurShort": { "area": "expenses", "fr": "Récurrente", "ar": "متكرر", "key": "expenseRecurShort" },
+  "expenseNone": { "area": "expenses", "fr": "Aucune dépense", "ar": "لا توجد مصاريف", "key": "expenseNone" },
+  "expenseDayOfMonth": { "area": "expenses", "fr": "Jour {{day}}", "ar": "اليوم {{day}}", "key": "expenseDayOfMonth" },
+  "expenseNoRecurring": { "area": "expenses", "fr": "Aucune dépense récurrente", "ar": "لا توجد مصاريف متكررة", "key": "expenseNoRecurring" },
+  "expenseRecurringPaused": { "area": "expenses", "fr": "En pause", "ar": "متوقف مؤقتاً", "key": "expenseRecurringPaused" },
+  "expenseNextDate": { "area": "expenses", "fr": "Prochaine date", "ar": "التاريخ القادم", "key": "expenseNextDate" },
+  "expenseResumeRecurring": { "area": "expenses", "fr": "Reprendre la récurrence", "ar": "استئناف التكرار", "key": "expenseResumeRecurring" },
+  "expensePauseRecurring": { "area": "expenses", "fr": "Mettre la récurrence en pause", "ar": "إيقاف التكرار مؤقتاً", "key": "expensePauseRecurring" },
+  "expenseRecurringPausedToast": { "area": "expenses", "fr": "Récurrence mise en pause", "ar": "تم إيقاف التكرار مؤقتاً", "key": "expenseRecurringPausedToast" },
+  "expenseRecurringResumedToast": { "area": "expenses", "fr": "Récurrence reprise", "ar": "تم استئناف التكرار", "key": "expenseRecurringResumedToast" },
+  "expenseAllPayments": { "area": "expenses", "fr": "Tous les paiements", "ar": "كل وسائل الدفع", "key": "expenseAllPayments" }
+}

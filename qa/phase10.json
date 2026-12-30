@@ -1,0 +1,1581 @@
+{
+  "version": "2.0",
+  "timestamp": "2026-12-18T13:52:15.698Z",
+  "appName": "Vollar",
+  "summary": {
+    "products": 20,
+    "sales": 9,
+    "customers": 3,
+    "expenses": 0,
+    "suppliers": 0,
+    "purchases": 0,
+    "promotions": 1,
+    "zreports": 1,
+    "categories": 6,
+    "variants": 2,
+    "users": 1,
+    "auditlog": 36,
+    "totalRevenue": 12115
+  },
+  "products": [
+    {
+      "barcode": "BC001",
+      "barcodes": [],
+      "reference": "",
+      "name": "Café 1kg",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 1200,
+      "purchasePrice": 600,
+      "stock": 49,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC002",
+      "barcodes": [],
+      "reference": "",
+      "name": "Café 500g",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 650,
+      "purchasePrice": 325,
+      "stock": -1,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC003",
+      "barcodes": [],
+      "reference": "",
+      "name": "Thé vert",
+      "category": "Boissons",
+      "unit": "pièce",
+      "price": 400,
+      "purchasePrice": 200,
+      "stock": 8,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC004",
+      "barcodes": [],
+      "reference": "",
+      "name": "Eau 1.5L",
+      "category": "Boissons",
+      "unit": "pièce",
+      "price": 150,
+      "purchasePrice": 75,
+      "stock": 97,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC005",
+      "barcodes": [],
+      "reference": "",
+      "name": "Jus orange",
+      "category": "Boissons",
+      "unit": "pièce",
+      "price": 250,
+      "purchasePrice": 125,
+      "stock": 12,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC006",
+      "barcodes": [],
+      "reference": "",
+      "name": "Lait 1L",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 180,
+      "purchasePrice": 90,
+      "stock": -1,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC007",
+      "barcodes": [],
+      "reference": "",
+      "name": "Sucre 1kg",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 350,
+      "purchasePrice": 175,
+      "stock": 40,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC008",
+      "barcodes": [],
+      "reference": "",
+      "name": "Farine 1kg",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 300,
+      "purchasePrice": 150,
+      "stock": 3,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC009",
+      "barcodes": [],
+      "reference": "",
+      "name": "Huile 1L",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 900,
+      "purchasePrice": 450,
+      "stock": 20,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC010",
+      "barcodes": [],
+      "reference": "",
+      "name": "Riz 1kg",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 450,
+      "purchasePrice": 225,
+      "stock": 27,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC011",
+      "barcodes": [],
+      "reference": "",
+      "name": "Pâtes 500g",
+      "category": "Epicerie",
+      "unit": "pièce",
+      "price": 200,
+      "purchasePrice": 100,
+      "stock": 60,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC012",
+      "barcodes": [],
+      "reference": "",
+      "name": "Savon",
+      "category": "Hygiène",
+      "unit": "pièce",
+      "price": 120,
+      "purchasePrice": 60,
+      "stock": 15,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC013",
+      "barcodes": [],
+      "reference": "",
+      "name": "Shampoing",
+      "category": "Hygiène",
+      "unit": "pièce",
+      "price": 550,
+      "purchasePrice": 275,
+      "stock": 9,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC014",
+      "barcodes": [],
+      "reference": "",
+      "name": "Dentifrice",
+      "category": "Hygiène",
+      "unit": "pièce",
+      "price": 300,
+      "purchasePrice": 150,
+      "stock": 25,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC015",
+      "barcodes": [],
+      "reference": "",
+      "name": "Serviettes",
+      "category": "Hygiène",
+      "unit": "pièce",
+      "price": 250,
+      "purchasePrice": 125,
+      "stock": 0,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC016",
+      "barcodes": [],
+      "reference": "",
+      "name": "Cahier A4",
+      "category": "Fournitures",
+      "unit": "pièce",
+      "price": 150,
+      "purchasePrice": 75,
+      "stock": 50,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC017",
+      "barcodes": [],
+      "reference": "",
+      "name": "Stylo bleu",
+      "category": "Fournitures",
+      "unit": "pièce",
+      "price": 60,
+      "purchasePrice": 30,
+      "stock": 200,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC018",
+      "barcodes": [],
+      "reference": "",
+      "name": "Tissu coton",
+      "category": "Tissus",
+      "unit": "mètre",
+      "price": 1000,
+      "purchasePrice": 500,
+      "stock": 10.5,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC019",
+      "barcodes": [],
+      "reference": "",
+      "name": "Tissu soie",
+      "category": "Tissus",
+      "unit": "mètre",
+      "price": 2500,
+      "purchasePrice": 1250,
+      "stock": 2.2,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    },
+    {
+      "barcode": "BC020",
+      "barcodes": [],
+      "reference": "",
+      "name": "Chemise",
+      "category": "Vêtements",
+      "unit": "pièce",
+      "price": 1800,
+      "purchasePrice": 900,
+      "stock": 7,
+      "supplierId": null,
+      "minimumStock": 5,
+      "batchNumber": "",
+      "expiryDate": "",
+      "imageData": "",
+      "imagePath": "",
+      "linkedUnitProductId": null,
+      "unitsPerPack": 0
+    }
+  ],
+  "sales": [
+    {
+      "id": 1797597065302,
+      "timestamp": "2026-12-18T12:31:05.302Z",
+      "customerId": null,
+      "customerName": null,
+      "items": [
+        {
+          "name": "Café 1kg",
+          "barcode": "BC001",
+          "reference": "",
+          "qty": 2,
+          "unit": "pièce",
+          "originalPrice": 1200,
+          "soldPrice": 1080,
+          "reducedPrice": 1080,
+          "purchasePrice": 600,
+          "profit": 960,
+          "discounted": true,
+          "discountAmount": 240
+        },
+        {
+          "name": "Eau 1.5L",
+          "barcode": "BC004",
+          "reference": "",
+          "qty": 1,
+          "unit": "pièce",
+          "originalPrice": 150,
+          "soldPrice": 135,
+          "reducedPrice": 135,
+          "purchasePrice": 75,
+          "profit": 60,
+          "discounted": true,
+          "discountAmount": 15
+        }
+      ],
+      "subtotal": 2295,
+      "vat": 366.43,
+      "discount": 0,
+      "grandTotal": 2295,
+      "totalProfit": 1020,
+      "amountPaid": 2295,
+      "remainingAmount": 0,
+      "paymentStatus": "paid",
+      "isDebt": false,
+      "paymentMarked": "paid",
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "cashReceived": 2300,
+        "changeDue": 5
+      },
+      "openedPacks": [],
+      "_ts": 1797597065302,
+      "_actualRevenue": 2295,
+      "_actualProfit": 1020,
+      "_isPaid": true,
+      "_isPartial": false,
+      "_remainingAmount": 0,
+      "_amountPaid": 2295
+    },
+    {
+      "id": 1797598935749,
+      "timestamp": "2026-12-18T13:02:15.749Z",
+      "customerId": 1,
+      "customerName": "Amine",
+      "items": [
+        {
+          "name": "Riz 1kg",
+          "barcode": "BC010",
+          "reference": "",
+          "qty": 3,
+          "unit": "pièce",
+          "originalPrice": 450,
+          "soldPrice": 450,
+          "reducedPrice": null,
+          "purchasePrice": 225,
+          "profit": 675,
+          "discounted": false,
+          "discountAmount": 0
+        }
+      ],
+      "subtotal": 1350,
+      "vat": 215.55,
+      "discount": 0,
+      "grandTotal": 1350,
+      "totalProfit": 675,
+      "amountPaid": 500,
+      "remainingAmount": 850,
+      "paymentStatus": "partial",
+      "isDebt": true,
+      "paymentMarked": "unpaid",
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "cashReceived": 500,
+        "changeDue": 0
+      },
+      "openedPacks": [],
+      "_ts": 1797598935749,
+      "_actualRevenue": 500,
+      "_actualProfit": 250,
+      "_isPaid": false,
+      "_isPartial": true,
+      "_remainingAmount": 850,
+      "_amountPaid": 500
+    },
+    {
+      "id": 1797599522624,
+      "timestamp": "2026-12-18T13:12:02.624Z",
+      "customerId": 2,
+      "customerName": "Sofia",
+      "items": [
+        {
+          "name": "Tissu soie",
+          "barcode": "BC019",
+          "reference": "",
+          "qty": 2,
+          "unit": "mètre",
+          "originalPrice": 2500,
+          "soldPrice": 2500,
+          "reducedPrice": null,
+          "purchasePrice": 1250,
+          "profit": 2500,
+          "discounted": false,
+          "discountAmount": 0
+        }
+      ],
+      "subtotal": 5000,
+      "vat": 798.32,
+      "discount": 0,
+      "grandTotal": 5000,
+      "totalProfit": 2500,
+      "amountPaid": 0,
+      "remainingAmount": 5000,
+      "paymentStatus": "credit",
+      "isDebt": true,
+      "paymentMarked": "unpaid",
+      "quickCustomerSale": false,
+      "paymentMethod": "credit",
+      "paymentDetails": {
+        "linkedToCustomer": true
+      },
+      "openedPacks": [],
+      "_ts": 1797599522624,
+      "_actualRevenue": 0,
+      "_actualProfit": 0,
+      "_isPaid": false,
+      "_isPartial": false,
+      "_remainingAmount": 5000,
+      "_amountPaid": 0
+    },
+    {
+      "id": 1797599933113,
+      "timestamp": "2026-12-18T13:18:53.113Z",
+      "customerId": null,
+      "customerName": null,
+      "items": [
+        {
+          "name": "Café 1kg",
+          "barcode": "BC001",
+          "reference": "",
+          "qty": -1,
+          "unit": "pièce",
+          "originalPrice": 1200,
+          "soldPrice": 1200,
+          "reducedPrice": null,
+          "purchasePrice": 600,
+          "profit": -600,
+          "discounted": false,
+          "discountAmount": 0,
+          "originalSaleId": 1797597065302,
+          "soldTimestamp": "2026-12-18T12:31:05.302Z",
+          "returnReason": "defective"
+        }
+      ],
+      "subtotal": -1200,
+      "vat": 0,
+      "discount": 0,
+      "grandTotal": -1200,
+      "totalProfit": -600,
+      "amountPaid": -1200,
+      "remainingAmount": 0,
+      "paymentStatus": "paid",
+      "paymentMarked": "paid",
+      "isDebt": false,
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "refund": true,
+        "isReturn": true
+      },
+      "openedPacks": [],
+      "type": "retour",
+      "isReturn": true,
+      "_ts": 1797599933113,
+      "_actualRevenue": -1200,
+      "_actualProfit": -600,
+      "_isPaid": true,
+      "_isPartial": false,
+      "_remainingAmount": 0,
+      "_amountPaid": -1200
+    },
+    {
+      "id": 1797600284556,
+      "timestamp": "2026-12-18T13:24:44.556Z",
+      "customerId": 2,
+      "customerName": "Sofia",
+      "items": [
+        {
+          "name": "Chemise",
+          "barcode": "BC020",
+          "reference": "",
+          "qty": 1,
+          "unit": "pièce",
+          "originalPrice": 1800,
+          "soldPrice": 1800,
+          "reducedPrice": null,
+          "purchasePrice": 900,
+          "profit": 900,
+          "discounted": false,
+          "discountAmount": 0,
+          "variantName": "M",
+          "variantKey": "BC020-var-1"
+        },
+        {
+          "name": "Chemise",
+          "barcode": "BC020",
+          "reference": "",
+          "qty": 1,
+          "unit": "pièce",
+          "originalPrice": 1800,
+          "soldPrice": 1800,
+          "reducedPrice": null,
+          "purchasePrice": 900,
+          "profit": 900,
+          "discounted": false,
+          "discountAmount": 0,
+          "variantName": "L",
+          "variantKey": "BC020-var-2"
+        }
+      ],
+      "subtotal": 3600,
+      "vat": 574.79,
+      "discount": 0,
+      "grandTotal": 3600,
+      "totalProfit": 1800,
+      "amountPaid": 3600,
+      "remainingAmount": 0,
+      "paymentStatus": "paid",
+      "isDebt": false,
+      "paymentMarked": "paid",
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "cashReceived": 3600,
+        "changeDue": 0
+      },
+      "openedPacks": [],
+      "_ts": 1797600284556,
+      "_actualRevenue": 3600,
+      "_actualProfit": 1800,
+      "_isPaid": true,
+      "_isPartial": false,
+      "_remainingAmount": 0,
+      "_amountPaid": 3600
+    },
+    {
+      "id": 1797600350695,
+      "timestamp": "2026-12-18T13:25:50.695Z",
+      "customerId": 2,
+      "customerName": "Sofia",
+      "items": [
+        {
+          "name": "Eau 1.5L",
+          "barcode": "BC004",
+          "reference": "",
+          "qty": 1,
+          "unit": "pièce",
+          "originalPrice": 150,
+          "soldPrice": 120,
+          "reducedPrice": null,
+          "purchasePrice": 75,
+          "profit": 45,
+          "discounted": true,
+          "discountAmount": 30
+        }
+      ],
+      "subtotal": 150,
+      "vat": 19.16,
+      "discount": 30,
+      "grandTotal": 120,
+      "totalProfit": 45,
+      "amountPaid": 120,
+      "remainingAmount": 0,
+      "paymentStatus": "paid",
+      "isDebt": false,
+      "paymentMarked": "paid",
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "cashReceived": 120,
+        "changeDue": 0
+      },
+      "openedPacks": [],
+      "_ts": 1797600350695,
+      "_actualRevenue": 120,
+      "_actualProfit": 45,
+      "_isPaid": true,
+      "_isPartial": false,
+      "_remainingAmount": 0,
+      "_amountPaid": 120
+    },
+    {
+      "id": 1797600462415,
+      "timestamp": "2026-12-18T13:27:42.415Z",
+      "customerId": 2,
+      "customerName": "Sofia",
+      "items": [
+        {
+          "name": "Café 500g",
+          "barcode": "BC002",
+          "reference": "",
+          "qty": 1,
+          "unit": "pièce",
+          "originalPrice": 650,
+          "soldPrice": 650,
+          "reducedPrice": null,
+          "purchasePrice": 325,
+          "profit": 325,
+          "discounted": false,
+          "discountAmount": 0
+        }
+      ],
+      "subtotal": 650,
+      "vat": 103.78,
+      "discount": 0,
+      "grandTotal": 650,
+      "totalProfit": 325,
+      "amountPaid": 650,
+      "remainingAmount": 0,
+      "paymentStatus": "paid",
+      "isDebt": false,
+      "paymentMarked": "paid",
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "cashReceived": 650,
+        "changeDue": 0
+      },
+      "openedPacks": [],
+      "_ts": 1797600462415,
+      "_actualRevenue": 650,
+      "_actualProfit": 325,
+      "_isPaid": true,
+      "_isPartial": false,
+      "_remainingAmount": 0,
+      "_amountPaid": 650
+    },
+    {
+      "id": 1797600494283,
+      "timestamp": "2026-12-18T13:28:14.283Z",
+      "customerId": 2,
+      "customerName": "Sofia",
+      "items": [
+        {
+          "name": "Lait 1L",
+          "barcode": "BC006",
+          "reference": "",
+          "qty": 1,
+          "unit": "pièce",
+          "originalPrice": 180,
+          "soldPrice": 180,
+          "reducedPrice": null,
+          "purchasePrice": 90,
+          "profit": 90,
+          "discounted": false,
+          "discountAmount": 0
+        }
+      ],
+      "subtotal": 180,
+      "vat": 28.74,
+      "discount": 0,
+      "grandTotal": 180,
+      "totalProfit": 90,
+      "amountPaid": 180,
+      "remainingAmount": 0,
+      "paymentStatus": "paid",
+      "isDebt": false,
+      "paymentMarked": "paid",
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "cashReceived": 180,
+        "changeDue": 0
+      },
+      "openedPacks": [],
+      "_ts": 1797600494283,
+      "_actualRevenue": 180,
+      "_actualProfit": 90,
+      "_isPaid": true,
+      "_isPartial": false,
+      "_remainingAmount": 0,
+      "_amountPaid": 180
+    },
+    {
+      "id": 1797601249097,
+      "timestamp": "2026-12-18T13:40:49.097Z",
+      "customerId": null,
+      "customerName": null,
+      "items": [
+        {
+          "name": "Eau 1.5L",
+          "barcode": "BC004",
+          "reference": "",
+          "qty": 1,
+          "unit": "pièce",
+          "originalPrice": 150,
+          "soldPrice": 120,
+          "reducedPrice": null,
+          "purchasePrice": 75,
+          "profit": 45,
+          "discounted": true,
+          "discountAmount": 30
+        }
+      ],
+      "subtotal": 150,
+      "vat": 19.16,
+      "discount": 30,
+      "grandTotal": 120,
+      "totalProfit": 45,
+      "amountPaid": 120,
+      "remainingAmount": 0,
+      "paymentStatus": "paid",
+      "isDebt": false,
+      "paymentMarked": "paid",
+      "quickCustomerSale": false,
+      "paymentMethod": "especes",
+      "paymentDetails": {
+        "cashReceived": 150,
+        "changeDue": 30
+      },
+      "openedPacks": [],
+      "_ts": 1797601249097,
+      "_actualRevenue": 120,
+      "_actualProfit": 45,
+      "_isPaid": true,
+      "_isPartial": false,
+      "_remainingAmount": 0,
+      "_amountPaid": 120
+    }
+  ],
+  "customers": [
+    {
+      "name": "Amine",
+      "phone": "0555 11 11 11",
+      "address": "Alger",
+      "createdAt": "2026-12-18T12:21:14.587Z",
+      "debts": [
+        {
+          "saleId": 1797598935749,
+          "date": "2026-12-18T13:02:15.752Z",
+          "items": [
+            {
+              "name": "Riz 1kg",
+              "qty": 3,
+              "unit": "pièce",
+              "originalPrice": 450,
+              "soldPrice": 450,
+              "reducedPrice": null,
+              "reference": ""
+            }
+          ],
+          "totalAmount": 1350,
+          "paidAmount": 800,
+          "remainingAmount": 550,
+          "status": "pending"
+        }
+      ],
+      "id": 1
+    },
+    {
+      "name": "Sofia",
+      "phone": "0555 22 22 22",
+      "address": "Oran",
+      "createdAt": "2026-12-18T12:21:15.173Z",
+      "debts": [
+        {
+          "saleId": 1797599522624,
+          "date": "2026-12-18T13:12:02.632Z",
+          "items": [
+            {
+              "name": "Tissu soie",
+              "qty": 2,
+              "unit": "mètre",
+              "originalPrice": 2500,
+              "soldPrice": 2500,
+              "reducedPrice": null,
+              "reference": ""
+            }
+          ],
+          "totalAmount": 5000,
+          "paidAmount": 0,
+          "remainingAmount": 5000,
+          "status": "pending"
+        }
+      ],
+      "id": 2
+    },
+    {
+      "name": "Karim",
+      "phone": "0555 33 33 33",
+      "address": "Constantine",
+      "createdAt": "2026-12-18T12:21:15.706Z",
+      "debts": [],
+      "id": 3
+    }
+  ],
+  "settings": [
+    {
+      "key": "advancedReportingEnabled",
+      "value": true
+    },
+    {
+      "key": "allowDecimals",
+      "value": true
+    },
+    {
+      "key": "analyticsUiPrefs",
+      "value": {
+        "collapsed": {
+          "inventory": false
+        },
+        "order": null
+      }
+    },
+    {
+      "key": "animationsEnabled",
+      "value": true
+    },
+    {
+      "key": "askCustomerEnabled",
+      "value": true
+    },
+    {
+      "key": "autoAddQtyEnabled",
+      "value": true
+    },
+    {
+      "key": "autoBackupEnabled",
+      "value": false
+    },
+    {
+      "key": "autoBarcodeEnabled",
+      "value": false
+    },
+    {
+      "key": "autoFocusScannerEnabled",
+      "value": true
+    },
+    {
+      "key": "autoUpdateEnabled",
+      "value": true
+    },
+    {
+      "key": "businessDomain",
+      "value": "retail"
+    },
+    {
+      "key": "cloudBackupEnabled",
+      "value": false
+    },
+    {
+      "key": "compactModeEnabled",
+      "value": false
+    },
+    {
+      "key": "confirmClearEnabled",
+      "value": false
+    },
+    {
+      "key": "currency",
+      "value": "DA"
+    },
+    {
+      "key": "darkModeEnabled",
+      "value": false
+    },
+    {
+      "key": "dateFormat",
+      "value": "DD/MM/YYYY"
+    },
+    {
+      "key": "defaultPayment",
+      "value": "cash"
+    },
+    {
+      "key": "defaultUnit",
+      "value": "pièce"
+    },
+    {
+      "key": "density",
+      "value": "compact"
+    },
+    {
+      "key": "fiscalId",
+      "value": ""
+    },
+    {
+      "key": "fontSize",
+      "value": "medium"
+    },
+    {
+      "key": "highContrastEnabled",
+      "value": false
+    },
+    {
+      "key": "hourlyExportEnabled",
+      "value": false
+    },
+    {
+      "key": "hourlyExportMinutes",
+      "value": 60
+    },
+    {
+      "key": "hourlyExportPath",
+      "value": ""
+    },
+    {
+      "key": "hourlyExportRetention",
+      "value": 60
+    },
+    {
+      "key": "inventoryAutoSaveEnabled",
+      "value": false
+    },
+    {
+      "key": "inventoryInterval",
+      "value": 5
+    },
+    {
+      "key": "license",
+      "value": {
+        "activated": true,
+        "shopName": "Samtex Chabet",
+        "licenseKey": "78EDEAB6BA2C4440",
+        "expiry": "2030-12-31",
+        "activatedAt": "2026-12-18"
+      },
+      "activated": true,
+      "shopName": "Samtex Chabet",
+      "licenseKey": "78EDEAB6BA2C4440",
+      "expiry": "2030-12-31",
+      "activatedAt": "2026-12-18"
+    },
+    {
+      "key": "locale",
+      "value": "fr-FR"
+    },
+    {
+      "key": "lowStockThreshold",
+      "value": 10
+    },
+    {
+      "key": "negativeStock",
+      "value": "allow"
+    },
+    {
+      "key": "openingFloat",
+      "value": 0
+    },
+    {
+      "key": "printAutoEnabled",
+      "value": false
+    },
+    {
+      "key": "printLogoEnabled",
+      "value": false
+    },
+    {
+      "key": "printQREnabled",
+      "value": true
+    },
+    {
+      "key": "printTwoCopies",
+      "value": false
+    },
+    {
+      "key": "printVATDetailsEnabled",
+      "value": false
+    },
+    {
+      "key": "printerType",
+      "value": "thermal"
+    },
+    {
+      "key": "printerWidth",
+      "value": "80"
+    },
+    {
+      "key": "quickCustomerEnabled",
+      "value": true
+    },
+    {
+      "key": "quickCustomerName",
+      "value": "Client rapide"
+    },
+    {
+      "key": "receiptFooter",
+      "value": ""
+    },
+    {
+      "key": "receiptHeader",
+      "value": ""
+    },
+    {
+      "key": "rounding",
+      "value": "none"
+    },
+    {
+      "key": "scannerPrefixes",
+      "value": "\u001d,\u001e,\u001f,]C1,]C0,]E0,P"
+    },
+    {
+      "key": "scannerTerminalSuffix",
+      "value": "auto"
+    },
+    {
+      "key": "scannerTimeout",
+      "value": 120
+    },
+    {
+      "key": "shopAddress",
+      "value": ""
+    },
+    {
+      "key": "shopEmail",
+      "value": ""
+    },
+    {
+      "key": "shopName",
+      "value": ""
+    },
+    {
+      "key": "shopPhone",
+      "value": ""
+    },
+    {
+      "key": "shoppos_last_app_version",
+      "value": "2.0.24"
+    },
+    {
+      "key": "showIconsEnabled",
+      "value": true
+    },
+    {
+      "key": "soundEnabled",
+      "value": true
+    },
+    {
+      "key": "timezone",
+      "value": "Africa/Algiers"
+    },
+    {
+      "key": "trackBatchesEnabled",
+      "value": true
+    },
+    {
+      "key": "vatInclusive",
+      "value": "false"
+    },
+    {
+      "key": "vatRate",
+      "value": 19
+    },
+    {
+      "key": "vibrationEnabled",
+      "value": false
+    }
+  ],
+  "expenses": [],
+  "suppliers": [],
+  "purchases": [],
+  "promotions": [
+    {
+      "name": "Promo Boissons -20%",
+      "type": "percentage",
+      "value": 20,
+      "scope": "category",
+      "scopeValue": "Boissons",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-31",
+      "active": true,
+      "buyQty": 0,
+      "getQty": 0,
+      "minQty": 0,
+      "minAmount": 0,
+      "createdAt": "2026-12-18T13:21:26.291Z",
+      "id": 1
+    }
+  ],
+  "zreports": [
+    {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T13:35:53.052Z",
+      "locked": true,
+      "openingFloat": 0,
+      "totalRevenue": 6445,
+      "totalCost": 3365,
+      "totalProfit": 3080,
+      "netProfit": 3080,
+      "totalExpenses": 0,
+      "effectiveExpenses": 0,
+      "expenseCount": 0,
+      "totalSalesCount": 6,
+      "totalItems": 10,
+      "totalPaid": 6445,
+      "totalRemaining": 550,
+      "totalDiscounts": 285,
+      "paymentBreakdown": {
+        "especes": 6445,
+        "cheque": 0,
+        "ccp": 0,
+        "baridimob": 0,
+        "credit": 0
+      },
+      "cashInDrawer": 6445,
+      "id": 1
+    }
+  ],
+  "categories": [
+    {
+      "name": "Boissons",
+      "createdAt": "2026-12-18T11:57:46.912Z"
+    },
+    {
+      "name": "Epicerie",
+      "createdAt": "2026-12-18T11:57:46.457Z"
+    },
+    {
+      "name": "Fournitures",
+      "createdAt": "2026-12-18T11:57:47.099Z"
+    },
+    {
+      "name": "Hygiène",
+      "createdAt": "2026-12-18T11:57:46.998Z"
+    },
+    {
+      "name": "Tissus",
+      "createdAt": "2026-12-18T11:57:47.181Z"
+    },
+    {
+      "name": "Vêtements",
+      "createdAt": "2026-12-18T11:57:47.280Z"
+    }
+  ],
+  "product_variants": [
+    {
+      "parentBarcode": "BC020",
+      "name": "M",
+      "type": "Taille",
+      "price": null,
+      "stock": 2,
+      "barcode": "",
+      "id": 1
+    },
+    {
+      "parentBarcode": "BC020",
+      "name": "L",
+      "type": "Taille",
+      "price": null,
+      "stock": 3,
+      "barcode": "",
+      "id": 2
+    }
+  ],
+  "users": [
+    {
+      "name": "Administrateur",
+      "pinHash": "b3beb3c61cb88d781b2a29ffa206f24fafe64d6f2de656e424e7328dc3e6b3cd",
+      "pinSalt": "d7ce117b9a4070ddc1f6dc6b678e2b1a",
+      "role": "admin",
+      "active": true,
+      "mustChangePin": false,
+      "customPermissions": {},
+      "createdAt": "2026-12-18T11:50:42.337Z",
+      "id": 1
+    }
+  ],
+  "auditlog": [
+    {
+      "timestamp": "2026-12-18T11:52:58.241Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "LOGIN_SUCCESS",
+      "actionDetails": "Administrateur (admin)",
+      "id": 1
+    },
+    {
+      "timestamp": "2026-12-18T11:53:23.127Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "USER_PIN_CHANGED",
+      "actionDetails": "PIN changé pour: Administrateur",
+      "id": 2
+    },
+    {
+      "timestamp": "2026-12-18T12:13:34.835Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC002 (Café 500g)",
+      "id": 3
+    },
+    {
+      "timestamp": "2026-12-18T12:13:36.676Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC003 (Thé vert)",
+      "id": 4
+    },
+    {
+      "timestamp": "2026-12-18T12:13:37.746Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC004 (Eau 1.5L)",
+      "id": 5
+    },
+    {
+      "timestamp": "2026-12-18T12:13:39.033Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC005 (Jus orange)",
+      "id": 6
+    },
+    {
+      "timestamp": "2026-12-18T12:13:40.130Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC006 (Lait 1L)",
+      "id": 7
+    },
+    {
+      "timestamp": "2026-12-18T12:13:41.650Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC007 (Sucre 1kg)",
+      "id": 8
+    },
+    {
+      "timestamp": "2026-12-18T12:13:42.881Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC008 (Farine 1kg)",
+      "id": 9
+    },
+    {
+      "timestamp": "2026-12-18T12:13:43.958Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC009 (Huile 1L)",
+      "id": 10
+    },
+    {
+      "timestamp": "2026-12-18T12:13:45.112Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC010 (Riz 1kg)",
+      "id": 11
+    },
+    {
+      "timestamp": "2026-12-18T12:13:46.314Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC011 (Pâtes 500g)",
+      "id": 12
+    },
+    {
+      "timestamp": "2026-12-18T12:13:47.473Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC012 (Savon)",
+      "id": 13
+    },
+    {
+      "timestamp": "2026-12-18T12:13:48.540Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC013 (Shampoing)",
+      "id": 14
+    },
+    {
+      "timestamp": "2026-12-18T12:13:49.661Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC014 (Dentifrice)",
+      "id": 15
+    },
+    {
+      "timestamp": "2026-12-18T12:13:50.780Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC015 (Serviettes)",
+      "id": 16
+    },
+    {
+      "timestamp": "2026-12-18T12:13:51.906Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC016 (Cahier A4)",
+      "id": 17
+    },
+    {
+      "timestamp": "2026-12-18T12:13:52.978Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC017 (Stylo bleu)",
+      "id": 18
+    },
+    {
+      "timestamp": "2026-12-18T12:13:54.060Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC018 (Tissu coton)",
+      "id": 19
+    },
+    {
+      "timestamp": "2026-12-18T12:13:55.358Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC019 (Tissu soie)",
+      "id": 20
+    },
+    {
+      "timestamp": "2026-12-18T12:13:56.558Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC020 (Chemise)",
+      "id": 21
+    },
+    {
+      "timestamp": "2026-12-18T12:17:24.346Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "PRODUCT_CREATED",
+      "actionDetails": "Produit: BC001 (Café 1kg)",
+      "id": 22
+    },
+    {
+      "timestamp": "2026-12-18T12:21:14.666Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "CUSTOMER_CREATED",
+      "actionDetails": "Client: Amine",
+      "id": 23
+    },
+    {
+      "timestamp": "2026-12-18T12:21:15.181Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "CUSTOMER_CREATED",
+      "actionDetails": "Client: Sofia",
+      "id": 24
+    },
+    {
+      "timestamp": "2026-12-18T12:21:15.716Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "CUSTOMER_CREATED",
+      "actionDetails": "Client: Karim",
+      "id": 25
+    },
+    {
+      "timestamp": "2026-12-18T12:31:05.325Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797597065302 - 2 articles - 2295 DA - Payé",
+      "id": 26
+    },
+    {
+      "timestamp": "2026-12-18T12:55:49.491Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "LOGIN_SUCCESS",
+      "actionDetails": "Administrateur (admin)",
+      "id": 27
+    },
+    {
+      "timestamp": "2026-12-18T13:02:15.758Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797598935749 - 1 articles - 1350 DA - Partiel",
+      "id": 28
+    },
+    {
+      "timestamp": "2026-12-18T13:08:32.285Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "LOGIN_SUCCESS",
+      "actionDetails": "Administrateur (admin)",
+      "id": 29
+    },
+    {
+      "timestamp": "2026-12-18T13:12:02.638Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797599522624 - 1 articles - 5000 DA - Crédit",
+      "id": 30
+    },
+    {
+      "timestamp": "2026-12-18T13:18:53.117Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_REFUNDED",
+      "actionDetails": "Retour #1797599933113 - 1 article(s) - 1200 DA (remboursé)",
+      "id": 31
+    },
+    {
+      "timestamp": "2026-12-18T13:24:44.566Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797600284556 - 2 articles - 3600 DA - Payé",
+      "id": 32
+    },
+    {
+      "timestamp": "2026-12-18T13:25:50.701Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797600350695 - 1 articles - 120 DA - Payé",
+      "id": 33
+    },
+    {
+      "timestamp": "2026-12-18T13:27:42.426Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797600462415 - 1 articles - 650 DA - Payé",
+      "id": 34
+    },
+    {
+      "timestamp": "2026-12-18T13:28:14.287Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797600494283 - 1 articles - 180 DA - Payé",
+      "id": 35
+    },
+    {
+      "timestamp": "2026-12-18T13:40:49.104Z",
+      "userId": 1,
+      "userName": "Administrateur",
+      "actionType": "SALE_CREATED",
+      "actionDetails": "Vente #1797601249097 - 1 articles - 120 DA - Payé",
+      "id": 36
+    }
+  ]
+}

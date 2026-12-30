@@ -1,0 +1,117 @@
+leftover clean distinct: 116
+0001 !DOCTYPE html>  ||index.html,js/transactions/print.js,js/transactions/zreport.js
+0002 Vollar POS  ||index.html
+0003 +213 5XX XX XX XX  ||index.html
+0004 WhatsApp : +213 676 13 93 09  ||index.html
+0005 !-- CONTROLS -->  ||js/analytics/analytics-charts.js
+0006 input type="checkbox" id="ac-toggle-grid"  ||js/analytics/analytics-charts.js
+0007 input type="checkbox" id="ac-toggle-labels"  ||js/analytics/analytics-charts.js
+0008 input type="checkbox" id="ac-toggle-legend"  ||js/analytics/analytics-charts.js
+0009 input type="checkbox" id="ac-toggle-animate"  ||js/analytics/analytics-charts.js
+0010 !-- SLIDERS -->  ||js/analytics/analytics-charts.js
+0011 " style="cursor:pointer;">  ||js/analytics/analytics-charts.js
+0012 !-- MAIN CHART -->  ||js/analytics/analytics-charts.js
+0013 span class="  ||js/analytics/analytics-core.js,js/analytics/analytics-ui.js
+0014 ) stock:  ||js/analytics/analytics-delete-stock.js
+0015 <tr class="customer-group-header"><td colspan="10"><strong>${}</strong></td></tr>  ||js/analytics/analytics-optimized.js
+0016 <span class="an-badge an-badge-promo" title="${} ${} ${} (${} ${})">🏷️ −${}</span>  ||js/analytics/analytics-optimized.js
+0017 <tr data-sale-id="${}" class="${}"> <td><div class="sale-id-row"><span class="sale-id">#${}${}</span>${}${}${}${} <button type="button" class="an-btn an-btn-restore" data-sale-id="${}" title="${}">↩</button> <button type="button" class="an-btn an-btn-edit" data-sale-id="${}" title="${}">✏️</button> <button type="button" class="an-btn an-btn-delete" data-sale-id="${}" title="${}">🗑</button> </div></td> <td><div class="date-cell"><div class="date-main">${}</div><div class="date-time">${}</div></div></td> <td class="customer-cell">${}</td> <td class="items-cell" title="${}">${}</td> <td class="amount-cell"><strong>${}</strong></td> <td class="amount-cell paid">${}</td> <td class="amount-cell${}">${}</td> <td class="profit-cell ${}">${}</td> <td class="margin-cell">${}%</td> <td class="status-cell"><span class="${}">${}</span></td> </tr>  ||js/analytics/analytics-optimized.js
+0018 <tr class="customer-total-row"><td colspan="4" class="ctr-label">${} ${}:</td><td class="ctr-revenue">${}</td><td colspan="2"></td><td class="ctr-profit">${}</td><td colspan="2"></td></tr>  ||js/analytics/analytics-optimized.js
+0019 <tr class="grand-total-row"><td colspan="4" class="gtr-label">${}</td><td class="gtr-revenue">${}</td><td colspan="2"></td><td class="gtr-profit">${}</td><td class="gtr-margin">${}%</td><td></td></tr>  ||js/analytics/analytics-optimized.js
+0020 <tr class="grand-total-row"><td colspan="10" class="gtr-label" style="font-weight:500;">${}</td></tr>  ||js/analytics/analytics-optimized.js
+0021 strong id="  ||js/analytics/analytics-ui.js
+0022 span id="  ||js/analytics/analytics-ui.js
+0023 button class="sh-btn sh-btn-restore" onclick="event.stopPropagation();restoreTransactionToCart(  ||js/analytics/analytics-ui.js
+0024 span class="ls-client-name" onclick="window.viewCustomerLastPurchase('  ||js/analytics/analytics-ui.js
+0025 button type="button" class="ls-act-btn ls-act-restore" onclick="event.stopPropagation(); restoreTransactionToCart(  ||js/analytics/analytics-ui.js
+0026 , barcode:  ||js/analytics/analytics-ui.js
+0027 , qty:  ||js/analytics/analytics-ui.js
+0028 input type="text" class="edit-item-search" placeholder="  ||js/analytics/analytics-ui.js
+0029 input type="text" class="edit-item-name" placeholder="  ||js/analytics/analytics-ui.js
+0030 Escape  ||js/analytics/analytics-ui.js,js/bootstrap/app-setup.js,js/cart/cart-meter.js,js/cart/cart-name-style.js,js/cart/quick-boxes.js,js/core/confirm-modal.js,js/expenses/expenses-ui.js,js/expenses/expenses.js,js/scanner/scanner-setup.js,js/suppliers/name-word-suggest.js,js/suppliers/suppliers.js,js/views/button-context.js,js/views/classic-pos.js
+0031 Enter  ||js/analytics/analytics-ui.js,js/auth/auth.js,js/bootstrap/app-setup.js,js/cart/cart-meter.js,js/cart/cart-render.js,js/core/confirm-modal.js,js/customers/customers-payment.js,js/expenses/expenses-ui.js,js/expenses/expenses.js,js/inventory/inventory-categories.js,js/inventory/inventory-list.js,js/scanner/scanner-setup.js,js/settings/scanner-settings.js,js/suppliers/name-word-suggest.js,js/suppliers/suppliers.js,js/views/button-context.js,js/views/classic-pos.js
+0032 input type="text" class="edit-item-name" value="  ||js/analytics/analytics-ui.js
+0033 Voyllar POS  ||js/analytics/day-export.js
+0034 Backspace  ||js/auth/auth.js,js/cart/cart-meter.js,js/views/button-context.js
+0035 div class="user-avatar" style="background:  ||js/auth/users.js
+0036 button class="btn btn-sm btn-info" onclick="showUserAuditLog(  ||js/auth/users.js
+0037 Delete  ||js/cart/cart-meter.js,js/settings/keyboard.js,js/views/button-context.js,js/views/classic-pos.js
+0038 Tahoma  ||js/cart/cart-name-style.js
+0039 Serif  ||js/cart/cart-name-style.js
+0040 Georgia, "Times New Roman", serif  ||js/cart/cart-name-style.js
+0041 Mono  ||js/cart/cart-name-style.js
+0042 Impact  ||js/cart/cart-name-style.js
+0043 !important; border-color:  ||js/cart/cart-name-style.js
+0044 "] .quick-box-name{color:  ||js/cart/cart-name-style.js
+0045 "] .quick-box-price{color:  ||js/cart/cart-name-style.js
+0046 "] .quick-box-plus{color:  ||js/cart/cart-name-style.js
+0047 "] .quick-box-out{color:  ||js/cart/cart-name-style.js
+0048 input type="number" class="reduced-price-input  ||js/cart/cart-render.js
+0049 " min="0">  ||js/cart/cart-render.js
+0050 button class="btn-qty" data-index="  ||js/cart/cart-render.js
+0051 " data-delta="1">+  ||js/cart/cart-render.js
+0052 button class="btn-delete-row" data-index="  ||js/cart/cart-render.js
+0053 input type="number" class="reduced-price-input quick-reduced-price-input  ||js/cart/cart-render.js
+0054 " data-delta="1" data-target="quick">+  ||js/cart/cart-render.js
+0055 2e 0%,  ||js/cart/fast-clients.js
+0056 !doctype html>  ||js/cash/cash-session.js
+0057 IDB request failed  ||js/core/database.js
+0058 IDB transaction error  ||js/core/database.js
+0059 IDB transaction aborted  ||js/core/database.js
+0060 ), reopening and retrying  ||js/core/database.js
+0061 IDB retry failed for  ||js/core/database.js
+0062 items from  ||js/core/database.js
+0063 sales in range  ||js/core/database.js
+0064 Unknown op:  ||js/core/database.js
+0065 IDB op failed  ||js/core/database.js
+0066 IDB multi-op transaction error  ||js/core/database.js
+0067 IDB multi-op transaction aborted  ||js/core/database.js
+0068 key "  ||js/core/language.js
+0069 — French fallback used.  ||js/core/language.js
+0070 — POS TERMINAL  ||js/core/language.js
+0071 Voyllar  ||js/core/license-data.js
+0072 ; Max-Age=315360000; path=/; SameSite=Lax  ||js/core/license.js
+0073 button onclick="event.stopPropagation(); deleteSale(  ||js/customers/customers-detail.js
+0074 button class="view-btn" onclick="window._customer.view(  ||js/customers/customers-list.js
+0075 span class="ex2-chart-bar-fill  ||js/expenses/expenses-ui.js
+0076 span style="width:  ||js/expenses/expenses-ui.js
+0077 ; display: inline-block; ">  ||js/inventory/inventory-categories.js
+0078 Image read failed  ||js/inventory/inventory-edit.js,js/inventory/inventory-form.js,js/suppliers/suppliers.js
+0079 span class="category-tag" style=" background:  ||js/inventory/inventory-list.js
+0080 btn btn-primary btn-sm  ||js/settings/backup-restore.js
+0081 btn btn-danger btn-sm  ||js/settings/backup-restore.js
+0082 form-group full  ||js/settings/backup-restore.js
+0083 btn btn-secondary btn-sm  ||js/settings/backup-restore.js
+0084 Tab  ||js/settings/keyboard.js,js/suppliers/name-word-suggest.js,js/views/button-context.js,js/views/classic-pos.js
+0085 Optimized database with  ||js/settings/settings.js
+0086 Cache cleared  ||js/settings/settings.js
+0087 Exported  ||js/settings/settings.js
+0088 log entries  ||js/settings/settings.js
+0089 all 0.15s ease  ||js/settings/themes-data.js
+0090 Shopify  ||js/settings/themes-data.js
+0091 all 0.2s ease-out  ||js/settings/themes-data.js
+0092 Lightspeed  ||js/settings/themes-data.js
+0093 ; border-radius:  ||js/settings/themes.js
+0094 expense-move-overlay supplier-detail-overlay  ||js/suppliers/supplier-bills-hub.js,js/suppliers/suppliers.js
+0095 expense-move-overlay supplier-add-product-overlay  ||js/suppliers/supplier-bills-hub.js,js/suppliers/suppliers.js
+0096 button onclick="openSupplierDetail(  ||js/suppliers/suppliers.js
+0097 button class="expense-btn expense-btn--ghost sd-edit-btn" onclick="openSupplierReceptionEdit(  ||js/suppliers/suppliers.js
+0098 input type="text" class="ri-search" placeholder="  ||js/suppliers/suppliers.js
+0099 input type="text" class="ri-name" placeholder="  ||js/suppliers/suppliers.js
+0100 🏦 CCP  ||js/transactions/payment.js,js/views/classic-pos.js
+0101 📱 BaridiMob  ||js/transactions/payment.js,js/views/classic-pos.js
+0102 Fatima Benali  ||js/transactions/print.js
+0103 Mouchoir 50pcs  ||js/transactions/print.js
+0104 Écharpe en soie  ||js/transactions/print.js
+0105 Ruban satiné 3m  ||js/transactions/print.js
+0106 Boutons perle lot  ||js/transactions/print.js
+0107 button class="btn-variant-edit" data-variant-id="  ||js/transactions/variants.js
+0108 span class="stock" style="  ||js/transactions/variants.js
+0109 Shift  ||js/views/button-context.js
+0110 Control  ||js/views/button-context.js
+0111 Alt  ||js/views/button-context.js
+0112 Meta  ||js/views/button-context.js
+0113 Caps Lk  ||js/views/button-context.js
+0114 input type="number" class="classic-qty-input" data-index="  ||js/views/classic-pos.js
+0115 input type="number" class="classic-reduced-input  ||js/views/classic-pos.js
+0116 button class="classic-row-del" type="button" data-index="  ||js/views/classic-pos.js

@@ -1,0 +1,167 @@
+salesByDay	المبيعات حسب اليوم
+topProducts	المنتجات الأكثر مبيعاً
+hourlyDistribution	التوزيع حسب الساعة
+paymentMethods	وسائل الدفع
+viewCustomerPurchase	👁️ معاينة الشراء
+zReportHistory	سجل تقارير Z
+dailyTotal	الإجمالي
+daySummary	ملخص اليوم
+salesHistoryTitle	سجل المبيعات
+lastCustomers	العملاء الأخيرون (48 ساعة)
+metricsCards	المؤشرات الرئيسية
+topSellingProducts	الأكثر مبيعاً
+analyticsDashboardTitle	📊 لوحة المعلومات التحليلية
+allTimeLabel	كل الأوقات
+profitLabel	الربح
+lowStockLabel	مخزون منخفض
+stockValueSale	قيمة المخزون بسعر البيع
+stockValuePurchase	قيمة المخزون بسعر الشراء
+potentialProfit	الربح المحتمل إذا بيع كل شيء
+salesHistoryFull	📜 السجل الكامل للمبيعات
+allTransactionsDebts	جميع العمليات بما فيها الديون
+zReportHistoryTitle	🔒 سجل تقارير Z (الإغلاقات)
+noSalesInHistory	لا توجد مبيعات مسجّلة في السجل
+zReportLoading	جاري تحميل تقارير Z...
+historyLoadError	❌ خطأ في تحميل السجل
+loadError	❌ خطأ في التحميل
+deleteAllBtn	🗑 حذف الكل
+lastUpdate	آخر تحديث:
+historyTotal	📊 إجمالي السجل:
+transactionsWord	عملية/عمليات
+profitWord	ربح
+deleteSaleConfirmMsg	⚠️ حذف عملية البيع رقم {{id}}؟\n\nستتم إعادة المقالات إلى المخزون.
+saleDeletedSuccess	✅ تم حذف عملية البيع رقم {{id}}
+itemsRestoredStock	 مقال/مقالات أُعيدت إلى المخزون
+deleteErrorMsg	❌ خطأ أثناء الحذف: {{error}}
+deleteAllSalesStockMsg	⚠️⚠️⚠️ حذف جميع المبيعات؟\n\nستتم إعادة جميع المقالات إلى المخزون.
+allSalesDeletedMsg	✅ تم حذف جميع المبيعات - تمت إعادة {{count}} مقال/مقالات إلى المخزون
+saleLoadedCart	♻️ تم تحميل عملية البيع رقم {{id}} في السلة
+cartContainsItems	⚠️ السلة تحتوي على {{count}} مقالات.\n\nهل تريد استبدالها بعملية البيع رقم {{id}}؟
+purchaseDetailsTitle	🛒 تفاصيل الشراء -
+saleUpdatedMsg	✅ تم تحديث عملية البيع رقم {{id}}
+stockRestoredInfo	 — تمت إعادة {{count}} مقال/مقالات إلى المخزون
+stockDeductedInfo	 — تم خصم {{count}} مقال/مقالات من المخزون
+saleMovedMsg	✅ نُقلت عملية البيع رقم {{id}} من {{old}} إلى {{new}}
+chargeBtn	↩ تحميل
+tableHeaderID	المعرّف
+tableHeaderRecu	المستلم (DA)
+tableHeaderPaye	المدفوع (DA)
+tableHeaderReste	المتبقي (DA)
+tableHeaderProfit	الربح
+verrouille	مقفل
+genereLe	أُنشئ:
+printZReportBtn	🖨 طباعة
+timeAgoMinutes	منذ {{n}} دقيقة
+timeAgoHours	منذ {{n}} ساعة
+timeAgoDays	منذ {{n}} يوم
+productsUnits	{{count}} منتجات • {{units}} وحدة
+stockLabel	المخزون:
+salesCountWord	عملية بيع
+articlesCountWord	مقال/مقالات
+dayClosedSuppression	🔒 اليوم مغلق — الحذف ممنوع
+dayClosedModification	🔒 اليوم مغلق — التعديل ممنوع
+saleDeletedAudit	حذف عملية البيع رقم {{id}} - إعادة {{count}} مقال/مقالات
+saleEditedAudit	تعديل عملية البيع رقم {{id}} - الإجمالي: {{total}}
+saleMovedAudit	نقل عملية البيع رقم {{id}} من {{old}} إلى {{new}}
+allSalesBulkDeleted	حذف {{count}} عملية بيع - إعادة {{restored}} مقال/مقالات
+placeholderBank	مثال: BNA, CPA, BEA...
+mainCart	🛒 السلة الرئيسية
+sales	مبيعات
+totalRevenue	إجمالي الإيرادات
+totalProfit	إجمالي الربح
+searchSalePlaceholder	البحث عن منتج أو عميل...
+reprint	🖨️ إعادة الطباعة
+refund	↩️ استرداد
+refunded	مسترد
+refundConfirm	⚠️ تأكيد استرداد عملية البيع هذه؟
+refundCompleted	تم الاسترداد بنجاح
+refundFailed	❌ فشل الاسترداد
+barcodeScanPlaceholder	امسح أو اكتب الرمز
+supplierManagement	🏷️ إدارة المورّدين
+receptionTitle	📦 سند الاستلام
+saveReception	✅ حفظ الاستلام
+noReception	لا يوجد استلام
+lowStockAlerts	⚠️ تنبيهات المخزون المنخفض
+supplierProductsTitle	🛍️ المنتجات المورّدة
+supplierDetails	معلومات الاتصال
+addReceptionFor	➕ تسجيل استلام
+confirmEditReception	تعديل هذا الاستلام؟ سيُعاد حساب المخزون تلقائياً.
+editingReception	✏️ تعديل الاستلام جارٍ
+receptionItemPrice	سعر الشراء
+barcodeAutoOnStockHint	ينشئ تلقائياً رمزاً شريطياً EAN-13 قابلاً للمسح عند إضافة منتج.
+filteredToSupplier	مُرشّح:
+supplierLinkProductTitle	🔗 ربط منتج موجود
+supplierSearchExisting	ابحث عن منتج موجود بالاسم أو الرمز الشريطي...
+supplierLinked	✅ تم ربط المنتج بالمورّد
+editNotAvailable	التعديل غير متاح مؤقتاً
+receiptDetailTitle	📋 تفاصيل الاستلام
+settingsDesignTitle	🎨 تصميم الموقع
+settingsDesignDesc	اختر مظهراً لتخصيص الشكل
+openingFloatHint	مبلغ النقود الافتتاحي اليومي
+arabicNumeralsLabel	🌏 الأرقام العربية-الهندية
+arabicNumeralsHint	عرض الأرقام بالترميز العربي-الهندي (٠١٢٣٤٥٦٧٨٩) في الوضع العربي
+restoreLabel	استعادة نسخة احتياطية
+dbInfoLabel	قاعدة البيانات:
+storageInfoLabel	التخزين:
+allSuppliers	جميع المورّدين
+facturePrefix	• الفاتورة:
+articlesCountSuffix	مقال/مقالات
+loadingError	❌ خطأ في التحميل
+checkPlaceholder	مثال: BNA, CPA, BEA...
+statusPaidLabel	✓ مدفوعة
+remainingDebtLabel	⚠️ الدين المتبقي: {{amount}} {{currency}}
+analyticsEyebrow	إحصائيات وأداء
+analyticsChartsTitle	تحليل المبيعات
+analyticsChartsHint	خصّص العرض أدناه
+chartType	نوع المخطط
+metricLabel	المؤشر
+dateRangeLabel	الفترة
+gridLabel	الشبكة
+labelsLabel	التسميات
+legendLabel	مفتاح الإيضاح
+animateLabel	الحركة
+fontSizeLabel	حجم الخط
+lineWidthLabel	سماكة الخط
+pointRadiusLabel	النقاط
+fillOpacityLabel	الشفافية
+revenueTrendLabel	الإيرادات (14 يوماً)
+profitTrendLabel	الربح (14 يوماً)
+itemsTrendLabel	المقالات (14 يوماً)
+chartDailyRevenue	الإيرادات اليومية ({{cur}})
+chartDailyProfit	الربح اليومي ({{cur}})
+chartOutstandingDebt	الدين الجاري: {{amount}}
+chartRevenueCustomer	الإيرادات حسب العميل ({{cur}})
+chartRevenueProduct	الإيرادات حسب المنتج ({{cur}})
+chartRevenueCategory	الإيرادات حسب الفئة ({{cur}})
+chartRevenueVsProfit	الإيرادات مقابل الربح ({{cur}})
+chartItemsVsRevenue	المقالات مقابل الإيرادات ({{cur}})
+chartTopProducts	أفضل المنتجات حسب الإيرادات ({{cur}})
+chartTopCustomers	أفضل العملاء حسب الإيرادات ({{cur}})
+promoNeedSupplierHint	يرجى إنشاء مورّدين في قسم المورّدين
+fromStore	في المتجر
+totalItemsCount	{{count}} منتجات • {{units}} وحدة
+addVariant	➕ إضافة متغير
+variantPick	اختر متغيراً
+classicClear	مسح
+classicQtyMult	×الكمية
+classicTab1	الوظائف
+classicTab2	الخصومات
+classicRemoveItem	إزالة المقال
+classicRowIndicator	سطر
+classicSaleDone	تم تسجيل البيع
+classicChangeDue	الباقي
+classicExact	مطابق
+expenseCount	مصروف/مصاريف
+expenseRecurNoneHint	مصروف لمرة واحدة
+expensePickDate	التاريخ الجديد:
+expenseHelpToday	إجمالي المصاريف المسجّلة اليوم (بدون تطبيق المرشحات).
+expenseHelpMonth	إجمالي المصاريف المسجّلة منذ بداية الشهر الحالي.
+expenseHelpTotal	الإجمالي التراكمي لجميع المصاريف المسجّلة.
+expenseHelpAdd	املأ هذا النموذج لتسجيل مصروف جديد (إيجار، ماء، راتب، إلخ). الحقول المعلّمة بـ * إلزامية.
+expenseHelpDate	تاريخ تنفيذ المصروف.
+expenseHelpAmount	مبلغ المصروف بالدينار (DA).
+expenseHelpCategory	فئة المصروف (إيجار، كهرباء...). اختر "أخرى" لإدخال فئة مخصصة.
+expenseHelpPayment	طريقة تسديد المصروف (نقداً، بطاقة، تحويل، شيك أو آجل).
+expenseHelpBeneficiary	الجهة التي دُفعت لها الأموال (مثال: SONELGAZ، مورّد، موظف...).
+expenseHelpRecurrence	يكرّر هذا المصروف تلقائياً حسب وتيرة مختارة (يومي، أسبوعي أو شهري). كل استحقاق ينشئ سطراً جديداً تلقائياً.
+expenseHelpDescription	تفاصيل اختيارية حول المصروف (تفصيل، مرجع، ملاحظة...).

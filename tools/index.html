@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Vollar — générateur de clé d'activation (outil interne)</title>
+<style>
+body{font:14px/1.5 system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;color:#1b1b1b}
+h1{font-size:20px}label{display:block;margin-top:14px;font-weight:600}
+input,textarea{width:100%;box-sizing:border-box;padding:8px;margin-top:4px;font:inherit}
+button{margin-top:16px;padding:8px 16px;font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.5}
+.note{background:#fff6d8;padding:10px;border-left:4px solid #d89b00;margin:16px 0}
+#out{min-height:90px;word-break:break-all}#status{margin-top:10px;color:#a00}
+</style>
+</head>
+<body>
+<h1>Vollar — générateur de clé d'activation</h1>
+<p>Outil interne : génère la clé à envoyer à l'acheteur. Aucun réseau, aucun serveur.</p>
+<div class="note">Ne donnez <strong>jamais</strong> cette page ni le fichier <code>license-private.pem</code> à l'acheteur. Envoyez seulement la clé <code>VLL1…</code>. La clé privée reste sur votre PC et n'est pas incluse dans l'installateur.</div>
+<form id="form">
+<label>Nom exact du magasin (tel que saisi par le caissier)
+<input id="shop" required autocomplete="off" placeholder="Ex. : BOUTIQUE ALI"></label>
+<label>Code machine affiché à l'activation
+<input id="machine" required autocomplete="off" placeholder="A1B2-C3D4-E5F6-G7H8"></label>
+<label>Fichier de clé privée (tools/license-private.pem)
+<input id="pem" type="file" accept=".pem,text/plain" required></label>
+<button id="go" type="submit" disabled>Générer la clé</button>
+</form>
+<label>Clé d'activation à envoyer
+<textarea id="out" readonly></textarea></label>
+<button id="copy" type="button" disabled>Copier</button>
+<div id="status" role="alert"></div>
+<p>Le nom doit être exact (casse et espaces compris). Si le navigateur est trop ancien, utilisez <code>node tools/keygen.js --shop "…" --machine …</code>.</p>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var enc = new TextEncoder();
+  var dec = new TextDecoder();
+  var key = null;
+
+  function b64urlBytes(bytes) {
+    var bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function b64url(str) { return b64urlBytes(enc.encode(str)); }
+  function status(msg) { $('status').textContent = msg || ''; }
+
+  $('pem').addEventListener('change', async function (e) {
+    key = null;
+    $('go').disabled = true;
+    status('');
+    var file = e.target.files[0];
+    if (!file) return;
+    try {
+      var pem = dec.decode(await file.arrayBuffer());
+      var b64 = pem.replace(/-----[^-]+-----/g, '').replace(/\s+/g, '');
+      var raw = atob(b64);
+      var der = new Uint8Array(raw.length);
+      for (var i = 0; i < raw.length; i++) der[i] = raw.charCodeAt(i);
+      key = await crypto.subtle.importKey('pkcs8', der, { name: 'Ed25519' }, false, ['sign']);
+      $('go').disabled = false;
+    } catch (err) {
+      status('Clé privée illisible ou Ed25519 non pris en charge par ce navigateur : ' + err.message);
+    }
+  });
+
+  $('form').addEventListener('submit', async function (e) {
+    e.preventDefault();
+    status('');
+    if (!key) { status('Chargez d’abord la clé privée.'); return; }
+    var shop = $('shop').value.trim();
+    var machine = $('machine').value.trim().toUpperCase();
+    if (!shop || !machine) { status('Renseignez le nom et le code machine.'); return; }
+    try {
+      var payload = ['VLL1', b64url(shop), b64url(machine)].join('.');
+      var sig = new Uint8Array(await crypto.subtle.sign('Ed25519', key, enc.encode(payload)));
+      $('out').value = payload + '.' + b64urlBytes(sig);
+      $('copy').disabled = false;
+      $('out').focus();
+      $('out').select();
+    } catch (err) {
+      status('Échec de la signature : ' + err.message);
+    }
+  });
+
+  $('copy').addEventListener('click', async function () {
+    var out = $('out');
+    try {
+      await navigator.clipboard.writeText(out.value);
+    } catch (err) {
+      out.focus();
+      out.select();
+      document.execCommand('copy');
+    }
+    status('Clé copiée.');
+  });
+})();
+</script>
+</body>
+</html>

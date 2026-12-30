@@ -1,0 +1,224 @@
+
+=== style.css (69) ===
+#scanner-receiver { left: -9999px }
+.header-actions { margin-left: auto }
+.btn::before { left: 0 }
+.btn-group .btn { border-right: 1px solid rgba(255,255,255,0.2) }
+.btn-group .btn:last-child { border-right: none }
+#barcode-suggestions { left: 0; right: 0 }
+.checkout-left .table-wrap th { text-align: left }
+.quick-sale-badge { margin-left: 4px }
+.payment-row input { text-align: right }
+.fast-clients-cols { padding-right: 2px }
+.fast-card-time { text-align: right }
+.fast-cash-row input { text-align: right }
+.inventory-right .table-wrap th { text-align: left }
+.inventory-right .table-wrap tr:hover td { transform: translateX(4px) }
+.customer-item:hover { transform: translateX(8px) }
+.customer-item .debt { margin-right: 12px }
+.analytics-card::before { left: 0; right: 0 }
+.analytics-table-wrap th { text-align: left }
+.analytics-table-wrap tr:hover td { transform: translateX(4px) }
+.sales-metric-card::before { left: 0; right: 0 }
+.sales-table thead th { text-align: left }
+#sale-details-modal th { text-align: left }
+.toggle-thumb { left: 2px }
+.toggle-label input:checked + .toggle-track .toggle-thumb { transform: translateX(16px) }
+.settings-bar-actions { margin-left: auto }
+.help-icon { margin-left: 3px }
+.help-icon .tooltip-text { left: 50%; transform: translateX(-50%) }
+.help-icon .tooltip-text::after { left: 50%; margin-left: -4px }
+.toast-container { left: 28px }
+.toast::before { left: -100% }
+.toast.success { border-left: 5px solid #2ecc71 }
+.toast.error { border-left: 5px solid #ff4757 }
+.toast.info { border-left: 5px solid #2dd4bf }
+.toast.warning { border-left: 5px solid #ffa502 }
+.modal-overlay { left: 0 }
+.partial-payment-row input { text-align: right }
+#partial-payment-remaining { text-align: right }
+.toast-container { left: 16px }
+#print-root { left: 0 !important }
+.sales-table-container th { text-align: left }
+.text-right { text-align: right }
+.analytics-section-title::before { left: 0 }
+.period-card::before { left: 0; right: 0 }
+.lock-screen { left: 0; right: 0 }
+.supplier-item:hover { transform: translateX(6px) }
+.user-item:hover { transform: translateX(4px) }
+.history-sale-detail th { text-align: left }
+.history-sale-detail th.num, .history-sale-detail td.num, .history-sale-detail th.right, .history-sale-detail td.right { text-align: right }
+.history-sale-summary { text-align: right }
+.promo-item:hover { transform: translateX(4px) }
+.promo-badge { margin-left: 4px }
+.variant-item .type-badge { margin-left: 8px }
+.variant-picker-btn { text-align: left }
+.history-sale-summary { text-align: left }
+.promo-badge { margin-left: 4px }
+.quick-boxes-layer-btn { margin-left: auto }
+.quick-boxes-row { padding-right: 4px }
+.quick-box { text-align: left }
+.quick-box-menu-item { text-align: left }
+.quick-box-result { text-align: left }
+.settings-guide { border-left:3px solid var(--theme-secondary,#5b9bd5) }
+.return-panel { left: 50% }
+.return-line-total { text-align: right }
+/* Simplified return mode: red return lines inside the normal cart */ .cart-return-line > td { border-left: 3px solid var(--danger, #e74c3c) }
+body.structure-alternative .app-header .header-actions { margin-left: 0 }
+details.cash-session > summary::after { margin-left: auto }
+#cash-panel .table-wrap th { text-align: left }
+#print-root .item-total { text-align: right }
+#print-root .items-count { text-align: right }
+
+=== modern-enhancements.css (7) ===
+.btn-context-item { text-align: left }
+.btn-context-item .ctx-kbd { margin-left: auto }
+.btn-context-hidden-item { text-align: left }
+.btn-context-recording { left: 50%; transform: translateX(-50%) }
+.btn-context-recording-esc { padding-left: 10px; border-left: 1px solid rgba(255, 255, 255, 0.3) }
+.btn-custom-row-actions { margin-left: auto }
+body.dark-mode .hub-view-btn + .hub-view-btn { border-left-color: var(--theme-border) !important }
+
+=== modern-views.css (105) ===
+.settings-sidebar::before { left: -60px }
+.settings-sidebar::after { right: -70px }
+.settings-nav-item { text-align: left }
+.settings-nav-item:hover { transform: translateX(2px) }
+.settings-card::before { left: 0; right: 0 }
+.settings-toggle-row .toggle-thumb { left: 2px }
+.settings-toggle-row .toggle-label input:checked + .toggle-track .toggle-thumb { transform: translateX(18px) }
+.settings-bar-actions { margin-left: auto }
+.analytics-hero::before { right: -80px }
+.analytics-hero::after { right: 120px }
+.kpi-card::after { right: -24px }
+.period-card::before { left: 0; right: 0 }
+.ac-toggles { margin-left: auto }
+.analytics-table th { text-align: left }
+.ls-time { margin-left: auto }
+.clock-display { margin-left: 4px }
+.backup-status-dot { margin-left: 2px }
+.ctr-label { text-align: right }
+.ctr-revenue { text-align: right }
+.ctr-profit { text-align: right }
+.gtr-label { text-align: right }
+.gtr-revenue { text-align: right }
+.gtr-profit { text-align: right }
+.gtr-margin { text-align: right }
+.db-th-left { text-align: left }
+.db-th-right { text-align: right }
+.db-td-right { text-align: right }
+.db-td-revenue { text-align: right }
+.db-td-expense { text-align: right }
+.db-td-profit { text-align: right }
+.db-td-margin { text-align: right }
+.db-total-value { text-align: right }
+.db-total-revenue { text-align: right }
+.db-total-expense { text-align: right }
+.db-total-profit { text-align: right }
+.db-total-margin { text-align: right }
+.db-td-discount { text-align: right }
+.db-total-discount { text-align: right }
+.db-row-c0 { border-left: 5px solid #2563eb }
+.db-row-c1 { border-left: 5px solid #dc2626 }
+.db-row-c2 { border-left: 5px solid #16a34a }
+.db-row-c3 { border-left: 5px solid #ea580c }
+.db-row-c4 { border-left: 5px solid #9333ea }
+.db-row-c5 { border-left: 5px solid #0891b2 }
+.db-row-c6 { border-left: 5px solid #059669 }
+.db-row-c7 { border-left: 5px solid #e11d48 }
+.db-row-c8 { border-left: 5px solid #ca8a04 }
+.db-row-c9 { border-left: 5px solid #7c3aed }
+.db-day-arrow { margin-right: 6px }
+.sh-revenue, .sh-profit, .sh-remaining { text-align: right }
+.period-card::before { left: 0; right: 0 }
+.ad-collapse-btn { text-align: left }
+.ad-collapse-sub { margin-left: 4px }
+.appearance-hero::after { right: -60px }
+#theme-selector .theme-card .theme-card-badge { margin-left: auto }
+.structure-card-check { right: 10px }
+body.structure-alternative .app-header { left: 0 }
+body.structure-alternative .nav-tab { text-align: left }
+body.structure-alternative .main-container { margin-left: 212px }
+body.structure-alternative.structure-collapsed .main-container { margin-left: 64px }
+.expense-hero-glow { right: -80px }
+.expense-switch::after { left: 3px }
+.expense-recurring input:checked + .expense-switch::after, .expense-affect input:checked + .expense-switch::after { transform: translateX(17px) }
+.expense-switch--mini::after { left: 3px }
+.expense-recurring input:checked + .expense-switch--mini::after, .expense-affect input:checked + .expense-switch--mini::after { transform: translateX(14px) }
+.expense-cat-list { padding-right: 2px }
+.expense-recur-tag { margin-left: 6px }
+.expense-help { margin-left: 4px }
+.expense-affect .expense-help--inline { margin-left: 6px }
+.expense-help-popover { text-align: left }
+.ri-suggestion-item > span:last-child, .ric-item > span:last-child { margin-left: 10px }
+#supplier-hub-bills .hub-bill[class*="hub-bill-c"] { border-left-width: 5px }
+#supplier-hub-bills .hub-bill-c0 { border-left-color: #d1d1d1 }
+#supplier-hub-bills .hub-bill-c1 { border-left-color: #c4c4c4 }
+#supplier-hub-bills .hub-bill-c2 { border-left-color: #b8b8b8 }
+#supplier-hub-bills .hub-bill-c3 { border-left-color: #ababab }
+#supplier-hub-bills .hub-bill-c4 { border-left-color: #9e9e9e }
+#supplier-hub-bills .hub-bill-c5 { border-left-color: #919191 }
+#supplier-hub-bills .hub-bill-c6 { border-left-color: #848484 }
+#supplier-hub-bills .hub-bill-c7 { border-left-color: #777777 }
+#supplier-hub-bills .hub-bill-c8 { border-left-color: #6a6a6a }
+#supplier-hub-bills .hub-bill-c9 { border-left-color: #5d5d5d }
+#supplier-hub-bills .hub-bill--open { border-left-width: 6px }
+.hub-bill-toolbar .hub-add-item { margin-left: auto }
+.hub-view-btn + .hub-view-btn { border-left: 1px solid #e6e0f5 }
+#supplier-hub-bills.hub-bills--grid .hub-bill { border-left-width: 1px }
+#supplier-hub-bills.hub-bills--grid .hub-bill-toolbar .hub-add-item { margin-left: 0 }
+.ex2-kpi::before { left: 0 }
+.ex2-search-ic { left: 10px }
+.ex2-link { text-align: left }
+.ex2-table th { text-align: left }
+.ex2-col-amount, .ex2-cell-amount { text-align: right }
+.ex2-col-actions, .ex2-cell-actions { text-align: right }
+.ex2-cur { margin-left: 2px }
+.ex2-row-badge--recur { margin-left: 6px }
+.ex2-list-total strong { margin-left: 4px }
+.ex2-amount-wrap input { padding-right: 42px }
+.ex2-amount-cur { right: 10px }
+.ex2-breakdown-block { border-left: 1px solid var(--theme-border, #eef0f6); padding-left: 16px }
+.ex2-hint { text-align: right }
+.ex2-breakdown { padding-right: 3px }
+.ex2-break-row { text-align: left }
+.ex2-break-pct { text-align: right }
+.ex2-breakdown-block { border-left: none; padding-left: 0 }
+.quick-boxes-expand-btn { margin-left: auto }
+
+=== classic-pos.css (35) ===
+.classic-table th { text-align: left }
+.classic-table .classic-td-num { text-align: right }
+.classic-table input.classic-cell-input { text-align: right }
+.classic-table input.classic-qty-input, .classic-table input.classic-reduced-input { text-align: right }
+.classic-cat-btn { text-align: left }
+.classic-modal-btn { text-align: left }
+.classic-modal-input { text-align: right }
+.classic-search-item { text-align: left }
+html body.structure-classic .nav-tab { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .header-btn, html body.structure-classic .header-btn-wide, html body.structure-classic .header-btn-icon { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .header-btn:active, html body.structure-classic .header-btn-wide:active, html body.structure-classic .header-btn-icon:active { border-left-color: #404040; border-right-color: #fff }
+html body.structure-classic .btn { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .btn:active { border-left-color: #404040; border-right-color: #fff }
+html body.structure-classic .btn-primary { border-left-color: #6666ff; border-right-color: #000040 }
+html body.structure-classic .btn-success { border-left-color: #33a333; border-right-color: #004000 }
+html body.structure-classic .btn-danger { border-left-color: #ff6666; border-right-color: #600000 }
+html body.structure-classic .btn-warning { border-left-color: #e08040; border-right-color: #603000 }
+html body.structure-classic .btn-icon { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic input, html body.structure-classic select, html body.structure-classic textarea { border-left-color: #404040; border-right-color: #d4d0c8 }
+html body.structure-classic .panel, html body.structure-classic .main-panel, html body.structure-classic .cart-split-panel, html body.structure-classic .quick-panel, html body.structure-classic .checkout-left, html body.structure-classic .checkout-right, html body.structure-classic .summary-block, html body.structure-classic .inventory-left, html body.structure-classic .inventory-right, html body.structure-classic .customers-left, html body.structure-classic .customers-right, html body.structure-classic .suppliers-left, html body.structure-classic .suppliers-right, html body.structure-classic .settings-panel, html body.structure-classic .settings-card, html body.structure-classic .promotions-container, html body.structure-classic .structure-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .modal-overlay .modal { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .modal-close { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .toast-success { border-left: 4px solid #008000 }
+html body.structure-classic .toast-error { border-left: 4px solid #c00000 }
+html body.structure-classic .toast-warning { border-left: 4px solid #b06000 }
+html body.structure-classic .toast-info { border-left: 4px solid #000080 }
+html body.structure-classic ::-webkit-scrollbar-thumb { border-left-color: #d4d0c8 }
+html body.structure-classic .settings-sidebar { border-left-color: #6666ff; border-right-color: #000040 }
+html body.structure-classic .settings-nav-item { text-align: left }
+html body.structure-classic .structure-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .theme-grid .theme-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .inventory-stats, html body.structure-classic .customers-list-wrap, html body.structure-classic .search-box { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .kpi-card, html body.structure-classic .period-card, html body.structure-classic .key-card, html body.structure-classic .inventory-card, html body.structure-classic .analytics-chart-card, html body.structure-classic .analytics-table-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .payment-section { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .classic-meta-field input, html body.structure-classic .classic-modal-input { text-align: right }

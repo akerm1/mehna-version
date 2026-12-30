@@ -1,0 +1,1091 @@
+[
+  {
+    "text": "!DOCTYPE html>",
+    "files": [
+      "index.html",
+      "js/transactions/print.js",
+      "js/transactions/zreport.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "Vollar POS",
+    "files": [
+      "index.html"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "+213 5XX XX XX XX",
+    "files": [
+      "index.html"
+    ],
+    "kinds": [
+      "html-attr:placeholder"
+    ]
+  },
+  {
+    "text": "WhatsApp : +213 676 13 93 09",
+    "files": [
+      "index.html"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "!-- CONTROLS -->",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"checkbox\" id=\"ac-toggle-grid\"",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"checkbox\" id=\"ac-toggle-labels\"",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"checkbox\" id=\"ac-toggle-legend\"",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"checkbox\" id=\"ac-toggle-animate\"",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "!-- SLIDERS -->",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "\" style=\"cursor:pointer;\">",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "!-- MAIN CHART -->",
+    "files": [
+      "js/analytics/analytics-charts.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "span class=\"",
+    "files": [
+      "js/analytics/analytics-core.js",
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": ") stock:",
+    "files": [
+      "js/analytics/analytics-delete-stock.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "<tr class=\"customer-group-header\"><td colspan=\"10\"><strong>${}</strong></td></tr>",
+    "files": [
+      "js/analytics/analytics-optimized.js"
+    ],
+    "kinds": [
+      "template"
+    ]
+  },
+  {
+    "text": "<span class=\"an-badge an-badge-promo\" title=\"${} ${} ${} (${} ${})\">🏷️ −${}</span>",
+    "files": [
+      "js/analytics/analytics-optimized.js"
+    ],
+    "kinds": [
+      "template"
+    ]
+  },
+  {
+    "text": "<tr data-sale-id=\"${}\" class=\"${}\"> <td><div class=\"sale-id-row\"><span class=\"sale-id\">#${}${}</span>${}${}${}${} <button type=\"button\" class=\"an-btn an-btn-restore\" data-sale-id=\"${}\" title=\"${}\">↩</button> <button type=\"button\" class=\"an-btn an-btn-edit\" data-sale-id=\"${}\" title=\"${}\">✏️</button> <button type=\"button\" class=\"an-btn an-btn-delete\" data-sale-id=\"${}\" title=\"${}\">🗑</button> </div></td> <td><div class=\"date-cell\"><div class=\"date-main\">${}</div><div class=\"date-time\">${}</div></div></td> <td class=\"customer-cell\">${}</td> <td class=\"items-cell\" title=\"${}\">${}</td> <td class=\"amount-cell\"><strong>${}</strong></td> <td class=\"amount-cell paid\">${}</td> <td class=\"amount-cell${}\">${}</td> <td class=\"profit-cell ${}\">${}</td> <td class=\"margin-cell\">${}%</td> <td class=\"status-cell\"><span class=\"${}\">${}</span></td> </tr>",
+    "files": [
+      "js/analytics/analytics-optimized.js"
+    ],
+    "kinds": [
+      "template"
+    ]
+  },
+  {
+    "text": "<tr class=\"customer-total-row\"><td colspan=\"4\" class=\"ctr-label\">${} ${}:</td><td class=\"ctr-revenue\">${}</td><td colspan=\"2\"></td><td class=\"ctr-profit\">${}</td><td colspan=\"2\"></td></tr>",
+    "files": [
+      "js/analytics/analytics-optimized.js"
+    ],
+    "kinds": [
+      "template"
+    ]
+  },
+  {
+    "text": "<tr class=\"grand-total-row\"><td colspan=\"4\" class=\"gtr-label\">${}</td><td class=\"gtr-revenue\">${}</td><td colspan=\"2\"></td><td class=\"gtr-profit\">${}</td><td class=\"gtr-margin\">${}%</td><td></td></tr>",
+    "files": [
+      "js/analytics/analytics-optimized.js"
+    ],
+    "kinds": [
+      "template"
+    ]
+  },
+  {
+    "text": "<tr class=\"grand-total-row\"><td colspan=\"10\" class=\"gtr-label\" style=\"font-weight:500;\">${}</td></tr>",
+    "files": [
+      "js/analytics/analytics-optimized.js"
+    ],
+    "kinds": [
+      "template"
+    ]
+  },
+  {
+    "text": "strong id=\"",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "span id=\"",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button class=\"sh-btn sh-btn-restore\" onclick=\"event.stopPropagation();restoreTransactionToCart(",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "span class=\"ls-client-name\" onclick=\"window.viewCustomerLastPurchase('",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button type=\"button\" class=\"ls-act-btn ls-act-restore\" onclick=\"event.stopPropagation(); restoreTransactionToCart(",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": ", barcode:",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": ", qty:",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "input type=\"text\" class=\"edit-item-search\" placeholder=\"",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"text\" class=\"edit-item-name\" placeholder=\"",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "Escape",
+    "files": [
+      "js/analytics/analytics-ui.js",
+      "js/bootstrap/app-setup.js",
+      "js/cart/cart-meter.js",
+      "js/cart/cart-name-style.js",
+      "js/cart/quick-boxes.js",
+      "js/core/confirm-modal.js",
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "js/scanner/scanner-setup.js",
+      "js/suppliers/name-word-suggest.js",
+      "js/suppliers/suppliers.js",
+      "js/views/button-context.js",
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Enter",
+    "files": [
+      "js/analytics/analytics-ui.js",
+      "js/auth/auth.js",
+      "js/bootstrap/app-setup.js",
+      "js/cart/cart-meter.js",
+      "js/cart/cart-render.js",
+      "js/core/confirm-modal.js",
+      "js/customers/customers-payment.js",
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "js/inventory/inventory-categories.js",
+      "js/inventory/inventory-list.js",
+      "js/scanner/scanner-setup.js",
+      "js/settings/scanner-settings.js",
+      "js/suppliers/name-word-suggest.js",
+      "js/suppliers/suppliers.js",
+      "js/views/button-context.js",
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "input type=\"text\" class=\"edit-item-name\" value=\"",
+    "files": [
+      "js/analytics/analytics-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "Voyllar POS",
+    "files": [
+      "js/analytics/day-export.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Backspace",
+    "files": [
+      "js/auth/auth.js",
+      "js/cart/cart-meter.js",
+      "js/views/button-context.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "div class=\"user-avatar\" style=\"background:",
+    "files": [
+      "js/auth/users.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button class=\"btn btn-sm btn-info\" onclick=\"showUserAuditLog(",
+    "files": [
+      "js/auth/users.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "Delete",
+    "files": [
+      "js/cart/cart-meter.js",
+      "js/settings/keyboard.js",
+      "js/views/button-context.js",
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Tahoma",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Serif",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Georgia, \"Times New Roman\", serif",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Mono",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Impact",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "!important; border-color:",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "\"] .quick-box-name{color:",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "\"] .quick-box-price{color:",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "\"] .quick-box-plus{color:",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "\"] .quick-box-out{color:",
+    "files": [
+      "js/cart/cart-name-style.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "input type=\"number\" class=\"reduced-price-input",
+    "files": [
+      "js/cart/cart-render.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "\" min=\"0\">",
+    "files": [
+      "js/cart/cart-render.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button class=\"btn-qty\" data-index=\"",
+    "files": [
+      "js/cart/cart-render.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "\" data-delta=\"1\">+",
+    "files": [
+      "js/cart/cart-render.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button class=\"btn-delete-row\" data-index=\"",
+    "files": [
+      "js/cart/cart-render.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"number\" class=\"reduced-price-input quick-reduced-price-input",
+    "files": [
+      "js/cart/cart-render.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "\" data-delta=\"1\" data-target=\"quick\">+",
+    "files": [
+      "js/cart/cart-render.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "2e 0%,",
+    "files": [
+      "js/cart/fast-clients.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "!doctype html>",
+    "files": [
+      "js/cash/cash-session.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "IDB request failed",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "IDB transaction error",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "IDB transaction aborted",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "), reopening and retrying",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "IDB retry failed for",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "items from",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "sales in range",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Unknown op:",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "IDB op failed",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "IDB multi-op transaction error",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "IDB multi-op transaction aborted",
+    "files": [
+      "js/core/database.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "key \"",
+    "files": [
+      "js/core/language.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "— French fallback used.",
+    "files": [
+      "js/core/language.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "— POS TERMINAL",
+    "files": [
+      "js/core/language.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Voyllar",
+    "files": [
+      "js/core/license-data.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "; Max-Age=315360000; path=/; SameSite=Lax",
+    "files": [
+      "js/core/license.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "button onclick=\"event.stopPropagation(); deleteSale(",
+    "files": [
+      "js/customers/customers-detail.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button class=\"view-btn\" onclick=\"window._customer.view(",
+    "files": [
+      "js/customers/customers-list.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "span class=\"ex2-chart-bar-fill",
+    "files": [
+      "js/expenses/expenses-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "span style=\"width:",
+    "files": [
+      "js/expenses/expenses-ui.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "; display: inline-block; \">",
+    "files": [
+      "js/inventory/inventory-categories.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "Image read failed",
+    "files": [
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "span class=\"category-tag\" style=\" background:",
+    "files": [
+      "js/inventory/inventory-list.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "btn btn-primary btn-sm",
+    "files": [
+      "js/settings/backup-restore.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "btn btn-danger btn-sm",
+    "files": [
+      "js/settings/backup-restore.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "form-group full",
+    "files": [
+      "js/settings/backup-restore.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "btn btn-secondary btn-sm",
+    "files": [
+      "js/settings/backup-restore.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Tab",
+    "files": [
+      "js/settings/keyboard.js",
+      "js/suppliers/name-word-suggest.js",
+      "js/views/button-context.js",
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Optimized database with",
+    "files": [
+      "js/settings/settings.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Cache cleared",
+    "files": [
+      "js/settings/settings.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Exported",
+    "files": [
+      "js/settings/settings.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "log entries",
+    "files": [
+      "js/settings/settings.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "all 0.15s ease",
+    "files": [
+      "js/settings/themes-data.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Shopify",
+    "files": [
+      "js/settings/themes-data.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "all 0.2s ease-out",
+    "files": [
+      "js/settings/themes-data.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Lightspeed",
+    "files": [
+      "js/settings/themes-data.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "; border-radius:",
+    "files": [
+      "js/settings/themes.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "expense-move-overlay supplier-detail-overlay",
+    "files": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "expense-move-overlay supplier-add-product-overlay",
+    "files": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "button onclick=\"openSupplierDetail(",
+    "files": [
+      "js/suppliers/suppliers.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button class=\"expense-btn expense-btn--ghost sd-edit-btn\" onclick=\"openSupplierReceptionEdit(",
+    "files": [
+      "js/suppliers/suppliers.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"text\" class=\"ri-search\" placeholder=\"",
+    "files": [
+      "js/suppliers/suppliers.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"text\" class=\"ri-name\" placeholder=\"",
+    "files": [
+      "js/suppliers/suppliers.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "🏦 CCP",
+    "files": [
+      "js/transactions/payment.js",
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "📱 BaridiMob",
+    "files": [
+      "js/transactions/payment.js",
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Fatima Benali",
+    "files": [
+      "js/transactions/print.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Mouchoir 50pcs",
+    "files": [
+      "js/transactions/print.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Écharpe en soie",
+    "files": [
+      "js/transactions/print.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Ruban satiné 3m",
+    "files": [
+      "js/transactions/print.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Boutons perle lot",
+    "files": [
+      "js/transactions/print.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "button class=\"btn-variant-edit\" data-variant-id=\"",
+    "files": [
+      "js/transactions/variants.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "span class=\"stock\" style=\"",
+    "files": [
+      "js/transactions/variants.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "Shift",
+    "files": [
+      "js/views/button-context.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Control",
+    "files": [
+      "js/views/button-context.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Alt",
+    "files": [
+      "js/views/button-context.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Meta",
+    "files": [
+      "js/views/button-context.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "Caps Lk",
+    "files": [
+      "js/views/button-context.js"
+    ],
+    "kinds": [
+      "js-string"
+    ]
+  },
+  {
+    "text": "input type=\"number\" class=\"classic-qty-input\" data-index=\"",
+    "files": [
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "input type=\"number\" class=\"classic-reduced-input",
+    "files": [
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  },
+  {
+    "text": "button class=\"classic-row-del\" type=\"button\" data-index=\"",
+    "files": [
+      "js/views/classic-pos.js"
+    ],
+    "kinds": [
+      "html-text"
+    ]
+  }
+]

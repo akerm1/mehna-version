@@ -1,0 +1,73 @@
+expenseHelpCategories	أدر فئاتك المخصصة إضافة إلى الفئات الافتراضية. اكتب اسماً ثم اضغط + لإضافته.
+expenseHelpDay	يعرض تفصيل وإجمالي المصاريف المسجّلة للتاريخ المختار.
+expenseHelpHistory	قائمة بجميع المصاريف. استخدم المرشحات (من، إلى، الفئة) لتدقيق البحث.
+expenseHelpAffectProfit	فعّل هذا الخيار لتُخصم المصاريف من الربح الصافي في الإحصائيات وتقرير Z.
+supplierHubEditDate	✏️ التاريخ
+supplierManagementSub	أدر مورّديك وسجّل فواتير استلامهم.
+suppliersListTitle	📋 قائمة المورّدين
+showIcons	عرض الأيقونات
+fontSize	حجم الخط
+askCustomerPrompt	لم يتم اختيار عميل. هل تريد متابعة عملية البيع بدون عميل؟
+defaultPayment	الدفع الافتراضي
+quickCustomerEnabled	العميل السريع مفعّل
+quickCustomerName	اسم العميل السريع
+trackBatches	تتبع الدفعات/التواريخ
+defaultUnit	الوحدة الافتراضية
+receiptHeader	رأس الإيصال
+receiptFooter	تذييل الإيصال
+receiptLogo	شعار الإيصال
+copies	النسخ
+autoBackup	النسخ الاحتياطي التلقائي
+cloudSync	المزامنة السحابية
+dbSize	حجم قاعدة البيانات
+clearCache	تفريغ الذاكرة المؤقتة
+resetAllData	إعادة تعيين الكل
+receivedLabel	الإيرادات المحصّلة
+salesValueLabel	المبيعات (القيمة)
+debtCreatedLabel	الديون المُنشأة
+valueStockSaleLabel	قيمة المخزون (البيع)
+valueStockPurchaseLabel	قيمة المخزون (الشراء)
+dailyDetailTitle	📊 التفصيل اليومي
+recentSalesTitle	🕒 آخر المبيعات
+debtsByCustomerTitle	💳 الديون حسب العميل
+categorySalesTitle	المبيعات حسب الفئة
+hourlySalesTitle	المبيعات حسب الساعة
+weekdaySalesTitle	المبيعات حسب يوم الأسبوع
+trendTitle	الإيرادات والربح
+remainingColumn	المتبقي
+noDebts	لا توجد ديون جارية
+btnContextTitle	تخصيص الزر
+btnContextColorDefault	افتراضي
+btnContextColorGreen	أخضر
+btnContextColorRed	أحمر
+btnContextColorOrange	برتقالي
+btnContextColorBlue	أزرق
+btnContextColorPurple	بنفسجي
+btnContextColorGray	رمادي
+btnContextColorBordeaux	خمري
+btnContextColorTurquoise	فيروزي
+packConversionTitle	📦 البيع بالوحدات
+packConversionHistory	📦 سجل التحويلات
+auditPackConversion	فتح عبوة
+quickBoxesLayerLabel	{{layer}} ⇄ {{other}}
+backupAutoDesc	نسخ احتياطي تلقائي للبيانات بعد كل عملية بيع
+cloudToggleDesc	في المتصفح فقط: يحفظ النسخ الاحتياطية في مجلد مختار. غير مستخدم في النسخة المثبّتة (انظر التصدير الساعي).
+returnModeTitle	↩️ إرجاع منتج
+returnOriginalSalePlaceholder	عملية البيع الأصلية (رقم) — اختياري
+returnSearchPlaceholder	امسح أو أدخل رمزاً شريطياً…
+confirmReturn	✅ تأكيد الإرجاع
+noReturnItems	لا توجد مقالات للإرجاع
+returnVariantRequired	هذا المنتج له متغيرات: امسح متغيراً محدداً
+returnConfirmMsg	تأكيد إرجاع {count} مقال/مقالات مقابل استرداد {total} {currency}؟\n\nسيُعاد ضبط المخزون.
+returnRemoveItem	إزالة المقال
+auditSaleRefunded	تم تسجيل الإرجاع
+returnsHistoryBtn	📋 الإرجاعات
+cashType_expense	مصروف
+cashType_layaway_deposit	دفعة مقدمة
+cashType_layaway_settle	تسوية
+cashHelpOpen	ضع هنا المبلغ الذي تتركه في الدرج في بداية اليوم (لإرجاع الباقي)، ثم اضغط لفتح الصندوق.
+cashHelpIn	يضيف أموالاً إلى درج الصندوق (مثال: إيداع). اكتب المبلغ ثم اضغط.
+cashHelpOut	يسحب أموالاً من الدرج (مثال: شراء عاجل نقداً). اكتب المبلغ ثم اضغط.
+cashHelpClose	احسب المبلغ الفعلي في الدرج، اكتب المبلغ، ثم اضغط: يقارنه التطبيق بالمبلغ المتوقع ويحسب الفارق.
+cashHelpX	يطبع حالة الصندوق منتصف اليوم دون إغلاقه.
+cashHelpZ	يطبع تقرير Z الرسمي ويقفل اليوم: لا يمكن إجراء أي بيع اليوم.

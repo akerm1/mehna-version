@@ -1,0 +1,192 @@
+
+=== style.css (55) ===
+#scanner-receiver { left: -9999px }
+.btn { text-align: center }
+.btn::before { left: 0 }
+.btn-group .btn:last-child { border-right: none }
+.checkout-left .table-wrap th { text-align: left }
+.quick-sale-badge { margin-left: 4px }
+.last-scanned-item { text-align: center }
+.checkout-action-bar-side .action-buttons .btn { text-align: center }
+.fast-clients-cols { padding-right: 2px }
+.fast-card-time { text-align: right }
+.reduced-price-input { text-align: center }
+.inventory-right .table-wrap tr:hover td { transform: translateX(4px) }
+.analytics-card::before { left: 0; right: 0 }
+.analytics-table-wrap tr:hover td { transform: translateX(4px) }
+#sale-details-modal th { text-align: left }
+.category-card { text-align: center }
+.toggle-label input:checked + .toggle-track .toggle-thumb { transform: translateX(16px) }
+.stat-card { text-align: center }
+.help-icon .tooltip-text::after { left: 50%; margin-left: -4px }
+100% { left: 100% }
+.toast.success { border-left: 5px solid #2ecc71 }
+.toast.info { border-left: 5px solid #2dd4bf }
+to { transform: translateX(0) }
+.modal-overlay { left: 0 }
+.partial-payment-row input { text-align: right }
+.toast-container { left: 16px }
+#print-root { left: 0 !important }
+.inventory-card { text-align: center }
+.text-center { text-align: center }
+.empty-state { text-align: center }
+.analytics-section-title::before { left: 0 }
+.period-card::before { left: 0; right: 0 }
+.metric-mini { text-align: center }
+.lock-screen { left: 0; right: 0 }
+.lock-content { text-align: center }
+.pin-error { text-align: center }
+.history-sale-detail th.num, .history-sale-detail td.num, .history-sale-detail th.right, .history-sale-detail td.right { text-align: right }
+.empty-state { text-align: center }
+.variant-item .type-badge { margin-left: 8px }
+.quick-boxes-layer-btn { margin-left: auto }
+.quick-box { text-align: left }
+.quick-box-menu-item { text-align: left }
+.quick-box-results-empty { text-align: center }
+.settings-guide { border-left:3px solid var(--theme-secondary,#5b9bd5) }
+.return-panel { left: 50% }
+/* Simplified return mode: red return lines inside the normal cart */
+.cart-return-line > td { border-left: 3px solid var(--danger, #e74c3c) }
+body.structure-alternative .app-header .nav-tab { text-align: center }
+details.cash-session > summary::after { margin-left: auto }
+#cash-panel .table-wrap th { text-align: left }
+#print-root .shop-name { text-align: center }
+#print-root .datetime { text-align: center }
+#print-root .item-price { text-align: center }
+#print-root .items-count { text-align: right }
+#print-root .amount-box { text-align: center }
+#print-root .qr-wrapper { text-align: center }
+
+=== modern-enhancements.css (6) ===
+.btn-context-item { text-align: left }
+.btn-context-item .ctx-kbd { margin-left: auto }
+.btn-context-recording { left: 50%; transform: translateX(-50%) }
+to { transform: translateX(-50%) translateY(0) }
+.btn-context-recording-esc { padding-left: 10px; border-left: 1px solid rgba(255, 255, 255, 0.3) }
+body.dark-mode .hub-view-btn + .hub-view-btn { border-left-color: var(--theme-border) !important }
+
+=== modern-views.css (70) ===
+.settings-sidebar::before { left: -60px }
+.settings-nav-item:hover { transform: translateX(2px) }
+.settings-card::before { left: 0; right: 0 }
+.settings-toggle-row .toggle-thumb { left: 2px }
+.settings-toggle-row .toggle-label input:checked + .toggle-track .toggle-thumb { transform: translateX(18px) }
+.settings-panel .stat-card { text-align: center }
+.analytics-hero::before { right: -80px }
+.kpi-card::after { right: -24px }
+.period-card::before { left: 0; right: 0 }
+.ac-toggles { margin-left: auto }
+.ac-ring-card { text-align: center }
+.analytics-table th { text-align: left }
+.empty-last-sold { text-align: center }
+.backup-status-dot { margin-left: 2px }
+.ctr-revenue { text-align: right }
+.gtr-label { text-align: right }
+.gtr-profit { text-align: right }
+.db-th-right { text-align: right }
+.db-td-right { text-align: right }
+.db-td-expense { text-align: right }
+.db-td-margin { text-align: right }
+.db-total-revenue { text-align: right }
+.db-total-profit { text-align: right }
+.db-td-discount { text-align: right }
+.db-empty { text-align: center }
+.db-row-c0 { border-left: 5px solid #2563eb }
+.db-row-c1 { border-left: 5px solid #dc2626 }
+.db-row-c2 { border-left: 5px solid #16a34a }
+.db-row-c3 { border-left: 5px solid #ea580c }
+.db-row-c4 { border-left: 5px solid #9333ea }
+.db-row-c5 { border-left: 5px solid #0891b2 }
+.db-row-c6 { border-left: 5px solid #059669 }
+.db-row-c7 { border-left: 5px solid #e11d48 }
+.db-row-c8 { border-left: 5px solid #ca8a04 }
+.db-row-c9 { border-left: 5px solid #7c3aed }
+.db-day-arrow { margin-right: 6px }
+.db-day-empty { text-align: center }
+.sh-revenue, .sh-profit, .sh-remaining { text-align: right }
+.period-card::before { left: 0; right: 0 }
+.ad-collapse-btn { text-align: left }
+.ad-collapse-sub { margin-left: 4px }
+.appearance-hero::after { right: -60px }
+.structure-card-check { right: 10px }
+body.structure-alternative .app-header { left: 0 }
+body.structure-alternative .clock-display { text-align: center }
+body.structure-alternative.structure-collapsed .main-container { margin-left: 64px }
+.expense-hero-glow { right: -80px }
+.expense-recurring input:checked + .expense-switch--mini::after,
+.expense-affect input:checked + .expense-switch--mini::after { transform: translateX(14px) }
+.expense-recur-tag { margin-left: 6px }
+.expense-help { margin-left: 4px }
+.expense-affect .expense-help--inline { margin-left: 6px }
+.supplier-detail-empty { text-align: center }
+.sd-count { text-align: center }
+.ri-suggestion-item > span:last-child,
+.ric-item > span:last-child { margin-left: 10px }
+to { transform: translateX(0) scale(1) }
+#supplier-hub-bills .hub-bill-c0 { border-left-color: #d1d1d1 }
+#supplier-hub-bills .hub-bill-c2 { border-left-color: #b8b8b8 }
+#supplier-hub-bills .hub-bill-c4 { border-left-color: #9e9e9e }
+#supplier-hub-bills .hub-bill-c6 { border-left-color: #848484 }
+#supplier-hub-bills .hub-bill-c8 { border-left-color: #6a6a6a }
+#supplier-hub-bills .hub-bill--open { border-left-width: 6px }
+.hub-bill-toolbar .hub-add-item { margin-left: auto }
+.hub-view-btn + .hub-view-btn { border-left: 1px solid #e6e0f5 }
+#supplier-hub-bills.hub-bills--grid .hub-bill { border-left-width: 1px }
+#supplier-hub-bills.hub-bills--grid .hub-bill-toolbar .hub-add-item { margin-left: 0 }
+.ex2-col-amount, .ex2-cell-amount { text-align: right }
+.ex2-amount-cur { right: 10px }
+.ex2-chart-empty { text-align: center }
+.ex2-breakdown { padding-right: 3px }
+.ex2-breakdown-block { border-left: none; padding-left: 0 }
+
+=== classic-pos.css (24) ===
+.classic-table th { text-align: left }
+.classic-table .classic-td-num { text-align: right }
+.classic-empty-row td { text-align: center }
+.classic-row-indicator { text-align: center }
+.classic-this-sale { text-align: center }
+.classic-metric { text-align: center }
+.classic-modal-btn { text-align: left }
+.classic-modal-row .classic-modal-btn { text-align: center }
+.classic-search-item { text-align: left }
+.classic-modal-noresult { text-align: center }
+html body.structure-classic .nav-tab { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .header-btn:active,
+html body.structure-classic .header-btn-wide:active,
+html body.structure-classic .header-btn-icon:active { border-left-color: #404040; border-right-color: #fff }
+html body.structure-classic .btn { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .btn:active { border-left-color: #404040; border-right-color: #fff }
+html body.structure-classic input,
+html body.structure-classic select,
+html body.structure-classic textarea { border-left-color: #404040; border-right-color: #d4d0c8 }
+html body.structure-classic .panel,
+html body.structure-classic .main-panel,
+html body.structure-classic .cart-split-panel,
+html body.structure-classic .quick-panel,
+html body.structure-classic .checkout-left,
+html body.structure-classic .checkout-right,
+html body.structure-classic .summary-block,
+html body.structure-classic .inventory-left,
+html body.structure-classic .inventory-right,
+html body.structure-classic .customers-left,
+html body.structure-classic .customers-right,
+html body.structure-classic .suppliers-left,
+html body.structure-classic .suppliers-right,
+html body.structure-classic .settings-panel,
+html body.structure-classic .settings-card,
+html body.structure-classic .promotions-container,
+html body.structure-classic .structure-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .modal-overlay .modal { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .toast-error { border-left: 4px solid #c00000 }
+html body.structure-classic .toast-info { border-left: 4px solid #000080 }
+html body.structure-classic .settings-nav-item { text-align: left }
+html body.structure-classic .structure-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .theme-grid .theme-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .kpi-card,
+html body.structure-classic .period-card,
+html body.structure-classic .key-card,
+html body.structure-classic .inventory-card,
+html body.structure-classic .analytics-chart-card,
+html body.structure-classic .analytics-table-card { border-left-color: #fff; border-right-color: #404040 }
+html body.structure-classic .classic-meta-field input,
+html body.structure-classic .classic-modal-input { text-align: right }

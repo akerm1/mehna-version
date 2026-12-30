@@ -1,0 +1,6 @@
+{
+  "fastPreset500": { "area": "checkout", "fr": "500 {{currency}}", "ar": "500 {{currency}}", "key": "fastPreset500" },
+  "fastPreset1000": { "area": "checkout", "fr": "1000 {{currency}}", "ar": "1000 {{currency}}", "key": "fastPreset1000" },
+  "fastPreset1500": { "area": "checkout", "fr": "1500 {{currency}}", "ar": "1500 {{currency}}", "key": "fastPreset1500" },
+  "fastPreset2000": { "area": "checkout", "fr": "2000 {{currency}}", "ar": "2000 {{currency}}", "key": "fastPreset2000" }
+}

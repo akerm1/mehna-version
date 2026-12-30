@@ -1,0 +1,124 @@
+brRestoreTitle	استعادة نسخة احتياطية
+salesHistory	🧾 سجل المبيعات
+totalSales	إجمالي المبيعات
+saleId	معرّف البيع
+view	عرض
+saleDetails	تفاصيل عملية البيع
+allCustomers	جميع العملاء
+filter	تصفية
+confirmDeleteSale	⚠️ حذف عملية البيع هذه؟
+saleDeleted	✅ تم حذف عملية البيع
+errorDeletingSale	❌ فشل حذف عملية البيع
+errorFetchingCustomerSales	❌ فشل جلب مبيعات العميل
+errorFetchingDateRangeSales	❌ فشل جلب مبيعات هذه الفترة
+errorShowingSaleDetails	❌ فشل عرض تفاصيل عملية البيع
+noSalesFound	لم يتم العثور على مبيعات
+saleRestored	✅ تمت استعادة عملية البيع
+errorRestoringSale	❌ فشل استعادة عملية البيع
+promoHelpAll	يطبّق العرض الترويجي على جميع منتجات الكتالوج، مهما كان سعرها أو مصدرها.
+promoHelpCategory	يطبّق العرض الترويجي فقط على المنتجات التي تنتمي إلى الفئة المختارة.
+promoHelpProduct	يطبّق العرض الترويجي فقط على المنتج (الرمز الشريطي) المختار.
+promoHelpSupplier	يطبّق العرض الترويجي فقط على المنتجات الواردة من المورّد المختار.
+promoHelpClient	يطبّق العرض الترويجي فقط على العميل المختار. يُفعّل الخصم لهذا العميل فقط عند الدفع.
+promoHelpPriceMin	يطبّق العرض الترويجي فقط على المنتجات التي يساوي سعرها المبلغ المُدخل أو يتجاوزه.
+promoHelpPriceMax	يطبّق العرض الترويجي فقط على المنتجات التي يساوي سعرها المبلغ المُدخل أو يقل عنه.
+promoValueHelpAll	لا تتطلب أي قيمة: يُطبّق العرض الترويجي على كامل الكتالوج.
+promoValueHelpCategory	اختر الفئة المعنية بالعرض الترويجي.
+promoValueHelpProduct	اختر المنتج (الرمز الشريطي) المعني بالعرض الترويجي.
+promoValueHelpSupplier	اختر المورّد الذي ستكون منتجاته معنية بالعرض الترويجي.
+promoValueHelpClient	اختر العميل الذي سيستفيد من العرض الترويجي عند الدفع.
+promoValueHelpPriceMin	أدخل الحد الأدنى للسعر (العتبة) بـ {{currency}}: المنتجات بهذا السعر أو أعلى معنية.
+promoValueHelpPriceMax	أدخل الحد الأقصى للسعر (السقف) بـ {{currency}}: المنتجات بهذا السعر أو أقل معنية.
+btnSwitchUser	تسجيل الخروج
+vat	الرسم على القيمة المضافة
+discount	الخصم
+addProduct	➕ إضافة / تعديل منتج
+deleteAllProducts	⚠️ حذف جميع المنتجات
+totalDebt	💰 إجمالي ديون العملاء
+customersWithDebt	👥 عملاء عليهم ديون
+revenue	💰 رقم الأعمال
+itemsSold	📦 المقالات المبيعة
+averageOrder	📊 متوسط السلة
+exportCSV	📥 تصدير CSV
+exportJSON	📄 تصدير JSON
+clearSales	🗑 مسح المبيعات
+vatRate	نسبة الرسم (%)
+lowStockThreshold	الحد الأدنى للمخزون المنخفض
+currencySymbol	رمز العملة
+hourlyExportDesc	نسخ احتياطي تلقائي ساعي إلى مجلد مختار
+hourlyExportPickFolder	اختيار المجلد
+hourlyExportLastTime	آخر تصدير
+hourlyExportNextTime	التصدير التالي
+hourlyExportEnabled	التصدير التلقائي مفعّل
+hourlyExportDisabled	التصدير التلقائي معطّل
+hourlyExportNoFolder	يرجى اختيار مجلد التصدير
+hourlySetEnabledMsg	تم تفعيل التصدير الساعي
+hourlySetDisabledMsg	تم تعطيل التصدير الساعي
+restoreBackup	استعادة نسخة احتياطية
+systemInfo	📊 معلومات النظام
+addedToCart	✅ تمت إضافة {{name}} إلى السلة
+transactionComplete	✅ اكتملت العملية! الإجمالي: {{total}}
+debtCreated	✅ تم تسجيل البيع - الدين: {{total}}
+productSaved	✅ تمت إضافة المنتج "{{name}}"!
+productUpdated	✅ تم تحديث المنتج "{{name}}"!
+invalidBarcode	⚠️ رمز شريطي غير صالح
+invalidBarcodeLong	⚠️ رمز شريطي غير صالح (طويل جداً)
+scannerStuck	⚠️ الماسح الضوئي متوقف - أفلت الزر
+refreshData	🔄 جاري تحديث البيانات...
+dataUpdated	✅ تم تحديث البيانات
+dayClosed	🔒 اليوم مغلق — الحذف ممنوع
+dayClosedEdit	🔒 اليوم مغلق — التعديل ممنوع
+moveError	❌ خطأ أثناء تغيير التاريخ
+zReportModuleMissing	⚠️ وحدة تقرير Z غير محمّلة
+productRemoved	🗑️ تم حذف المنتج
+allProductsRemoved	🗑️ تم حذف جميع المنتجات
+receiptConfirm	📦 تسجيل استلام
+updateDeferred	🔄 إصدار جديد متاح — سيُطبّق عند إعادة التشغيل التالية
+storageSwitchDone	تم تغيير موقع البيانات.
+storageSwitchCancelled	تم إلغاء تغيير الموقع.
+deleteAllSalesStock	⚠️⚠️⚠️ حذف جميع المبيعات؟\n\nستتم إعادة جميع المقالات إلى المخزون.
+deleteAllSalesStockConfirm	⚠️⚠️⚠️ حذف جميع المبيعات؟\n\nستتم إعادة جميع المقالات إلى المخزون.\n\n⚠️ هذا الإجراء لا رجعة فيه!
+purchaseDetails	🛒 تفاصيل الشراء -
+zeroClose	0 إغلاق
+noZReports	🔒 لا توجد تقارير Z مسجّلة
+closeDayTitle	🔒 إغلاق الصندوق (تقرير Z)
+noReceptionRecorded	لا يوجد استلام مسجّل
+noReceptionForFilters	لا يوجد استلام لهذه المرشحات
+themeApplied	تم تطبيق المظهر
+invalidVatRate	⚠️ نسبة الرسم غير صالحة
+invalidLowStock	⚠️ الحد الأدنى للمخزون غير صالح
+currencyRequired	⚠️ رمز العملة مطلوب
+arabicNumerals	الأرقام العربية-الهندية
+forgotPassword	🔑 نسيت كلمة المرور؟
+selectProfileFirst	⚠️ اختر حساباً أولاً
+usersTitle	🗣️ إدارة المستخدمين
+pinRequired	رمز PIN مطلوب (4-6 أرقام)
+pinChangeFailed	خطأ أثناء التغيير
+admin	مسؤول
+selfProfile	ملفي الشخصي
+receiptTitle	✦ إيصال البيع ✦
+zReportTitle	تقرير Z
+auditSaleCreated	تم إنشاء عملية بيع
+auditSaleDeleted	تم حذف عملية بيع
+auditSaleEdited	تم تعديل عملية بيع
+auditSaleMoved	تم نقل عملية بيع
+auditPaymentReceived	تم استلام دفعة
+auditProductCreated	تم إنشاء منتج
+auditProductEdited	تم تعديل منتج
+auditProductDeleted	تم حذف منتج
+auditAllProductsDeleted	تم حذف جميع المنتجات
+auditCustomerCreated	تم إنشاء عميل
+auditCustomerDeleted	تم حذف عميل
+auditAllCustomersDeleted	تم حذف جميع العملاء
+auditZReport	تم إنشاء تقرير Z
+auditUserCreated	تم إنشاء مستخدم
+auditUserEdited	تم تعديل مستخدم
+auditUserDeleted	تم حذف مستخدم
+auditPinChanged	تم تغيير رمز PIN
+auditLoginSuccess	تم تسجيل الدخول بنجاح
+auditLoginFailed	فشلت محاولة تسجيل الدخول
+auditDataCleared	تم مسح البيانات
+auditExpenseCreated	تم إنشاء مصروف
+auditExpenseUpdated	تم تعديل مصروف
+auditExpenseDeleted	تم حذف مصروف
+auditExpenseRecurring	تم إنشاء مصاريف متكررة

@@ -1,0 +1,7610 @@
+[
+  {
+    "text": " | Portée: ",
+    "kind": "existing"
+  },
+  {
+    "text": " offert ",
+    "kind": "existing"
+  },
+  {
+    "text": " si qty ≥ ",
+    "kind": "existing"
+  },
+  {
+    "text": " sur le total",
+    "kind": "existing"
+  },
+  {
+    "text": "-- Aucun fournisseur --",
+    "kind": "existing"
+  },
+  {
+    "text": "-- Sélectionner --",
+    "kind": "existing"
+  },
+  {
+    "text": "-- Sélectionner une catégorie --",
+    "kind": "existing"
+  },
+  {
+    "text": "—",
+    "kind": "existing"
+  },
+  {
+    "text": "— vide —",
+    "kind": "existing"
+  },
+  {
+    "text": "(désactivé)",
+    "kind": "existing"
+  },
+  {
+    "text": "(optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "(Unité)",
+    "kind": "existing"
+  },
+  {
+    "text": "(vous)",
+    "kind": "existing"
+  },
+  {
+    "text": "{{count}} entrée(s)",
+    "kind": "existing"
+  },
+  {
+    "text": "{{count}} entrée(s) pour cet utilisateur",
+    "kind": "existing"
+  },
+  {
+    "text": "{{layer}} ⇄ {{other}}",
+    "kind": "existing"
+  },
+  {
+    "text": "{{name}} ({{variant}}) ajouté au panier",
+    "kind": "existing"
+  },
+  {
+    "text": "{packs} paquet(s) ouvert(s) → {units} unités ajoutées au stock",
+    "kind": "existing"
+  },
+  {
+    "text": "{packs} paquet(s) ouvert(s) automatiquement — {units} unité(s) ajoutées à {name}",
+    "kind": "existing"
+  },
+  {
+    "text": "/ seuil: ",
+    "kind": "existing"
+  },
+  {
+    "text": "← Retour",
+    "kind": "existing"
+  },
+  {
+    "text": "↩️ Mode retour actif — scannez les articles à retourner",
+    "kind": "existing"
+  },
+  {
+    "text": "↩️ Retour",
+    "kind": "existing"
+  },
+  {
+    "text": "↩️ Valider le retour",
+    "kind": "existing"
+  },
+  {
+    "text": "↺ Paramètres par défaut chargés. Cliquez sur Sauvegarder pour appliquer.",
+    "kind": "existing"
+  },
+  {
+    "text": "↺ Réinitialiser",
+    "kind": "existing"
+  },
+  {
+    "text": "↻ Vérifier les mises à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "⇄ Déplacer",
+    "kind": "existing"
+  },
+  {
+    "text": "⏳ En attente",
+    "kind": "existing"
+  },
+  {
+    "text": "⏳ Génération du rapport Z...",
+    "kind": "existing"
+  },
+  {
+    "text": "⏳ Partiel — {{method}}",
+    "kind": "existing"
+  },
+  {
+    "text": "⏳ Restauration en cours…",
+    "kind": "existing"
+  },
+  {
+    "text": "⏳ Vente en cours... veuillez patienter",
+    "kind": "existing"
+  },
+  {
+    "text": "⏸️ Sauvegarde automatique DÉSACTIVÉE",
+    "kind": "existing"
+  },
+  {
+    "text": "☁️ Sauvegarde cloud ACTIVÉE",
+    "kind": "existing"
+  },
+  {
+    "text": "☁️ Sauvegarde cloud DÉSACTIVÉE",
+    "kind": "existing"
+  },
+  {
+    "text": "♻️ Panier restauré",
+    "kind": "existing"
+  },
+  {
+    "text": "♻️ Sauvegardes détectées",
+    "kind": "existing"
+  },
+  {
+    "text": "⚙️ Paramètres",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Accès refusé — rôle insuffisant",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Actions irréversibles : les données supprimées sont perdues définitivement. Faites d'abord une sauvegarde manuelle avant d'utiliser ces boutons.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Ajoutez au moins un article",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Attention sûreté des données :",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Aucun chat trouvé — envoyez /start à votre bot puis réessayez.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Aucune vente enregistrée aujourd'hui.\n\nVoulez-vous quand même générer un rapport Z vide ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Cette catégorie existe déjà",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Code-barres requis",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Dette",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Entrez un code-barres ou un nom",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Format non supporté. Utilisez JPG, PNG, GIF ou WebP",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Image trop lourde (max 2 Mo)",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Impossible de générer un code-barres unique. Veuillez en saisir un.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Impossible de supprimer cette catégorie",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ L'import remplace les données actuelles par le contenu de la sauvegarde (les données ajoutées après la sauvegarde seront perdues). Continuer ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ La catégorie \"{{name}}\" existe déjà (utilisée par des produits)",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ La journée d'aujourd'hui est déjà clôturée",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ La journée est clôturée (rapport Z). Aucune vente possible.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ La quantité doit être supérieure à 0",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ La vente à crédit nécessite un client sélectionné",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Le montant dépasse la dette totale ({{total}})",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Le nom du fournisseur est requis",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Montant invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Montant minimum invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Montant requis",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Nom de catégorie invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Nom du produit requis",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Nom requis",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ PIN par défaut",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Pourcentage invalide (1-100)",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Prix d'achat invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Prix de vente invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Quantité en stock invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Quantité minimale invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Quantités X/Y invalides",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Renseignez le jeton du bot et l’identifiant du chat Telegram.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Restaurer tous les moyens de paiement par défaut ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Retirer ce moyen de paiement de la caisse ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Saisissez d’abord le jeton du bot.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Saisissez le montant compté",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Scanner inactif dans cette vue",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Seul un administrateur peut réinitialiser le PIN.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Stock bas",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Stock faible pour \"{{name}}\" (disponible: {{stock}})",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer cet enregistrement de réception ?\n\nLe stock ne sera pas décrémenté automatiquement.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer cette dépense ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer cette promotion ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer définitivement ce fichier de sauvegarde ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer la catégorie \"{{name}}\" ?\n{{count}} produit(s) seront déplacés vers \"{{uncategorized}}\".",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer le fournisseur \"{{name}}\" ?\n\nLes produits liés ne seront pas supprimés.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer le produit \"{{barcode}}\" ?",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer tous les clients",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer TOUS les clients ? Cette action est irréversible !",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer TOUS les produits ? Cette action est irréversible !",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Supprimer TOUTES les ventes ? Cette action est irréversible !",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Un produit avec ce code-barres existe déjà: {{name}}",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Utilisateur introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Valeur de portée requise",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Vente à crédit (dette)",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Vente enregistrée - Dette: {{total}} {{currency}}",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Veuillez d'abord sélectionner un profil",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Veuillez entrer un montant valide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Veuillez entrer une quantité valide (ex: 2.5)",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Veuillez sélectionner au moins une dette",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Veuillez sélectionner un fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Veuillez sélectionner une date",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Votre navigateur ne supporte pas la sélection de dossier.",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️ Vous ne pouvez pas vous désactiver vous-même",
+    "kind": "existing"
+  },
+  {
+    "text": "⚠️⚠️⚠️ RÉINITIALISER TOUTES LES DONNÉES ? Cette action est irréversible !",
+    "kind": "existing"
+  },
+  {
+    "text": "⚡ Aucun article rapide à finaliser",
+    "kind": "existing"
+  },
+  {
+    "text": "⚡ Client rapide",
+    "kind": "existing"
+  },
+  {
+    "text": "⚡ Impression directe",
+    "kind": "existing"
+  },
+  {
+    "text": "⚡ Mode client rapide activé",
+    "kind": "existing"
+  },
+  {
+    "text": "⚡ Mode client rapide désactivé",
+    "kind": "existing"
+  },
+  {
+    "text": "⚡ Vente client rapide finalisée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ {{count}} dette(s) marquée(s) comme payée(s) !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ {{name}} ajouté au stock",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ {{name}} mis à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ {{qty}} ajoutés à \"{{name}}\" (prix d'achat moyen mis à jour)",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ {{qty}}{{unit}} {{name}} ajouté {{location}}",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Ajouter",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Ajouter à la facture",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Aucune dette impayée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Base de données optimisée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Cache vidé",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Catégorie \"{{name}}\" créée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Catégorie \"{{name}}\" supprimée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Catégorie ajoutée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Catégorie supprimée - {{count}} produits déplacés vers \"{{uncategorized}}\"",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Client \"{{name}}\" enregistré !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Client supprimé",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Connexion Telegram réussie.",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ CSV exporté avec succès !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Dépense déplacée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Dépense enregistrée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Dépense modifiée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Dépenses exportées",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Données importées avec succès !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Dossier sélectionné.",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Enregistrer les modifications",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Finaliser la vente",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Fournisseur ajouté",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Fournisseur mis à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Fournisseur supprimé",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Identifiant du chat détecté.",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Imprimante enregistrée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ J'ai noté le code",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Logs exportés",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Mouvement enregistré",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Nom mis à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Paiement partiel de {{amount}} appliqué !\nDette restante: {{remaining}}",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Paramètres sauvegardés !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Payé",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Payé — {{method}}",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ PIN changé avec succès",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ PIN enregistré",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ PIN modifié",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Prêt",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Produit supprimé",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Promotion créée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Promotion mise à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Promotion supprimée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Rapport Z généré et journée verrouillée !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Réception enregistrée — ",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Réception modifiée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Réception supprimée",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Retour supprimé",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Retours supprimés",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Sauvegarde enregistrée: {{filename}}",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Sauvegarde envoyée sur Telegram.",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Sauvegarde JSON exportée !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Sauvegarde téléchargée: {{filename}}",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Sauvegarde terminée !",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Session clôturée — écart : {diff}",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Session de caisse ouverte",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Stock mis à jour ({{name}})",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Tous les clients supprimés",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Tous les produits supprimés",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Toutes les dettes marquées comme payées",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Toutes les dettes sont payées",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Toutes les données ont été réinitialisées",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Toutes les ventes supprimées",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Transaction complète ! Total: {{total}} {{currency}} | Profit: {{profit}} {{currency}}",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Un code de récupération est configuré.",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Utilisateur créé",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Utilisateur modifié",
+    "kind": "existing"
+  },
+  {
+    "text": "✅ Utilisateur supprimé",
+    "kind": "existing"
+  },
+  {
+    "text": "✏️ Modifier",
+    "kind": "existing"
+  },
+  {
+    "text": "✏️ Modifier l'utilisateur",
+    "kind": "existing"
+  },
+  {
+    "text": "✏️ Modifier la réception",
+    "kind": "existing"
+  },
+  {
+    "text": "✏️ Modifier la réception du produit",
+    "kind": "existing"
+  },
+  {
+    "text": "✏️ Modifier le produit",
+    "kind": "existing"
+  },
+  {
+    "text": "✕ Effacer",
+    "kind": "existing"
+  },
+  {
+    "text": "✖ Annuler le retour",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ {{name}} est en rupture de stock !",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Aucun article à imprimer",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Aucun client sélectionné",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Aucun rapport à imprimer",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Client non trouvé",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Crédit (dette)",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l'enregistrement",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l'enregistrement: {{error}}",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l’envoi sur Telegram.",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l'export CSV",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l'export JSON",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l'importation",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l'initialisation: ",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de l'ouverture de la caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la clôture",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la connexion Telegram :",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la récupération des ventes",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la réinitialisation",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la sauvegarde",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la suppression",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la suppression du retour",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec de la transaction: {{error}}",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec du chargement",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec du chargement des clients",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec du paiement",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Échec du paiement partiel",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur d'impression",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur lors de l'enregistrement",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur lors de la clôture: ",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur lors de la création de la catégorie",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur lors de la mise à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur lors de la sauvegarde",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Erreur lors du scan",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Fonction d'impression non disponible",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Format de sauvegarde invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Fournisseur introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Impossible de lire le dossier de sauvegarde",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Impossible de sélectionner le dossier",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Non Payé",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Panier vide - Ajoutez des articles d'abord",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Panier vide !",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Produit \"{{name}}\" introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Produit avec le code \"{{barcode}}\" introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Produit non trouvé",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Sauvegarde automatique échouée : {{error}}",
+    "kind": "existing"
+  },
+  {
+    "text": "❌ Stock insuffisant pour \"{{name}}\" (disponible: {{stock}})",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Ajouter",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Ajouter un article",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Ajouter un produit",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Ajouter un produit / réception",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Ajouter un produit au fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Ajouter un produit existant",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Ajouter un utilisateur",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Déposer client",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Nouveau",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Nouveau produit",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Nouvel utilisateur",
+    "kind": "existing"
+  },
+  {
+    "text": "➕ Nouvelle catégorie...",
+    "kind": "existing"
+  },
+  {
+    "text": "➗ Déduire les dépenses du profit net (analytics + rapport Z)",
+    "kind": "existing"
+  },
+  {
+    "text": "🎨 Gérer les variantes",
+    "kind": "existing"
+  },
+  {
+    "text": "🏢 Type d'activité",
+    "kind": "existing"
+  },
+  {
+    "text": "🏷️ Gestion des Catégories",
+    "kind": "existing"
+  },
+  {
+    "text": "🏷️ Gestion des Promotions",
+    "kind": "existing"
+  },
+  {
+    "text": "🏷️ Remise (Promo)",
+    "kind": "existing"
+  },
+  {
+    "text": "👁️ Fiche Fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "👁 Réafficher",
+    "kind": "existing"
+  },
+  {
+    "text": "👑 Connectez-vous avec un compte administrateur pour réinitialiser le PIN.",
+    "kind": "existing"
+  },
+  {
+    "text": "👤 Choisir un client",
+    "kind": "existing"
+  },
+  {
+    "text": "👤 Client",
+    "kind": "existing"
+  },
+  {
+    "text": "👤 Gestion des Clients",
+    "kind": "existing"
+  },
+  {
+    "text": "👤 Mon Profil",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 À chaque fermeture normale de l'application, une copie nommée backup_SHUTDOWN_AAAA-MM-JJ_HH-MM.json est enregistrée dans le dossier « Données du POS auto » sur le Bureau. Les 30 plus récentes sauvegardes y sont conservées ; les plus anciennes sont supprimées automatiquement.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Ce client a une dette de {{total}}",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Copie de sûreté : une seconde copie de chaque sauvegarde est écrite dans ce dossier supplémentaire (clé USB, second disque). Protège contre la perte du disque principal.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Dossier principal : toutes les sauvegardes et exports y sont écrits. Choisissez un emplacement stable pour retrouver vos données même si le poste doit être réinstallé.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Faites une sauvegarde manuelle avant une opération importante. « Télécharger » enregistre un fichier .json immédiatement ; « Sauvegarde complète » crée un fichier de sauvegarde complet.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Intervalle : fréquence des exports. Rétention : nombre de jours de fichiers conservés — les plus anciens sont supprimés automatiquement pour ne pas saturer le disque.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 L'export horaire écrit un fichier export_AAAA-MM-JJ_HH-MM.json à l'intervalle choisi. Ces fichiers contiennent toute la base : produits, ventes, clients et réglages.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Navigateur uniquement. Dans la version installée, les sauvegardes sont écrites par l'« Export horaire » ci-dessous — ce réglage n'a pas d'effet sur le poste installé.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Recommandé : laissez cette option activée. Après chaque vente ou modification, une copie de vos données est créée automatiquement dans le dossier que vous choisissez ci-dessous.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Restaurer remplace les données actuelles par celles du fichier choisi. La liste « Sauvegardes détectées » (ci-dessous) restaure en un clic, avec validation et annulation automatique en cas d'erreur.",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Tapez pour rechercher un produit...",
+    "kind": "existing"
+  },
+  {
+    "text": "💡 Version bureau uniquement. Créez un bot avec @BotFather, envoyez-lui /start, collez le jeton ici puis cliquez sur « Détecter » pour récupérer l’identifiant du chat. Une sauvegarde est envoyée sur Telegram à la fermeture de l’application et à l’intervalle choisi.",
+    "kind": "existing"
+  },
+  {
+    "text": "💰 Appliquer le paiement partiel",
+    "kind": "existing"
+  },
+  {
+    "text": "💰 Paiement Partiel",
+    "kind": "existing"
+  },
+  {
+    "text": "💰 Payer les dettes sélectionnées",
+    "kind": "existing"
+  },
+  {
+    "text": "💵 Espèces",
+    "kind": "existing"
+  },
+  {
+    "text": "💵 Paiement",
+    "kind": "existing"
+  },
+  {
+    "text": "💸 Gestion des Dépenses",
+    "kind": "existing"
+  },
+  {
+    "text": "💾",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Changer le PIN",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Enregistrer",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Enregistrer la dépense",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Enregistrer la source",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Enregistrer la variante",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Enregistrer le client",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Enregistrer le produit",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Enregistrer les modifications",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Mettre à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Sauvegarde automatique ACTIVÉE",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Sauvegarde automatique activée - Cliquez pour désactiver",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Sauvegarde automatique désactivée - Cliquez pour activer",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Sauvegarde en cours...",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Télécharger la sauvegarde",
+    "kind": "existing"
+  },
+  {
+    "text": "💾 Valider la réception",
+    "kind": "existing"
+  },
+  {
+    "text": "📁 Choisir",
+    "kind": "existing"
+  },
+  {
+    "text": "📁 Choisir le dossier",
+    "kind": "existing"
+  },
+  {
+    "text": "📁 Choisir le dossier d export",
+    "kind": "existing"
+  },
+  {
+    "text": "📄 Voir les produits",
+    "kind": "existing"
+  },
+  {
+    "text": "📄 Voir tout l'historique",
+    "kind": "existing"
+  },
+  {
+    "text": "📅 Dépenses d'un jour précis",
+    "kind": "existing"
+  },
+  {
+    "text": "📆",
+    "kind": "existing"
+  },
+  {
+    "text": "📊 Résumé des dépenses",
+    "kind": "existing"
+  },
+  {
+    "text": "📋 Copier le code",
+    "kind": "existing"
+  },
+  {
+    "text": "📋 Historique des activités",
+    "kind": "existing"
+  },
+  {
+    "text": "📋 Historique des dépenses",
+    "kind": "existing"
+  },
+  {
+    "text": "📋 Historique des dettes",
+    "kind": "existing"
+  },
+  {
+    "text": "📋 Historique des retours",
+    "kind": "existing"
+  },
+  {
+    "text": "📋 Journal d'audit",
+    "kind": "existing"
+  },
+  {
+    "text": "📋 Liste des Promotions",
+    "kind": "existing"
+  },
+  {
+    "text": "📝 Chèque",
+    "kind": "existing"
+  },
+  {
+    "text": "📝 Entrez le code-barres manuellement",
+    "kind": "existing"
+  },
+  {
+    "text": "📝 Modifier le prix réduit pour: {{name}}",
+    "kind": "existing"
+  },
+  {
+    "text": "📝 Prix réduit pour: {{name}}",
+    "kind": "existing"
+  },
+  {
+    "text": "📤 Exporter CSV",
+    "kind": "existing"
+  },
+  {
+    "text": "📦 Code-barres chargé",
+    "kind": "existing"
+  },
+  {
+    "text": "📦 En attente d'un scan...",
+    "kind": "existing"
+  },
+  {
+    "text": "📦 Enregistrer la réception de {{count}} article(s) ?\n\nTotal: {{total}} DA\n\nLe stock sera automatiquement mis à jour.",
+    "kind": "existing"
+  },
+  {
+    "text": "📦 Ouvrir",
+    "kind": "existing"
+  },
+  {
+    "text": "📦 Ouvrir un paquet",
+    "kind": "existing"
+  },
+  {
+    "text": "📦 Réceptions de ce fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "📦 Stock",
+    "kind": "existing"
+  },
+  {
+    "text": "📨 Envoyer maintenant",
+    "kind": "existing"
+  },
+  {
+    "text": "📱 Pas de téléphone",
+    "kind": "existing"
+  },
+  {
+    "text": "🔁 Dépense récurrente (mensuelle)",
+    "kind": "existing"
+  },
+  {
+    "text": "🔁 Récurrence",
+    "kind": "existing"
+  },
+  {
+    "text": "🔄 Client régulier (sans profil)",
+    "kind": "existing"
+  },
+  {
+    "text": "🔄 Nouvelle transaction prête - Appuyez sur Espace pour recommencer",
+    "kind": "existing"
+  },
+  {
+    "text": "🔄 Nouvelle version détectée — rechargement...",
+    "kind": "existing"
+  },
+  {
+    "text": "🔄 Nouvelle version disponible — recharger pour appliquer",
+    "kind": "existing"
+  },
+  {
+    "text": "🔄 Régénérer le code",
+    "kind": "existing"
+  },
+  {
+    "text": "🔄 Sauvegarde automatique restaurée",
+    "kind": "existing"
+  },
+  {
+    "text": "🔄 Scanner réinitialisé",
+    "kind": "existing"
+  },
+  {
+    "text": "🔍 Ajouter",
+    "kind": "existing"
+  },
+  {
+    "text": "🔍 Code-barres manuel",
+    "kind": "existing"
+  },
+  {
+    "text": "🔍 Filtrer",
+    "kind": "existing"
+  },
+  {
+    "text": "🔍 Produit...",
+    "kind": "existing"
+  },
+  {
+    "text": "🔍 Rechercher par date, référence ou produit...",
+    "kind": "existing"
+  },
+  {
+    "text": "🔍 Rechercher un client...",
+    "kind": "existing"
+  },
+  {
+    "text": "🔍 Rechercher un fournisseur...",
+    "kind": "existing"
+  },
+  {
+    "text": "🔐 Code de récupération",
+    "kind": "existing"
+  },
+  {
+    "text": "🔐 Confirmation Admin requise",
+    "kind": "existing"
+  },
+  {
+    "text": "🔐 Permissions personnalisées",
+    "kind": "existing"
+  },
+  {
+    "text": "🔑 Changement de PIN obligatoire",
+    "kind": "existing"
+  },
+  {
+    "text": "🔑 Changer le PIN de ",
+    "kind": "existing"
+  },
+  {
+    "text": "🔑 Changer mon PIN",
+    "kind": "existing"
+  },
+  {
+    "text": "🔑 Code de récupération",
+    "kind": "existing"
+  },
+  {
+    "text": "🔑 Code de récupération du PIN",
+    "kind": "existing"
+  },
+  {
+    "text": "🔑 Forcer le changement de PIN à la prochaine connexion",
+    "kind": "existing"
+  },
+  {
+    "text": "🔑 Réinitialisation du PIN",
+    "kind": "existing"
+  },
+  {
+    "text": "🔒 Clôture de caisse — {{count}} vente(s) aujourd'hui\n\nCela va :\n  1. Générer le Rapport Z\n  2. Verrouiller les ventes du jour (pas de suppression/modification)\n  3. Imprimer le rapport\n\nContinuer ?",
+    "kind": "existing"
+  },
+  {
+    "text": "🔒 Trop de tentatives. Attendez {{seconds}} secondes...",
+    "kind": "existing"
+  },
+  {
+    "text": "🔗 Lier ce produit",
+    "kind": "existing"
+  },
+  {
+    "text": "🔗 Tester la connexion",
+    "kind": "existing"
+  },
+  {
+    "text": "🔢 Code-barres généré: {{barcode}}",
+    "kind": "existing"
+  },
+  {
+    "text": "🔴 Crédit (dette)",
+    "kind": "existing"
+  },
+  {
+    "text": "🔴 Dette",
+    "kind": "existing"
+  },
+  {
+    "text": "🕒 Dernières dépenses",
+    "kind": "existing"
+  },
+  {
+    "text": "🖨️ Impression en cours...",
+    "kind": "existing"
+  },
+  {
+    "text": "🖨️ Impression envoyée !",
+    "kind": "existing"
+  },
+  {
+    "text": "🖨️ Imprimante par défaut",
+    "kind": "existing"
+  },
+  {
+    "text": "🖨️ Imprimante:",
+    "kind": "existing"
+  },
+  {
+    "text": "🖨️ Imprimer",
+    "kind": "existing"
+  },
+  {
+    "text": "🖨️ Rapport Z envoyé à l'imprimante",
+    "kind": "existing"
+  },
+  {
+    "text": "🗂️ Catégories",
+    "kind": "existing"
+  },
+  {
+    "text": "🗂️ Choisir un produit — case {{n}}",
+    "kind": "existing"
+  },
+  {
+    "text": "🗑️ Dépense supprimée",
+    "kind": "existing"
+  },
+  {
+    "text": "🗑️ Retiré: {{qty}}{{unit}} {{name}}",
+    "kind": "existing"
+  },
+  {
+    "text": "🗑️ Retirer",
+    "kind": "existing"
+  },
+  {
+    "text": "🗑️ Supprimer",
+    "kind": "existing"
+  },
+  {
+    "text": "🗑 Supprimer la facture",
+    "kind": "existing"
+  },
+  {
+    "text": "🗑 Tout supprimer",
+    "kind": "existing"
+  },
+  {
+    "text": "🗑 Vider",
+    "kind": "existing"
+  },
+  {
+    "text": "🗣️ Gestion des utilisateurs",
+    "kind": "existing"
+  },
+  {
+    "text": "🧵 ShopPOS Pro prêt - Scannez un code-barres pour commencer !",
+    "kind": "existing"
+  },
+  {
+    "text": "🧾 {{count}} facture(s) • {{total}} DA",
+    "kind": "existing"
+  },
+  {
+    "text": "🧾 Nouvelle facture",
+    "kind": "existing"
+  },
+  {
+    "text": "🧾 Résumé de la Transaction",
+    "kind": "existing"
+  },
+  {
+    "text": "🧾 Transactions",
+    "kind": "existing"
+  },
+  {
+    "text": "🚀 Redémarrer et installer",
+    "kind": "existing"
+  },
+  {
+    "text": "🛍️ Produits rapides",
+    "kind": "existing"
+  },
+  {
+    "text": "🟢 Toujours active : une copie backup_SHUTDOWN est écrite à chaque fermeture normale de l'application.",
+    "kind": "existing"
+  },
+  {
+    "text": "à la fermeture",
+    "kind": "existing"
+  },
+  {
+    "text": "À saisir (ex : prix du paquet ÷ unités)",
+    "kind": "existing"
+  },
+  {
+    "text": "Achetez ",
+    "kind": "existing"
+  },
+  {
+    "text": "Achetez (X) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Achetez X, Obtenez Y Gratuit",
+    "kind": "existing"
+  },
+  {
+    "text": "Acomptes",
+    "kind": "existing"
+  },
+  {
+    "text": "Actif",
+    "kind": "existing"
+  },
+  {
+    "text": "Action",
+    "kind": "existing"
+  },
+  {
+    "text": "Actions",
+    "kind": "existing"
+  },
+  {
+    "text": "Activer",
+    "kind": "existing"
+  },
+  {
+    "text": "Activer auto-backup",
+    "kind": "existing"
+  },
+  {
+    "text": "Activer les mises à jour pour ce poste",
+    "kind": "existing"
+  },
+  {
+    "text": "Actualiser",
+    "kind": "existing"
+  },
+  {
+    "text": "Adapte les tableaux et rapports analytiques au type d'activité (affichage du stock, des dettes et des libellés).",
+    "kind": "existing"
+  },
+  {
+    "text": "Administrateur",
+    "kind": "existing"
+  },
+  {
+    "text": "Adresse",
+    "kind": "existing"
+  },
+  {
+    "text": "Adresse:",
+    "kind": "existing"
+  },
+  {
+    "text": "Affiche une rangée de 26 produits rapides en bas de la caisse. Cliquez sur une case vide (+) pour choisir un produit ; clic droit sur une case pleine pour la modifier ou la vider.",
+    "kind": "existing"
+  },
+  {
+    "text": "Afficher",
+    "kind": "existing"
+  },
+  {
+    "text": "Afficher la couche {{layer}} de produits rapides",
+    "kind": "existing"
+  },
+  {
+    "text": "Afficher le bouton",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajoute {units} unités à {product}",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajouter / modifier un fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajouter / Réceptionner",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajouter de la quantité achetée à un produit déjà existant (prix d'achat moyen).",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajouter des produits",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajouter du stock à un produit existant",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajouter un barcode",
+    "kind": "existing"
+  },
+  {
+    "text": "Ajouter un produit",
+    "kind": "existing"
+  },
+  {
+    "text": "ANN",
+    "kind": "existing"
+  },
+  {
+    "text": "Annulé",
+    "kind": "existing"
+  },
+  {
+    "text": "Annuler",
+    "kind": "existing"
+  },
+  {
+    "text": "Annuler la modification",
+    "kind": "existing"
+  },
+  {
+    "text": "Aperçu",
+    "kind": "existing"
+  },
+  {
+    "text": "Appuyez sur une touche pour définir le raccourci (la même touche le retire)",
+    "kind": "existing"
+  },
+  {
+    "text": "Article transféré avec succès",
+    "kind": "existing"
+  },
+  {
+    "text": "article(s) ajoutés au stock",
+    "kind": "existing"
+  },
+  {
+    "text": "articles",
+    "kind": "existing"
+  },
+  {
+    "text": "Articles",
+    "kind": "existing"
+  },
+  {
+    "text": "articles dans le panier",
+    "kind": "existing"
+  },
+  {
+    "text": "Articles reçus",
+    "kind": "existing"
+  },
+  {
+    "text": "Attendu en caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "Au",
+    "kind": "existing"
+  },
+  {
+    "text": "au panier",
+    "kind": "existing"
+  },
+  {
+    "text": "au panier rapide",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun achat antérieur trouvé pour {name} — retour autorisé",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun article dans le panier — Scannez un code-barres pour commencer",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun article rapide pour le moment",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun bouton masqué",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun bouton personnalisé — cliquez droit sur un bouton pour le personnaliser",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun client en attente",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun client trouvé",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun code de récupération configuré.",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun fournisseur enregistré",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun mouvement",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun produit dans le catalogue",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun produit ne correspond à la recherche",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun produit trouvé",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun résultat",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun retour enregistre",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun retour ne correspond à la recherche",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun utilisateur",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucun utilisateur configuré",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune autre facture pour ce fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune catégorie créée",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune catégorie personnalisée.",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune conversion enregistrée",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune dépense",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune dépense à exporter",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune dépense pour ce jour.",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune dette - Tout est payé !",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune entrée",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune facture enregistrée.",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune promotion créée",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune réception enregistrée pour ce fournisseur.",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune sauvegarde trouvée",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune sauvegarde trouvée à restaurer.",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune session de caisse ouverte",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune variante pour ce produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Aucune vente enregistrée",
+    "kind": "existing"
+  },
+  {
+    "text": "Aujourd'hui",
+    "kind": "existing"
+  },
+  {
+    "text": "auto (vente)",
+    "kind": "existing"
+  },
+  {
+    "text": "Autre",
+    "kind": "existing"
+  },
+  {
+    "text": "Banque :",
+    "kind": "existing"
+  },
+  {
+    "text": "Barcodes supplémentaires",
+    "kind": "existing"
+  },
+  {
+    "text": "Base de données",
+    "kind": "existing"
+  },
+  {
+    "text": "Bénéfice",
+    "kind": "existing"
+  },
+  {
+    "text": "Bénéficiaire / Fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "Bouton agrandi",
+    "kind": "existing"
+  },
+  {
+    "text": "Bouton réaffiché",
+    "kind": "existing"
+  },
+  {
+    "text": "Bouton réinitialisé",
+    "kind": "existing"
+  },
+  {
+    "text": "Boutons masqués",
+    "kind": "existing"
+  },
+  {
+    "text": "Boutons réinitialisés",
+    "kind": "existing"
+  },
+  {
+    "text": "Bureau",
+    "kind": "existing"
+  },
+  {
+    "text": "Caissier",
+    "kind": "existing"
+  },
+  {
+    "text": "Cat: ",
+    "kind": "existing"
+  },
+  {
+    "text": "Catégorie",
+    "kind": "existing"
+  },
+  {
+    "text": "Catégorie *",
+    "kind": "existing"
+  },
+  {
+    "text": "Catégorie spécifique",
+    "kind": "existing"
+  },
+  {
+    "text": "Catégorie supprimée",
+    "kind": "existing"
+  },
+  {
+    "text": "Ce code-barres est déjà utilisé par un autre produit.",
+    "kind": "existing"
+  },
+  {
+    "text": "Ce fournisseur ne fournit aucun produit pour le moment.",
+    "kind": "existing"
+  },
+  {
+    "text": "Ce mois",
+    "kind": "existing"
+  },
+  {
+    "text": "Ce produit peut être ouvert en unités",
+    "kind": "existing"
+  },
+  {
+    "text": "Ce produit sera enregistré dans le catalogue.",
+    "kind": "existing"
+  },
+  {
+    "text": "Cette catégorie existe déjà",
+    "kind": "existing"
+  },
+  {
+    "text": "Cette vente sera enregistrée sans client si vous continuez.",
+    "kind": "existing"
+  },
+  {
+    "text": "champ(s)",
+    "kind": "existing"
+  },
+  {
+    "text": "Changement",
+    "kind": "existing"
+  },
+  {
+    "text": "Changer",
+    "kind": "existing"
+  },
+  {
+    "text": "Changer d'utilisateur",
+    "kind": "existing"
+  },
+  {
+    "text": "Changer le fournisseur met aussi à jour les produits de cette facture.",
+    "kind": "existing"
+  },
+  {
+    "text": "Changer le PIN",
+    "kind": "existing"
+  },
+  {
+    "text": "Changez la langue sans perdre le panier en cours.",
+    "kind": "existing"
+  },
+  {
+    "text": "Chargement de l'historique...",
+    "kind": "existing"
+  },
+  {
+    "text": "Chargement des catégories...",
+    "kind": "existing"
+  },
+  {
+    "text": "Chargement...",
+    "kind": "existing"
+  },
+  {
+    "text": "Chèque",
+    "kind": "existing"
+  },
+  {
+    "text": "Choisir la date",
+    "kind": "existing"
+  },
+  {
+    "text": "Choisir le produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Choisir une variante",
+    "kind": "existing"
+  },
+  {
+    "text": "Choisissez une date pour voir les dépenses du jour.",
+    "kind": "existing"
+  },
+  {
+    "text": "Client",
+    "kind": "existing"
+  },
+  {
+    "text": "Client n°{{num}} chargé dans la caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "Client n°{{num}} déposé en attente",
+    "kind": "existing"
+  },
+  {
+    "text": "Client régulier",
+    "kind": "existing"
+  },
+  {
+    "text": "Client régulier (sans profil)",
+    "kind": "existing"
+  },
+  {
+    "text": "Client spécifique",
+    "kind": "existing"
+  },
+  {
+    "text": "Client:",
+    "kind": "existing"
+  },
+  {
+    "text": "Client: ",
+    "kind": "existing"
+  },
+  {
+    "text": "Clients",
+    "kind": "existing"
+  },
+  {
+    "text": "Clients en attente",
+    "kind": "existing"
+  },
+  {
+    "text": "Cliquez pour ajouter au panier",
+    "kind": "existing"
+  },
+  {
+    "text": "Cliquez sur \"Ajouter un article\" pour commencer",
+    "kind": "existing"
+  },
+  {
+    "text": "Clôture de caisse (Z)",
+    "kind": "existing"
+  },
+  {
+    "text": "Clôturer",
+    "kind": "existing"
+  },
+  {
+    "text": "Clôturer la session ?\\nCompté : {counted}\\nAttendu : {expected}\\nÉcart : {diff}",
+    "kind": "existing"
+  },
+  {
+    "text": "Code copié dans le presse-papiers ✓",
+    "kind": "existing"
+  },
+  {
+    "text": "Code de récupération",
+    "kind": "existing"
+  },
+  {
+    "text": "Code de récupération régénéré — conservez-le précieusement !",
+    "kind": "existing"
+  },
+  {
+    "text": "Code de référence",
+    "kind": "existing"
+  },
+  {
+    "text": "Code incorrect ({{attempts}}/{{max}}). Réessayez.",
+    "kind": "existing"
+  },
+  {
+    "text": "Code valide. Vous pouvez maintenant choisir un nouveau PIN.",
+    "kind": "existing"
+  },
+  {
+    "text": "Code-barres",
+    "kind": "existing"
+  },
+  {
+    "text": "Code-barres (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Code-barres *",
+    "kind": "existing"
+  },
+  {
+    "text": "Code-barres en double dans la liste.",
+    "kind": "existing"
+  },
+  {
+    "text": "Configuration du système",
+    "kind": "existing"
+  },
+  {
+    "text": "Confirmer",
+    "kind": "existing"
+  },
+  {
+    "text": "Confirmer le PIN *",
+    "kind": "existing"
+  },
+  {
+    "text": "Consultez toutes les actions effectuées par les utilisateurs. Cliquez sur 📋 dans la liste d'un utilisateur pour voir son historique individuel.",
+    "kind": "existing"
+  },
+  {
+    "text": "Continuer sans client",
+    "kind": "existing"
+  },
+  {
+    "text": "Copie de sûreté (dossier secondaire)",
+    "kind": "existing"
+  },
+  {
+    "text": "Couleur",
+    "kind": "existing"
+  },
+  {
+    "text": "Coût d'achat du produit (pour calculer les bénéfices)",
+    "kind": "existing"
+  },
+  {
+    "text": "Coût d'achat:",
+    "kind": "existing"
+  },
+  {
+    "text": "Crédit",
+    "kind": "existing"
+  },
+  {
+    "text": "Créé le",
+    "kind": "existing"
+  },
+  {
+    "text": "Créer des clients",
+    "kind": "existing"
+  },
+  {
+    "text": "Créer des fournisseurs",
+    "kind": "existing"
+  },
+  {
+    "text": "Créer des ventes",
+    "kind": "existing"
+  },
+  {
+    "text": "Créer un produit complètement neuf pour ce fournisseur.",
+    "kind": "existing"
+  },
+  {
+    "text": "Créer une nouvelle facture et y transférer cet article",
+    "kind": "existing"
+  },
+  {
+    "text": "Créez un nouveau PIN pour votre compte.",
+    "kind": "existing"
+  },
+  {
+    "text": "Date",
+    "kind": "existing"
+  },
+  {
+    "text": "Date *",
+    "kind": "existing"
+  },
+  {
+    "text": "Date d'inscription:",
+    "kind": "existing"
+  },
+  {
+    "text": "Date de la facture",
+    "kind": "existing"
+  },
+  {
+    "text": "Date de péremption",
+    "kind": "existing"
+  },
+  {
+    "text": "Date début",
+    "kind": "existing"
+  },
+  {
+    "text": "Date fin",
+    "kind": "existing"
+  },
+  {
+    "text": "Défectueux",
+    "kind": "existing"
+  },
+  {
+    "text": "Dépense introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "Déplacer",
+    "kind": "existing"
+  },
+  {
+    "text": "Déplacer vers une autre date",
+    "kind": "existing"
+  },
+  {
+    "text": "Dépôt GitHub",
+    "kind": "existing"
+  },
+  {
+    "text": "Dernière vente",
+    "kind": "existing"
+  },
+  {
+    "text": "Désactivé (fermeture uniquement)",
+    "kind": "existing"
+  },
+  {
+    "text": "Désactiver",
+    "kind": "existing"
+  },
+  {
+    "text": "Désactiver l'écran de connexion",
+    "kind": "existing"
+  },
+  {
+    "text": "Description",
+    "kind": "existing"
+  },
+  {
+    "text": "Détail de la dépense (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Détail de la réception",
+    "kind": "existing"
+  },
+  {
+    "text": "Détails",
+    "kind": "existing"
+  },
+  {
+    "text": "Détecter",
+    "kind": "existing"
+  },
+  {
+    "text": "Dette restante après paiement:",
+    "kind": "existing"
+  },
+  {
+    "text": "Dette totale:",
+    "kind": "existing"
+  },
+  {
+    "text": "Dim",
+    "kind": "existing"
+  },
+  {
+    "text": "Disponible uniquement dans l’application de bureau (Electron).",
+    "kind": "existing"
+  },
+  {
+    "text": "Disponible uniquement dans la version bureau (exe).",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier d export",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier d export enregistré",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier d'auto-backup : {{path}}",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier d’export",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier des données ouvert dans l’explorateur",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier par défaut (Téléchargements)",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier secondaire (copie de sûreté)",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier secondaire de sauvegarde : {{path}}",
+    "kind": "existing"
+  },
+  {
+    "text": "Dossier secondaire de sauvegarde retiré.",
+    "kind": "existing"
+  },
+  {
+    "text": "Du",
+    "kind": "existing"
+  },
+  {
+    "text": "Échap : annuler",
+    "kind": "existing"
+  },
+  {
+    "text": "Échec de l'import. Les données d'origine ont été restaurées.",
+    "kind": "existing"
+  },
+  {
+    "text": "Éditer",
+    "kind": "existing"
+  },
+  {
+    "text": "Effacer",
+    "kind": "existing"
+  },
+  {
+    "text": "Effacer le raccourci",
+    "kind": "existing"
+  },
+  {
+    "text": "Effacer les données",
+    "kind": "existing"
+  },
+  {
+    "text": "Email (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Emplacement",
+    "kind": "existing"
+  },
+  {
+    "text": "Emplacement des sauvegardes",
+    "kind": "existing"
+  },
+  {
+    "text": "enregistrements",
+    "kind": "existing"
+  },
+  {
+    "text": "Entrée",
+    "kind": "existing"
+  },
+  {
+    "text": "Entrées",
+    "kind": "existing"
+  },
+  {
+    "text": "Entrez la quantité en mètres",
+    "kind": "existing"
+  },
+  {
+    "text": "Entrez le code de récupération du magasin pour réinitialiser le PIN du profil sélectionné.",
+    "kind": "existing"
+  },
+  {
+    "text": "Entrez le nom de la nouvelle catégorie:",
+    "kind": "existing"
+  },
+  {
+    "text": "Entrez le PIN d'un administrateur",
+    "kind": "existing"
+  },
+  {
+    "text": "Entrez un nom de catégorie",
+    "kind": "existing"
+  },
+  {
+    "text": "Envoyer à la fermeture",
+    "kind": "existing"
+  },
+  {
+    "text": "Envoyer les sauvegardes sur Telegram",
+    "kind": "existing"
+  },
+  {
+    "text": "Épuisé",
+    "kind": "existing"
+  },
+  {
+    "text": "Erreur",
+    "kind": "existing"
+  },
+  {
+    "text": "Erreur lors du changement de PIN",
+    "kind": "existing"
+  },
+  {
+    "text": "Erreur retour : {error}",
+    "kind": "existing"
+  },
+  {
+    "text": "Espèces",
+    "kind": "existing"
+  },
+  {
+    "text": "Essayez à nouveau",
+    "kind": "existing"
+  },
+  {
+    "text": "Êtes-vous absolument sûr ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Ex : ABCD EFGH JKLM",
+    "kind": "existing"
+  },
+  {
+    "text": "ex: 123456789",
+    "kind": "existing"
+  },
+  {
+    "text": "ex: Soldes 2025",
+    "kind": "existing"
+  },
+  {
+    "text": "ex: SONELGAZ, fournisseur...",
+    "kind": "existing"
+  },
+  {
+    "text": "Export automatique",
+    "kind": "existing"
+  },
+  {
+    "text": "Export Horaire",
+    "kind": "existing"
+  },
+  {
+    "text": "Export horaire ACTIVÉ",
+    "kind": "existing"
+  },
+  {
+    "text": "Export horaire DÉSACTIVÉ",
+    "kind": "existing"
+  },
+  {
+    "text": "Exporter CSV",
+    "kind": "existing"
+  },
+  {
+    "text": "Exporter JSON",
+    "kind": "existing"
+  },
+  {
+    "text": "Exporter une plage de jours",
+    "kind": "existing"
+  },
+  {
+    "text": "Facture du {{date}}",
+    "kind": "existing"
+  },
+  {
+    "text": "Facture fournisseur (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Facture modifiée avec succès",
+    "kind": "existing"
+  },
+  {
+    "text": "Facture sans produit.",
+    "kind": "existing"
+  },
+  {
+    "text": "Factures",
+    "kind": "existing"
+  },
+  {
+    "text": "Fermer",
+    "kind": "existing"
+  },
+  {
+    "text": "Fond de caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "Fond de caisse initial (DA)",
+    "kind": "existing"
+  },
+  {
+    "text": "Fourn: ",
+    "kind": "existing"
+  },
+  {
+    "text": "Fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "Fournisseur (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Fournisseur *",
+    "kind": "existing"
+  },
+  {
+    "text": "Fournisseur inconnu",
+    "kind": "existing"
+  },
+  {
+    "text": "Fournisseur spécifique",
+    "kind": "existing"
+  },
+  {
+    "text": "Fournisseurs",
+    "kind": "existing"
+  },
+  {
+    "text": "Français",
+    "kind": "existing"
+  },
+  {
+    "text": "Générer des Z-Rapports",
+    "kind": "existing"
+  },
+  {
+    "text": "Gérant",
+    "kind": "existing"
+  },
+  {
+    "text": "Gérer les retours",
+    "kind": "existing"
+  },
+  {
+    "text": "Gérer les utilisateurs",
+    "kind": "existing"
+  },
+  {
+    "text": "Grossiste / Semi-gros",
+    "kind": "existing"
+  },
+  {
+    "text": "Hebdomadaire",
+    "kind": "existing"
+  },
+  {
+    "text": "Historique",
+    "kind": "existing"
+  },
+  {
+    "text": "ℹ️ Aucune donnée à sauvegarder",
+    "kind": "existing"
+  },
+  {
+    "text": "ℹ️ Aucune sauvegarde trouvée. Commencez par ajouter des produits.",
+    "kind": "existing"
+  },
+  {
+    "text": "ℹ️ Disponible dans la version bureau uniquement.",
+    "kind": "existing"
+  },
+  {
+    "text": "ℹ️ Panier déjà vide",
+    "kind": "existing"
+  },
+  {
+    "text": "ℹ️ Sélectionnez un dossier pour la sauvegarde cloud",
+    "kind": "existing"
+  },
+  {
+    "text": "ℹ️ Utilisez la touche Page Down dans la vue Caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "ℹ️ Utilisez la touche Page Up dans la vue Caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "ID Vente,Date,Client,Articles,Sous-total,TVA,Remise,Total,Payé,Reste,Statut",
+    "kind": "existing"
+  },
+  {
+    "text": "Identifiant du chat",
+    "kind": "existing"
+  },
+  {
+    "text": "Image",
+    "kind": "existing"
+  },
+  {
+    "text": "Image du produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Impossible de créer le produit unité",
+    "kind": "existing"
+  },
+  {
+    "text": "Impossible de modifier une vente de type retour",
+    "kind": "existing"
+  },
+  {
+    "text": "Impossible de restaurer une vente de type retour",
+    "kind": "existing"
+  },
+  {
+    "text": "Impossible de supprimer une vente de type retour",
+    "kind": "existing"
+  },
+  {
+    "text": "IMPRIMER",
+    "kind": "existing"
+  },
+  {
+    "text": "Imprimer / PDF",
+    "kind": "existing"
+  },
+  {
+    "text": "Inactif",
+    "kind": "existing"
+  },
+  {
+    "text": "Informations de la facture",
+    "kind": "existing"
+  },
+  {
+    "text": "Intervalle (min)",
+    "kind": "existing"
+  },
+  {
+    "text": "Intervalle d’envoi",
+    "kind": "existing"
+  },
+  {
+    "text": "Jeton du bot (BotFather)",
+    "kind": "existing"
+  },
+  {
+    "text": "Jeu",
+    "kind": "existing"
+  },
+  {
+    "text": "Jour du mois :",
+    "kind": "existing"
+  },
+  {
+    "text": "Jours de la semaine :",
+    "kind": "existing"
+  },
+  {
+    "text": "JPG, PNG, GIF, WebP • Max 2 Mo",
+    "kind": "existing"
+  },
+  {
+    "text": "L'application est à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "L'arrêt précédent était anormal, mais vos données sont intactes. Les sauvegardes sont disponibles dans Paramètres > Restauration.",
+    "kind": "existing"
+  },
+  {
+    "text": "Laissez vide pour utiliser les permissions par défaut du rôle.",
+    "kind": "existing"
+  },
+  {
+    "text": "Langue de l'interface",
+    "kind": "existing"
+  },
+  {
+    "text": "Langue de l'interface modifiée.",
+    "kind": "existing"
+  },
+  {
+    "text": "le dossier d'export est sur le même disque que vos données",
+    "kind": "existing"
+  },
+  {
+    "text": "le dossier secondaire est sur le même disque que le dossier d'export",
+    "kind": "existing"
+  },
+  {
+    "text": "le dossier secondaire est sur le même disque que vos données",
+    "kind": "existing"
+  },
+  {
+    "text": "Le montant total sera enregistré comme dette du client.",
+    "kind": "existing"
+  },
+  {
+    "text": "Le PIN doit contenir 4 à 6 chiffres",
+    "kind": "existing"
+  },
+  {
+    "text": "Le PIN ne peut pas être 0000",
+    "kind": "existing"
+  },
+  {
+    "text": "Le produit sera créé à la sauvegarde.",
+    "kind": "existing"
+  },
+  {
+    "text": "Les 30 plus récentes sauvegardes sont conservées.",
+    "kind": "existing"
+  },
+  {
+    "text": "Les PINs ne correspondent pas",
+    "kind": "existing"
+  },
+  {
+    "text": "Les retours sont désactivés dans les paramètres",
+    "kind": "existing"
+  },
+  {
+    "text": "Libellé",
+    "kind": "existing"
+  },
+  {
+    "text": "Lun",
+    "kind": "existing"
+  },
+  {
+    "text": "Magasin / Commerce de détail",
+    "kind": "existing"
+  },
+  {
+    "text": "Mar",
+    "kind": "existing"
+  },
+  {
+    "text": "Marge",
+    "kind": "existing"
+  },
+  {
+    "text": "Marquer TOUTES les dettes ({{total}} {{currency}}) comme payées ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Masqué",
+    "kind": "existing"
+  },
+  {
+    "text": "Masquer le bouton",
+    "kind": "existing"
+  },
+  {
+    "text": "Mensuelle",
+    "kind": "existing"
+  },
+  {
+    "text": "Mer",
+    "kind": "existing"
+  },
+  {
+    "text": "Mètre",
+    "kind": "existing"
+  },
+  {
+    "text": "Mise à jour {v} disponible — téléchargement…",
+    "kind": "existing"
+  },
+  {
+    "text": "Mise à jour {v} prête — redémarrez pour installer",
+    "kind": "existing"
+  },
+  {
+    "text": "Mise à jour de l'application",
+    "kind": "existing"
+  },
+  {
+    "text": "Mises à jour désactivées pour ce poste",
+    "kind": "existing"
+  },
+  {
+    "text": "Modification de la facture",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifié le",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifier",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifier des produits",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifier la dépense",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifier la facture",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifier le produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifier les paramètres",
+    "kind": "existing"
+  },
+  {
+    "text": "Modifier les ventes",
+    "kind": "existing"
+  },
+  {
+    "text": "Mois dernier",
+    "kind": "existing"
+  },
+  {
+    "text": "Monnaie",
+    "kind": "existing"
+  },
+  {
+    "text": "Monnaie à rendre",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant (DA) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant à payer (DA):",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant compté",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant de la vente",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant fixe ({{currency}})",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant minimum ({{currency}}) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant payé (DA):",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant reçu :",
+    "kind": "existing"
+  },
+  {
+    "text": "Montant reçu (DA)",
+    "kind": "existing"
+  },
+  {
+    "text": "Motif du retour",
+    "kind": "existing"
+  },
+  {
+    "text": "Mouvements",
+    "kind": "existing"
+  },
+  {
+    "text": "Moyen de paiement",
+    "kind": "existing"
+  },
+  {
+    "text": "N°",
+    "kind": "existing"
+  },
+  {
+    "text": "N° BaridiMob :",
+    "kind": "existing"
+  },
+  {
+    "text": "N° CCP :",
+    "kind": "existing"
+  },
+  {
+    "text": "N° Chèque :",
+    "kind": "existing"
+  },
+  {
+    "text": "N° de facture",
+    "kind": "existing"
+  },
+  {
+    "text": "N° de lot",
+    "kind": "existing"
+  },
+  {
+    "text": "N° Facture / Référence",
+    "kind": "existing"
+  },
+  {
+    "text": "🆕 Créer un nouveau produit",
+    "kind": "existing"
+  },
+  {
+    "text": "🆕 Nouveau produit pour ce fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "NIF / NIS (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom complet *",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom de catégorie ou barcode",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom de l’unité (sous-produit)",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom de la nouvelle catégorie",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom de la promotion *",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom de la variante",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom du fournisseur *",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom du produit *",
+    "kind": "existing"
+  },
+  {
+    "text": "Nom requis",
+    "kind": "existing"
+  },
+  {
+    "text": "Nombre de paquets",
+    "kind": "existing"
+  },
+  {
+    "text": "Non catégorisé",
+    "kind": "existing"
+  },
+  {
+    "text": "Non configuré",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouveau PIN (4-6 chiffres) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouveau prix d'achat (DA) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouveau prix de vente (DA) (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouveau prix de vente (DA) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouveau produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouveau stock (résultat)",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouvelle catégorie...",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouvelle dépense",
+    "kind": "existing"
+  },
+  {
+    "text": "Nouvelle facture",
+    "kind": "existing"
+  },
+  {
+    "text": "Numéro fiscal",
+    "kind": "existing"
+  },
+  {
+    "text": "Obtenez Gratuit (Y) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Ouvert {packs}x {pack} → {units} unités de {unit}",
+    "kind": "existing"
+  },
+  {
+    "text": "Ouverte le",
+    "kind": "existing"
+  },
+  {
+    "text": "Ouvre l'application directement sans écran de connexion (utilisateurs/PIN). Désactivé par défaut.",
+    "kind": "existing"
+  },
+  {
+    "text": "Ouvrir {packs} paquet(s) de {product}",
+    "kind": "existing"
+  },
+  {
+    "text": "Ouvrir la caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "Ouvrir le dossier de données",
+    "kind": "existing"
+  },
+  {
+    "text": "Panier — Caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "Panier vidé",
+    "kind": "existing"
+  },
+  {
+    "text": "Panier vide — rien à déposer",
+    "kind": "existing"
+  },
+  {
+    "text": "Partiel",
+    "kind": "existing"
+  },
+  {
+    "text": "Payé",
+    "kind": "existing"
+  },
+  {
+    "text": "PAYER",
+    "kind": "existing"
+  },
+  {
+    "text": "Payer {{count}} dette(s) pour un total de {{total}} {{currency}} ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Permet de réinitialiser le PIN de n'importe quel profil (y compris l'administrateur) depuis l'écran de verrouillage. Régénérer un code invalide l'ancien.",
+    "kind": "existing"
+  },
+  {
+    "text": "Permission refusée : retours non autorisés pour ce compte",
+    "kind": "existing"
+  },
+  {
+    "text": "Pièce",
+    "kind": "existing"
+  },
+  {
+    "text": "PIN (4-6 chiffres) *",
+    "kind": "existing"
+  },
+  {
+    "text": "PIN Admin incorrect",
+    "kind": "existing"
+  },
+  {
+    "text": "PIN incorrect ({{attempt}}/{{max}})",
+    "kind": "existing"
+  },
+  {
+    "text": "PIN invalide (4-6 chiffres)",
+    "kind": "existing"
+  },
+  {
+    "text": "PIN trop court (4-6 chiffres)",
+    "kind": "existing"
+  },
+  {
+    "text": "Portée",
+    "kind": "existing"
+  },
+  {
+    "text": "Pourcentage (%)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prestations",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix (DA)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix (DA) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix ≤ ",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix ≤ ({{currency}})",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix ≥ ",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix ≥ ({{currency}})",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix achat (DA)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix d'achat",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix d'achat (DA) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix d'achat actuel",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix d'achat moyen (résultat)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix d'achat reçu (ancien)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix libre",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix réduit",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix unit.",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix unité (DA)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prix vente (DA)",
+    "kind": "existing"
+  },
+  {
+    "text": "Prod: ",
+    "kind": "existing"
+  },
+  {
+    "text": "Produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Produit existant",
+    "kind": "existing"
+  },
+  {
+    "text": "Produit non trouvé",
+    "kind": "existing"
+  },
+  {
+    "text": "Produit retiré de la facture.",
+    "kind": "existing"
+  },
+  {
+    "text": "Produit spécifique (barcode)",
+    "kind": "existing"
+  },
+  {
+    "text": "Produit unité créé : {name}",
+    "kind": "existing"
+  },
+  {
+    "text": "produits",
+    "kind": "existing"
+  },
+  {
+    "text": "Produits rapides",
+    "kind": "existing"
+  },
+  {
+    "text": "Produits rapides (26 cases)",
+    "kind": "existing"
+  },
+  {
+    "text": "Profit/unité",
+    "kind": "existing"
+  },
+  {
+    "text": "Propriétaire GitHub",
+    "kind": "existing"
+  },
+  {
+    "text": "Propriétaire ou dépôt GitHub invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "Qté",
+    "kind": "existing"
+  },
+  {
+    "text": "Qté libre",
+    "kind": "existing"
+  },
+  {
+    "text": "Quantité",
+    "kind": "existing"
+  },
+  {
+    "text": "Quantité ajustée : {requested} → {available} (maximum vendu)",
+    "kind": "existing"
+  },
+  {
+    "text": "Quantité minimale (N) *",
+    "kind": "existing"
+  },
+  {
+    "text": "Quantité reçue (ancienne)",
+    "kind": "existing"
+  },
+  {
+    "text": "Quantité reçue *",
+    "kind": "existing"
+  },
+  {
+    "text": "Quitter",
+    "kind": "existing"
+  },
+  {
+    "text": "Quotidienne",
+    "kind": "existing"
+  },
+  {
+    "text": "Raccourci annulé",
+    "kind": "existing"
+  },
+  {
+    "text": "Raccourci clavier",
+    "kind": "existing"
+  },
+  {
+    "text": "Raccourci enregistré",
+    "kind": "existing"
+  },
+  {
+    "text": "Raccourci retiré",
+    "kind": "existing"
+  },
+  {
+    "text": "Rapport X",
+    "kind": "existing"
+  },
+  {
+    "text": "Réception introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "Recherche",
+    "kind": "existing"
+  },
+  {
+    "text": "Rechercher le produit",
+    "kind": "existing"
+  },
+  {
+    "text": "Rechercher par nom ou code-barres...",
+    "kind": "existing"
+  },
+  {
+    "text": "Rechercher un produit (nom, code-barres, catégorie, référence)...",
+    "kind": "existing"
+  },
+  {
+    "text": "Rechercher un produit...",
+    "kind": "existing"
+  },
+  {
+    "text": "Rechercher un produit...(nom, code-barres)",
+    "kind": "existing"
+  },
+  {
+    "text": "Rechercher un retour (article, code-barres, n°)",
+    "kind": "existing"
+  },
+  {
+    "text": "Récupération après arrêt anormal",
+    "kind": "existing"
+  },
+  {
+    "text": "Réduction % sur total (min. achat)",
+    "kind": "existing"
+  },
+  {
+    "text": "Réduction fixe sur total (min. achat)",
+    "kind": "existing"
+  },
+  {
+    "text": "Réduction par quantité (Achetez ≥ N)",
+    "kind": "existing"
+  },
+  {
+    "text": "Réduit",
+    "kind": "existing"
+  },
+  {
+    "text": "Référence :",
+    "kind": "existing"
+  },
+  {
+    "text": "Régénérer le code de récupération ? L'ancien code sera définitivement invalidé.",
+    "kind": "existing"
+  },
+  {
+    "text": "Règlements dettes",
+    "kind": "existing"
+  },
+  {
+    "text": "Réinitialisation annulée.",
+    "kind": "existing"
+  },
+  {
+    "text": "Réinitialiser le bouton",
+    "kind": "existing"
+  },
+  {
+    "text": "Réinitialiser par un administrateur",
+    "kind": "existing"
+  },
+  {
+    "text": "Remboursement",
+    "kind": "existing"
+  },
+  {
+    "text": "Remise %",
+    "kind": "existing"
+  },
+  {
+    "text": "Remise montant",
+    "kind": "existing"
+  },
+  {
+    "text": "Réservé aux administrateurs",
+    "kind": "existing"
+  },
+  {
+    "text": "restant(s)",
+    "kind": "existing"
+  },
+  {
+    "text": "Restaurant / Café",
+    "kind": "existing"
+  },
+  {
+    "text": "Restaurer",
+    "kind": "existing"
+  },
+  {
+    "text": "Reste à payer:",
+    "kind": "existing"
+  },
+  {
+    "text": "Rétention (jours)",
+    "kind": "existing"
+  },
+  {
+    "text": "Retirer",
+    "kind": "existing"
+  },
+  {
+    "text": "Retirer ce produit de la facture ? Le stock sera déduit.",
+    "kind": "existing"
+  },
+  {
+    "text": "Retirer le client n°{{num}} ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Retour",
+    "kind": "existing"
+  },
+  {
+    "text": "Retour enregistré - {total} {currency} remboursés",
+    "kind": "existing"
+  },
+  {
+    "text": "Retour introuvable",
+    "kind": "existing"
+  },
+  {
+    "text": "Rôle",
+    "kind": "existing"
+  },
+  {
+    "text": "Rôle *",
+    "kind": "existing"
+  },
+  {
+    "text": "Sam",
+    "kind": "existing"
+  },
+  {
+    "text": "Sauvegarde à la fermeture",
+    "kind": "existing"
+  },
+  {
+    "text": "Sauvegarde automatique, export horaire, copie de sûreté, restauration",
+    "kind": "existing"
+  },
+  {
+    "text": "Sauvegarde manuelle",
+    "kind": "existing"
+  },
+  {
+    "text": "Sauvegarde navigateur (dossier)",
+    "kind": "existing"
+  },
+  {
+    "text": "Sauvegarde Telegram",
+    "kind": "existing"
+  },
+  {
+    "text": "Sauvegarde vers un dossier (navigateur)",
+    "kind": "existing"
+  },
+  {
+    "text": "Scanner actif",
+    "kind": "existing"
+  },
+  {
+    "text": "Scanner le code-barres de la variante",
+    "kind": "existing"
+  },
+  {
+    "text": "Scanner prêt - Double-clic pour réinitialiser",
+    "kind": "existing"
+  },
+  {
+    "text": "Sélectionner parmi le catalogue complet.",
+    "kind": "existing"
+  },
+  {
+    "text": "Sélectionnez d’abord un article",
+    "kind": "existing"
+  },
+  {
+    "text": "Sélectionnez une sauvegarde créée par l’application (export horaire, fermeture ou manuel) et cliquez Restaurer. Les données actuelles présentes dans le fichier seront remplacées.",
+    "kind": "existing"
+  },
+  {
+    "text": "Sélectionnez votre profil",
+    "kind": "existing"
+  },
+  {
+    "text": "Services / Prestations",
+    "kind": "existing"
+  },
+  {
+    "text": "Session de caisse",
+    "kind": "existing"
+  },
+  {
+    "text": "Si désactivé, ce poste ne vérifie jamais les mises à jour.",
+    "kind": "existing"
+  },
+  {
+    "text": "si total ≥ ",
+    "kind": "existing"
+  },
+  {
+    "text": "Sortie",
+    "kind": "existing"
+  },
+  {
+    "text": "Sorties",
+    "kind": "existing"
+  },
+  {
+    "text": "Source des mises à jour enregistrée",
+    "kind": "existing"
+  },
+  {
+    "text": "Sous-total",
+    "kind": "existing"
+  },
+  {
+    "text": "Sous-total (DA)",
+    "kind": "existing"
+  },
+  {
+    "text": "Statut",
+    "kind": "existing"
+  },
+  {
+    "text": "Statut de paiement:",
+    "kind": "existing"
+  },
+  {
+    "text": "Statut des mises à jour",
+    "kind": "existing"
+  },
+  {
+    "text": "Stock",
+    "kind": "existing"
+  },
+  {
+    "text": "Stock (optionnel)",
+    "kind": "existing"
+  },
+  {
+    "text": "Stock *",
+    "kind": "existing"
+  },
+  {
+    "text": "Stock actuel",
+    "kind": "existing"
+  },
+  {
+    "text": "Stock disponible: <strong>{{stock}} m</strong>",
+    "kind": "existing"
+  },
+  {
+    "text": "Stock insuffisant ({available} disponible)",
+    "kind": "existing"
+  },
+  {
+    "text": "Stock minimum",
+    "kind": "existing"
+  },
+  {
+    "text": "Stockage",
+    "kind": "existing"
+  },
+  {
+    "text": "Suivez, maîtrisez et optimisez vos sorties d'argent.",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer ce barcode",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer ce client ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer ce retour ?\n\nLe stock sera décrémenté en conséquence.",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer cet utilisateur ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer cette transaction et restituer le stock",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer des clients",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer des produits",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer des ventes",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer la dépense",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer la variante « {{name}} » ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Supprimer les {count} retours enregistrés ?\n\nLe stock sera décrémenté en conséquence.",
+    "kind": "existing"
+  },
+  {
+    "text": "Taille",
+    "kind": "existing"
+  },
+  {
+    "text": "Tapez exactement DELETE pour confirmer l'effacement complet de toutes les données :",
+    "kind": "existing"
+  },
+  {
+    "text": "Télécharge et installe automatiquement les mises à jour disponibles",
+    "kind": "existing"
+  },
+  {
+    "text": "Téléchargement : {p}%",
+    "kind": "existing"
+  },
+  {
+    "text": "Téléchargement automatique",
+    "kind": "existing"
+  },
+  {
+    "text": "Téléchargements (navigateur)",
+    "kind": "existing"
+  },
+  {
+    "text": "Telegram activé",
+    "kind": "existing"
+  },
+  {
+    "text": "Telegram désactivé",
+    "kind": "existing"
+  },
+  {
+    "text": "Téléphone",
+    "kind": "existing"
+  },
+  {
+    "text": "Téléphone:",
+    "kind": "existing"
+  },
+  {
+    "text": "Tendance quotidienne (14 jours)",
+    "kind": "existing"
+  },
+  {
+    "text": "Tendue",
+    "kind": "existing"
+  },
+  {
+    "text": "TICKET",
+    "kind": "existing"
+  },
+  {
+    "text": "Total",
+    "kind": "existing"
+  },
+  {
+    "text": "Total dépenses",
+    "kind": "existing"
+  },
+  {
+    "text": "Total dépenses:",
+    "kind": "existing"
+  },
+  {
+    "text": "Total du jour :",
+    "kind": "existing"
+  },
+  {
+    "text": "Total rapide",
+    "kind": "existing"
+  },
+  {
+    "text": "Total remboursé",
+    "kind": "existing"
+  },
+  {
+    "text": "Tous",
+    "kind": "existing"
+  },
+  {
+    "text": "Tous les produits",
+    "kind": "existing"
+  },
+  {
+    "text": "Tous les stocks sont au-dessus du seuil",
+    "kind": "existing"
+  },
+  {
+    "text": "Tous les utilisateurs",
+    "kind": "existing"
+  },
+  {
+    "text": "toutes les",
+    "kind": "existing"
+  },
+  {
+    "text": "Toutes les actions",
+    "kind": "existing"
+  },
+  {
+    "text": "Toutes les catégories",
+    "kind": "existing"
+  },
+  {
+    "text": "Transférer un article vers une autre facture",
+    "kind": "existing"
+  },
+  {
+    "text": "Transférer vers une autre facture",
+    "kind": "existing"
+  },
+  {
+    "text": "Trop de tentatives. Réessayez dans {{seconds}} s.",
+    "kind": "existing"
+  },
+  {
+    "text": "Type",
+    "kind": "existing"
+  },
+  {
+    "text": "Type de promotion",
+    "kind": "existing"
+  },
+  {
+    "text": "Type: ",
+    "kind": "existing"
+  },
+  {
+    "text": "Un arrêt anormal a été détecté et la base de données est vide. Voulez-vous restaurer le dernier backup trouvé ?",
+    "kind": "existing"
+  },
+  {
+    "text": "Un client doit être sélectionné pour cette option.",
+    "kind": "existing"
+  },
+  {
+    "text": "Une seule fois",
+    "kind": "existing"
+  },
+  {
+    "text": "Une suggestion est proposée automatiquement — modifiable",
+    "kind": "existing"
+  },
+  {
+    "text": "Unité",
+    "kind": "existing"
+  },
+  {
+    "text": "Unité *",
+    "kind": "existing"
+  },
+  {
+    "text": "Unités par paquet",
+    "kind": "existing"
+  },
+  {
+    "text": "Unités par paquet invalide",
+    "kind": "existing"
+  },
+  {
+    "text": "Utilisateur",
+    "kind": "existing"
+  },
+  {
+    "text": "Utilisateur activé",
+    "kind": "existing"
+  },
+  {
+    "text": "Utilisateur introuvable ou désactivé",
+    "kind": "existing"
+  },
+  {
+    "text": "Utilisez le point (.) pour les décimales (ex: 2.5)",
+    "kind": "existing"
+  },
+  {
+    "text": "Valeur (%)",
+    "kind": "existing"
+  },
+  {
+    "text": "Valeur de la portée",
+    "kind": "existing"
+  },
+  {
+    "text": "Valeur décimale acceptée (ex : 2.5)",
+    "kind": "existing"
+  },
+  {
+    "text": "Valider le code",
+    "kind": "existing"
+  },
+  {
+    "text": "Variante enregistrée",
+    "kind": "existing"
+  },
+  {
+    "text": "Variante pour {{name}}",
+    "kind": "existing"
+  },
+  {
+    "text": "Variante supprimée",
+    "kind": "existing"
+  },
+  {
+    "text": "Variantes",
+    "kind": "existing"
+  },
+  {
+    "text": "Ven",
+    "kind": "existing"
+  },
+  {
+    "text": "Vente",
+    "kind": "existing"
+  },
+  {
+    "text": "Ventes espèces",
+    "kind": "existing"
+  },
+  {
+    "text": "Vérification des mises à jour…",
+    "kind": "existing"
+  },
+  {
+    "text": "Version portable — téléchargez la nouvelle version depuis GitHub",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez choisir une catégorie",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez remplir tous les champs requis",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez saisir la date de la dépense",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez saisir le code de récupération.",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez saisir le nom de l’unité",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez saisir un montant valide",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez saisir un nom pour le moyen de paiement",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez sélectionner un produit d'abord",
+    "kind": "existing"
+  },
+  {
+    "text": "Veuillez sélectionner un produit unité",
+    "kind": "existing"
+  },
+  {
+    "text": "Vider panier",
+    "kind": "existing"
+  },
+  {
+    "text": "Voici le code de récupération de votre caisse. Conservez-le précieusement (notez-le sur papier) : il permet de réinitialiser n'importe quel PIN si vous êtes bloqué(e).",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir le fournisseur",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir le stock",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir les analyses",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir les clients",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir les fournisseurs",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir les paramètres",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir les utilisateurs",
+    "kind": "existing"
+  },
+  {
+    "text": "Voir les ventes",
+    "kind": "existing"
+  },
+  {
+    "text": "Vollar",
+    "kind": "existing"
+  },
+  {
+    "text": "Votre PIN par défaut (0000) doit être changé pour des raisons de sécurité.",
+    "kind": "existing"
+  },
+  {
+    "text": "Vous pouvez y accéder manuellement.",
+    "kind": "existing"
+  },
+  {
+    "text": "العربية",
+    "kind": "existing"
+  },
+  {
+    "text": "Réduire / étendre la barre latérale",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "Caisse",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "💳 Caisse",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "👤 Clients",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "🏷️ Fournisseurs",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Dépenses",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "💸 Dépenses",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Statistiques",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "📊 Statistiques",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Promotions",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "🏷️ Promotions",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Utilisateurs",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "🗣️ Utilisateurs",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "🧵 Point de Vente — POS TERMINAL",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Afficher / Masquer les prix sensibles",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "0 produits",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "0 stock bas",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "0.00 DA valeur totale",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Carte",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Virement",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ajouter",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:title"
+  },
+  {
+    "text": "Général",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Apparence",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ticket",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Scanner",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Sauvegarde",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Système",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Vollar POS",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Magasin, devise, TVA et localisation",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Informations du magasin",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Nom du magasin",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Nom affiché sur les tickets et dans l'en-tête de l'application",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Mon Magasin",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "+213 5XX XX XX XX",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "123 Rue Principale",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "Email",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Localisation & Devise",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Devise",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Symbole monétaire utilisé pour tous les montants (DA, €, $, etc.)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Locale",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Français (France)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Français (Algérie)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "English (US)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Fuseau horaire",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Alger (UTC+1)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Paris (UTC+1/UTC+2)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Format de date",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "TVA & Fiscalité",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Taux TVA (%)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Prix TTC",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "HT (TVA ajoutée)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "TTC (TVA incluse)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "ID Fiscal / NIS",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Fond de caisse (DA)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Montant de monnaie disponible en caisse en début de journée",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Thème, interface, typographie et densité",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Thème actuel",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Thème & Couleurs",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Structure",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Interface",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affichage & navigation",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Icônes",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche les icônes émoji dans les libellés (navigation, boutons)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Boutons d'aide (?)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche les icônes ? d'aide contextuelle (dépenses, caisse)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Mode compact",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Réduit les espacements pour afficher plus d'informations à l'écran",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Confort & lisibilité",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Animations",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Active les transitions visuelles (ouvertures/fermetures, apparitions)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Contraste élevé",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Augmente le contraste des couleurs pour une meilleure lisibilité",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Mode sombre",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Active le thème sombre pour réduire la fatigue oculaire",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Typographie & densité",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Taille de police",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Petite",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Moyenne",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Grande",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Densité",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Confortable",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Compact",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Espacé",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Comportement de la caisse, paiement et client rapide",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Comportement Caisse",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Session caisse",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Active la gestion des sessions de caisse (ouverture, mouvements, clôture, rapports X/Z)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Focus auto scanner",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Donne automatiquement le focus au champ de scan quand la vue Caisse s'ouvre",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ajout auto quantité",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ajoute automatiquement la quantité scannée sans demande de confirmation",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Sons",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Vibration mobile",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Fait vibrer l'appareil mobile lors des actions (scan, erreur, succès)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Confirmer vidage panier",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche une boîte de confirmation avant de vider le panier (sinon vide immédiatement)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Demander client",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche une invite pour sélectionner un client avant chaque nouvelle vente",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Suivi lots / dates",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Active le suivi des lots et dates de péremption pour les produits",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Code-barres auto",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Génère automatiquement des codes-barres pour les nouveaux produits",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Sauvegarde auto inventaire",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Sauvegarde automatiquement les modifications de stock dans l'inventaire",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Paiement",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Mode de paiement défaut",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Mode de paiement présélectionné lors de la finalisation d'une vente",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Mixte",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Arrondi",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Aucun",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "5 centimes",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "10 centimes",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "50 centimes",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Moyens de paiement",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ajoutez, retirez ou réorganisez les modes de paiement disponibles à la caisse. Les moyens intégrés (Espèces, Crédit) ont un comportement particulier et ne peuvent pas être modifiés, mais ils peuvent être retirés de la caisse.",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "➕ Ajouter un moyen de paiement",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "↩️ Restaurer les moyens par défaut",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Les champs sont séparés par des virgules (optionnel).",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Client Rapide",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche le bouton « Client rapide » dans la vue Caisse pour activer le mode de vente rapide",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Nom par défaut",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Seuils, unités et gestion de l'inventaire",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Gestion Stock",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Seuil stock bas",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Alerte lorsque le stock d'un produit descend en dessous de ce nombre",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Stock négatif",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Autoriser",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Avertir",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Bloquer",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Unités & Catégories",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Unité par défaut",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Unité de mesure par défaut pour les nouveaux produits (pièce, kg, m, etc.)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Kg",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Litre",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Pack",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Quantités décimales",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Inventaire",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Impression, en-tête, pied et format du ticket",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Impression Ticket",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Impression auto",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Imprime automatiquement le ticket après chaque vente",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Logo magasin",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche le logo du magasin sur le ticket de caisse",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "QR Code",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ajoute un QR Code sur le ticket pour un accès rapide aux informations",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Détails TVA",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche le détail de la TVA sur le ticket de caisse",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Retours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Activer les retours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affiche le bouton Retour sur la caisse et permet d'enregistrer des retours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ticket de retour",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Imprime automatiquement un ticket après chaque retour",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Restreindre les retours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Exige la permission « Gérer les retours » (hors admin)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "En-tête & Pied de ticket",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "En-tête",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Merci de votre visite !",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "Pied de page",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "TVA non applicable, art. 293B CGI",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "Imprimante",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Thermique 58/80mm",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "A4 Standard",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Navigateur",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Largeur papier",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "58 mm",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "80 mm",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "2 exemplaires",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Compatibilité avec les lecteurs USB / Bluetooth (clavier HID)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Configuration du scanner",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Préfixes à ignorer",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Suffixe de fin",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Auto (recommandé)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Tabulation",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Délai de scan (ms)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Temps d'inactivité après le dernier caractère avant de valider le code. Augmentez si les scans sont coupés, baissez pour une réponse plus rapide.",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Test de scan",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Scannez un code-barres ici…",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "Sauvegarde Automatique",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Aide",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:aria-label"
+  },
+  {
+    "text": "30 min",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "1 heure",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "2 heures",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "4 heures",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "6 heures",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "12 heures",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "7 jours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "14 jours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "30 jours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "60 jours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "90 jours",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "24 heures",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "💾 Télécharger",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "💾 Sauvegarde complète",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Restauration & Import",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Restaurer sauvegarde (.json)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Zone de Danger",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Actions irréversibles",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "⚠️ Tout réinitialiser",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "🗑️ Effacer ventes",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Informations, maintenance et licence",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Informations Système",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Stockage utilisé",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Produits",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Version",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "📂 Ouvrir le dossier des données",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Sécurité / Connexion",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Maintenance",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Rapport avancé",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Active les rapports avancés (ventes, stocks, performances)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "⚡ Optimiser DB",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "🧹 Vider cache",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "📋 Exporter logs",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Personnalisation des boutons (clic droit)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "↺ Tout réinitialiser",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "💾 Sauvegarder",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Suggestion automatique",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "Activation Vollar",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Entrez les informations fournies par votre revendeur.",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Nom exact du magasin *",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Clé de licence *",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Envoyez ce code et le nom du magasin au revendeur.",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "🔓 Activer Vollar",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "👋 Bienvenue !",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Configurez votre caisse pour commencer. Vous définirez votre code PIN administrateur à la première connexion.",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Nom du magasin *",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Téléphone (optionnel)",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Plus tard",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "🚀 Démarrer",
+    "file": "index.html",
+    "area": "common",
+    "kind": "html-text"
+  },
+  {
+    "text": "Barres",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Barres horizontales",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Lignes",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Aire",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Camembert",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Donut",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Radar",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Barres empilées",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Nuage de points",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recette",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Articles vendus",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Nombre de ventes",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Marge %",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Dette en cours",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Par client",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Par produit",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Par catégorie",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Par heure",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Par jour de la semaine",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Statut de paiement",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recette vs Bénéfice",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Articles vs Recette",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Top produits",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Top clients",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Tout",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Inconnu",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recette journalière (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Bénéfice journalier (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Articles vendus par jour",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Nombre de ventes par jour",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Marge journalière %",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recette par client (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recette par produit (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recette par catégorie (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Articles vendus par heure",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Articles vendus par jour de la semaine",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Impayé",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Répartition des statuts de paiement",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Revenus",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recette vs Bénéfice (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Articles vs Recette (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Top produits par recette (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Top clients par recette (",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Chart Type",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Metric",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Date Range",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "From",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "To",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Palette",
+    "file": "js/analytics/analytics-charts.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "⏳ Partiel",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚠️ Non Payé",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Non payé",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Payée",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "DA (paid + partial)",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Échec du chargement des analytics",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "produits •",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "unités",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "à l'instant",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "il y a",
+    "file": "js/analytics/analytics-core.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "(restoring opened packs)",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "(reversing transfer)",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Supprimer la vente #",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "? Les articles seront RESTITUÉS au stock.",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Vente introuvable",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Vente #",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "supprimée",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "- Aucun stock restitué",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "items restored",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Supprimer TOUTES les ventes ? Tous les articles seront RESTITUÉS au stock.",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Aucune vente à supprimer",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Toutes les ventes supprimées",
+    "file": "js/analytics/analytics-delete-stock.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "vs mois dernier",
+    "file": "js/analytics/analytics-expenses-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "{{count}} dépense(s)",
+    "file": "js/analytics/analytics-expenses-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Voir toutes les dépenses",
+    "file": "js/analytics/analytics-expenses-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "📊 Tableau de Bord",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "🔄 Rafraîchir",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "🔄 Rafraîchissement...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "✅ Données à jour",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "📈 Graphique",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "📅 Périodes",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Cette semaine",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Dettes clients",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Clients endettés",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "💡 Indicateurs",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Panier moyen",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Marge totale",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Transactions",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Stock vente",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Stock achat",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Bénéfice potentiel",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Stock total",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "👥 Derniers clients",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "(48h — cliquez pour voir les achats)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "📅 Détail par jour",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Chargement des données journalières...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "💳 Détail par moyen de paiement",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "(coordonnées / références de chaque paiement)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Chargement des paiements...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "(dernières dépenses + total par catégorie)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Chargement des dépenses...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "depuis le début",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Profit net",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Aucune donnée journalière disponible",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Ventes",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Remise (DA)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Recette (DA)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Dépenses (DA)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Profit net (DA)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Marge (%)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "📊 TOTAL",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Aucune vente ce jour",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "✅ Payé (dette)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Aucun paiement enregistré",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Moyen",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Coordonnées / Référence",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Affichage des 300 paiements les plus récents sur",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Aucune vente récente",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Aucune vente dans les dernières 48 heures",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Dette",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Récent",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Aucun article",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "⚠️ Supprimer la vente #",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Vente introuvable",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "and restoring stock...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "unités restituées (pour variante",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "unités restituées pour",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "non trouvé dans la base de données",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "✅ Vente #",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚠️ Aucun stock restitué (produits introuvables)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "deleted successfully,",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚠️⚠️⚠️ Supprimer TOUTES les ventes ? Tous les articles seront RESTITUÉS au stock.",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "✅ Toutes les ventes supprimées -",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Erreur lors de la suppression",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚠️⚠️⚠️ Supprimer TOUTES les ventes ? Tous les articles seront RESTITUÉS au stock. ⚠️ Cette action est irréversible !",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚠️ Le panier contient",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "articles. Remplacer par la vente #",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "pièce",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "♻️ Vente #",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "chargée dans le panier",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Impossible de restaurer cette vente",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Vente non trouvée",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "🛒 Détails de l'achat",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "↩ Charger dans le panier",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "📝 Modifier les articles",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "🏷️ Remise totale (promo + prix réduit)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "⚠️ Reste à payer",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "🛒 Détails de l'achat -",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Erreur lors du chargement des détails",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "🔍 Rechercher un produit...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "Prix",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "Hors stock",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "✏️ Modifier la vente #",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Montant payé (DA)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Total (DA)",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "📦 Articles",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "🗑 Supprimer",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "🔍 Rechercher...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "❌ Erreur lors du chargement",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Aucune vente sélectionnée",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚠️ Aucun article valide",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "mise à jour",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "📥 Export CSV en cours...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "📄 Export JSON en cours...",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "📅 Déplacer la vente",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Choisissez la nouvelle date pour cette vente.",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Nouvelle date",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "📅 Déplacer",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "⚠️ Veuillez choisir une date",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "déplacée du",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "❌ Erreur lors du déplacement",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Aucune dépense enregistrée",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "🗂️ Total par catégorie",
+    "file": "js/analytics/analytics-ui.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Résumé des ventes du",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Détail des ventes",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Voyllar POS",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Rapport des ventes du",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Généré le",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Résumé par jour",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "html-text"
+  },
+  {
+    "text": "Aucun module d'impression disponible",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Dates invalides — vérifiez la plage",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Export en cours...",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Aucune vente sur cette plage",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Export terminé ✓",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Échec de l'export",
+    "file": "js/analytics/day-export.js",
+    "area": "analytics",
+    "kind": "js-string"
+  },
+  {
+    "text": "Code de récupération régénéré",
+    "file": "js/auth/auth.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "activé",
+    "file": "js/auth/users.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "désactivé",
+    "file": "js/auth/users.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "permission checkboxes",
+    "file": "js/auth/users.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "Cette option est disponible uniquement dans la version bureau (exe).",
+    "file": "js/bootstrap/app-backup.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Export horaire ACTIVE",
+    "file": "js/bootstrap/app-backup.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Export horaire DESACTIVE",
+    "file": "js/bootstrap/app-backup.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "entries older than 180 days.",
+    "file": "js/bootstrap/app-backup.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Spacebar",
+    "file": "js/bootstrap/app-setup.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Space",
+    "file": "js/bootstrap/app-setup.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Le nom du magasin est obligatoire.",
+    "file": "js/bootstrap/app-welcome.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Bienvenue ! La caisse est configurée.",
+    "file": "js/bootstrap/app-welcome.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Erreur lors de l'enregistrement. Réessayez.",
+    "file": "js/bootstrap/app-welcome.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "mètre",
+    "file": "js/cart/cart-add.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Style du nom de produit",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Style du prix (clients)",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Style du prix (sous-total)",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Défaut",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Tahoma",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Serif",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Georgia, \"Times New Roman\", serif",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Mono",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Impact",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Police",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Couleur appliquée",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Couleur par défaut",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Réinitialiser",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Style réinitialisé",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Couleur de la case",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Fond",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Changer le produit",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Supprimer la case",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Boutons du bas",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Remplir toute la largeur",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Boutons en pleine largeur",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Boutons compacts",
+    "file": "js/cart/cart-name-style.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Client rapide désactivé dans les paramètres",
+    "file": "js/cart/cart-quick.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚡ Client rapide ON",
+    "file": "js/cart/cart-quick.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚡ Terminer le mode client rapide ? Les articles rapides resteront dans le panier rapide.",
+    "file": "js/cart/cart-quick.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "2e 0%,",
+    "file": "js/cart/fast-clients.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Attendu",
+    "file": "js/cash/cash-session.js",
+    "area": "cash",
+    "kind": "js-string"
+  },
+  {
+    "text": "/ Compté",
+    "file": "js/cash/cash-session.js",
+    "area": "cash",
+    "kind": "js-string"
+  },
+  {
+    "text": "/ Écart",
+    "file": "js/cash/cash-session.js",
+    "area": "cash",
+    "kind": "js-string"
+  },
+  {
+    "text": "Confirmation",
+    "file": "js/core/confirm-modal.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "IDB request failed",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "IDB transaction error",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "IDB transaction aborted",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "), reopening and retrying",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "IDB retry failed for",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "items from",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "sales in range",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "IDB op failed",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "IDB multi-op transaction error",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "IDB multi-op transaction aborted",
+    "file": "js/core/database.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "key \"",
+    "file": "js/core/language.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "— French fallback used.",
+    "file": "js/core/language.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "— POS TERMINAL",
+    "file": "js/core/language.js",
+    "area": "common",
+    "kind": "js-string"
+  },
+  {
+    "text": "Voyllar",
+    "file": "js/core/license-data.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "Contactez-nous pour activer votre licence.",
+    "file": "js/core/license-data.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "; Max-Age=315360000; path=/; SameSite=Lax",
+    "file": "js/core/license.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "Indisponible dans le navigateur",
+    "file": "js/core/license.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "Veuillez saisir le nom du magasin et la clé de licence.",
+    "file": "js/core/license.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "Activation disponible uniquement dans l’application Vollar installée.",
+    "file": "js/core/license.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "Activation impossible. Réessayez ou contactez le support.",
+    "file": "js/core/license.js",
+    "area": "auth",
+    "kind": "js-string"
+  },
+  {
+    "text": "Appliquer un paiement de",
+    "file": "js/customers/customers-detail.js",
+    "area": "customer",
+    "kind": "js-string"
+  },
+  {
+    "text": "sur la dette de",
+    "file": "js/customers/customers-detail.js",
+    "area": "customer",
+    "kind": "js-string"
+  },
+  {
+    "text": "⚠️ Le nom est requis",
+    "file": "js/customers/customers-form.js",
+    "area": "customer",
+    "kind": "js-string"
+  },
+  {
+    "text": "clients supprimés",
+    "file": "js/customers/customers-form.js",
+    "area": "customer",
+    "kind": "js-string"
+  },
+  {
+    "text": "Loyer",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Électricité",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Eau",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Gaz",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Salaires",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Transport",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Fournitures",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Impôts / Taxes",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Publicité",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Assurance",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Série #",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "mise en pause",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Modification dépense #",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Dépense #",
+    "file": "js/expenses/expenses-ui.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "Générées",
+    "file": "js/expenses/expenses.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "dépense(s) récurrente(s)",
+    "file": "js/expenses/expenses.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "déplacée vers",
+    "file": "js/expenses/expenses.js",
+    "area": "expense",
+    "kind": "js-string"
+  },
+  {
+    "text": "produits supprimés",
+    "file": "js/inventory/inventory-delete.js",
+    "area": "inventory",
+    "kind": "js-string"
+  },
+  {
+    "text": "Image read failed",
+    "file": "js/inventory/inventory-edit.js",
+    "area": "inventory",
+    "kind": "js-string"
+  },
+  {
+    "text": "Masquer les prix sensibles",
+    "file": "js/inventory/inventory-exports.js",
+    "area": "inventory",
+    "kind": "js-string"
+  },
+  {
+    "text": "Afficher les prix sensibles",
+    "file": "js/inventory/inventory-exports.js",
+    "area": "inventory",
+    "kind": "js-string"
+  },
+  {
+    "text": "⏰ Expiré",
+    "file": "js/inventory/inventory-list.js",
+    "area": "inventory",
+    "kind": "html-text"
+  },
+  {
+    "text": "stock bas",
+    "file": "js/inventory/inventory-list.js",
+    "area": "inventory",
+    "kind": "js-string"
+  },
+  {
+    "text": "valeur totale",
+    "file": "js/inventory/inventory-list.js",
+    "area": "inventory",
+    "kind": "js-string"
+  },
+  {
+    "text": "paquet(s) →",
+    "file": "js/inventory/pack-conversion.js",
+    "area": "inventory",
+    "kind": "js-string"
+  },
+  {
+    "text": "unité(s)",
+    "file": "js/inventory/pack-conversion.js",
+    "area": "inventory",
+    "kind": "html-text"
+  },
+  {
+    "text": "Code-barres en double.",
+    "file": "js/scanner/barcode-aliases.js",
+    "area": "scanner",
+    "kind": "js-string"
+  },
+  {
+    "text": "Code-barres \"",
+    "file": "js/scanner/barcode-aliases.js",
+    "area": "scanner",
+    "kind": "js-string"
+  },
+  {
+    "text": "\" déjà utilisé par \"",
+    "file": "js/scanner/barcode-aliases.js",
+    "area": "scanner",
+    "kind": "js-string"
+  },
+  {
+    "text": "Code-barres déjà utilisé par \"",
+    "file": "js/scanner/barcode-aliases.js",
+    "area": "scanner",
+    "kind": "js-string"
+  },
+  {
+    "text": "🔍 Aucun produit trouvé",
+    "file": "js/scanner/scanner-suggestions.js",
+    "area": "scanner",
+    "kind": "html-text"
+  },
+  {
+    "text": "résultat(s)",
+    "file": "js/scanner/scanner-suggestions.js",
+    "area": "scanner",
+    "kind": "html-text"
+  },
+  {
+    "text": "⬆⬇ Naviguer",
+    "file": "js/scanner/scanner-suggestions.js",
+    "area": "scanner",
+    "kind": "html-text"
+  },
+  {
+    "text": "⏎ Ajouter",
+    "file": "js/scanner/scanner-suggestions.js",
+    "area": "scanner",
+    "kind": "html-text"
+  },
+  {
+    "text": "⎋ Annuler",
+    "file": "js/scanner/scanner-suggestions.js",
+    "area": "scanner",
+    "kind": "html-text"
+  },
+  {
+    "text": "btn btn-primary btn-sm",
+    "file": "js/settings/backup-restore.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "btn btn-danger btn-sm",
+    "file": "js/settings/backup-restore.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "form-group full",
+    "file": "js/settings/backup-restore.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "btn btn-secondary btn-sm",
+    "file": "js/settings/backup-restore.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Arrêt anormal détecté. La base est vide — restaurer le dernier backup ?",
+    "file": "js/settings/backup-restore.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "L'arrêt précédent était anormal, mais vos données sont intactes. Les backups sont dans Paramètres > Restauration.",
+    "file": "js/settings/backup-restore.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Client rapide",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Champs",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "(intégré)",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "html-text"
+  },
+  {
+    "text": "Moyens de paiement mis à jour (",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Moyens de paiement réinitialisés",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Optimized database with",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Cache cleared",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Exported",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "log entries",
+    "file": "js/settings/settings.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Moderna",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Violet élégant, design original",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Forêt",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Organique, textures nature, zen",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Méridien",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Minimaliste plat, monochrome strict",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "all 0.15s ease",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Shopify",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Vert marchand, rail latéral, style admin",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "all 0.2s ease-out",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Toast",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Orange chaud, barre sombre, coins marqués",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Lightspeed",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Indigo rapide, rail droit, bande dynamique",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Rubis",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Rouge profond, chic et chaleureux",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Azur",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Bleu ciel, frais et lumineux",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Nuit",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Sombre profond, accent électrique",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Terre",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Terracotta chaud, or cuivré",
+    "file": "js/settings/themes-data.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "🎨 Classiques",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "💳 POS modernes",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Thème classique",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Thème POS",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Thème",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Classique",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Thème «",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "» appliqué",
+    "file": "js/settings/themes.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "février",
+    "file": "js/suppliers/supplier-bills-hub.js",
+    "area": "supplier",
+    "kind": "js-string"
+  },
+  {
+    "text": "août",
+    "file": "js/suppliers/supplier-bills-hub.js",
+    "area": "supplier",
+    "kind": "js-string"
+  },
+  {
+    "text": "décembre",
+    "file": "js/suppliers/supplier-bills-hub.js",
+    "area": "supplier",
+    "kind": "js-string"
+  },
+  {
+    "text": "expense-move-overlay supplier-detail-overlay",
+    "file": "js/suppliers/supplier-bills-hub.js",
+    "area": "supplier",
+    "kind": "js-string"
+  },
+  {
+    "text": "expense-move-overlay supplier-add-product-overlay",
+    "file": "js/suppliers/supplier-bills-hub.js",
+    "area": "supplier",
+    "kind": "js-string"
+  },
+  {
+    "text": "Scanner ou taper le code (optionnel)",
+    "file": "js/suppliers/suppliers.js",
+    "area": "supplier",
+    "kind": "html-attr:placeholder"
+  },
+  {
+    "text": "\" selected>",
+    "file": "js/suppliers/suppliers.js",
+    "area": "supplier",
+    "kind": "js-string"
+  },
+  {
+    "text": "🏦 CCP",
+    "file": "js/transactions/payment.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "📱 BaridiMob",
+    "file": "js/transactions/payment.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Recu",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "Article",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "Total HT",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "MERCI !",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "A bientot",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "Impression",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Fatima Benali",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Mouchoir 50pcs",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Écharpe en soie",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Ruban satiné 3m",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Boutons perle lot",
+    "file": "js/transactions/print.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Retour #",
+    "file": "js/transactions/returns.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "(remboursé)",
+    "file": "js/transactions/returns.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "supprimé",
+    "file": "js/transactions/returns.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Tous les retours supprimés (",
+    "file": "js/transactions/returns.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "articles -",
+    "file": "js/transactions/transaction.js",
+    "area": "checkout",
+    "kind": "js-string"
+  },
+  {
+    "text": "Date inconnue",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Rapport Z -",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "Clôture de caisse",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "RÉSUMÉ DES VENTES",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "DÉPENSES DU JOUR",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "DÉTAIL PAR MOYEN DE PAIEMENT",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "ENCAISSÉ vs DÛ",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "Merci pour votre travail !",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "html-text"
+  },
+  {
+    "text": "Rapport Z du",
+    "file": "js/transactions/zreport.js",
+    "area": "receipt",
+    "kind": "js-string"
+  },
+  {
+    "text": "Meta",
+    "file": "js/views/button-context.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Caps Lk",
+    "file": "js/views/button-context.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Bouton",
+    "file": "js/views/button-context.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Navigation en haut, caisse en deux colonnes (catalogue + résumé), actions dans l’en-tête.",
+    "file": "js/views/structures.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Alternative",
+    "file": "js/views/structures.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Barre latérale verticale repliable, caisse centrée sur une colonne, actions regroupées en bas de barre.",
+    "file": "js/views/structures.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "Classic",
+    "file": "js/views/structures.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "✓ Actif",
+    "file": "js/views/structures.js",
+    "area": "settings",
+    "kind": "html-text"
+  },
+  {
+    "text": "Structure «",
+    "file": "js/views/structures.js",
+    "area": "settings",
+    "kind": "js-string"
+  },
+  {
+    "text": "» appliquée",
+    "file": "js/views/structures.js",
+    "area": "settings",
+    "kind": "js-string"
+  }
+]

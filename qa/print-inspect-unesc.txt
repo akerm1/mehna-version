@@ -1,0 +1,183 @@
+=== print.js createReceiptHTML..getPrintIframe ===
+function createReceiptHTML(_0x486104){const _0x5198b0=new Date(),_0x155d36=_0x5198b0['toLocaleDateString']('fr-FR',{'day':'numeric','month':'long','year':'numeric'}),_0x5162b1=_0x5198b0['toLocaleTimeString']('fr-FR',{'hour':'2-digit','minute':'2-digit'}),_0x48047d=typeof getCurrency==='function'?getCurrency():'DA',_0x459f53=typeof getShopName==='function'?getShopName():'VOLLAR',_0x270766=window['__printLogoEnabled']!==![],_0x4e2b69=window['__printVATDetailsEnabled']===!![],_0x464419=window['__printQREnabled']===!![],_0x44face=typeof settings!=='undefined'&&settings['vatRate']?settings['vatRate']:0x0;let _0x5de11b='';_0x486104['items']['forEach'](_0x3d93a3=>{const _0x53d74f=_0x3d93a3['originalPrice']!=null?_0x3d93a3['originalPrice']:_0x3d93a3['soldPrice']!=null?_0x3d93a3['soldPrice']:0x0,_0xc80f40=_0x3d93a3['reducedPrice']!==null&&_0x3d93a3['reducedPrice']!==undefined?_0x3d93a3['reducedPrice']:null,_0x2fdc6f=_0x3d93a3['soldPrice']!=null?_0x3d93a3['soldPrice']:(_0xc80f40!==null?_0xc80f40:_0x53d74f),_0x36beb1=_0x3d93a3['qty']||0x1,_0x54d464=_0x2fdc6f*_0x36beb1,_0xc13af=(_0x3d93a3['name']||t("product"))+(_0x3d93a3['variantName']?' ('+_0x3d93a3['variantName']+')':''),_0x21f437=escapeHtml(_0xc13af)['substring'](0x0,0x18),_0x42fafa=_0x36beb1%0x1===0x0?_0x36beb1['toString']():_0x36beb1['toFixed'](0x1),_0x17648e=_0x2fdc6f+' x'+_0x42fafa;_0x5de11b+='<div class="item">'+'<span class="item-name">'+_0x21f437+'</span>'+'<span class="item-price">'+_0x17648e+'</span>'+'<span class="item-total">'+_0x54d464['toFixed'](0x0)+'</span>'+'</div>';});const _0x4919f3=_0x486104['grandTotal']||0x0,_0x2f0c1b=_0x486104['isDebt']||![],_0x1bcccb=_0x486104['customerName']||t('regularCustomer'),_0x2b09a6=_0x486104['amountPaid']||0x0,_0xb996c1=_0x486104['remainingAmount']||0x0,_0x1d111e=_0x486104['items']['reduce']((_0x2589c0,_0x417907)=>_0x2589c0+(_0x417907['qty']||0x1),0x0);let _0x45db98='';if(_0x464419&&typeof window['qrToTable']==='function'){const _0x30e5d0=[_0x459f53,'Date: '+_0x155d36+' '+_0x5162b1,'Total: '+_0x4919f3['toFixed'](0x0)+' '+_0x48047d,'#N'+String(Math['floor'](Date['now']()/0x3e8))['slice'](-0x6)]['join'](' | '),_0x4db1e4=window['qrToTable'](_0x30e5d0);_0x45db98='<div class="qr-wrapper">'+_0x4db1e4+("<div class=\"qr-caption\">" + t("receipt.c4bfa44e") + "</div></div>");}const _0x131e46=String(Math['floor'](Date['now']()/0x3e8))['slice'](-0x6);return("<!DOCTYPE html><html><head><meta charset=\"UTF-8\"><title>" + t("receipt.5c009455") + "</title><style>")+'*{margin:0;padding:0;box-sizing:border-box}'+'body{margin:0;padding:0;background:#fff;color:#000;font-family:Courier New,Courier,monospace;font-size:9pt;line-height:1.2}'+'.receipt{width:72mm;max-width:100%;margin:0 auto;padding:2mm 3mm;overflow:hidden}'+'.hr{border:none;border-top:1px dashed #000;margin:2px 0}'+'.hr-thick{border:none;border-top:2px solid #000;margin:3px 0}'+'.shop-name{font-size:11pt;font-weight:900;text-align:center;letter-spacing:1px;text-transform:uppercase}'+'.tagline{font-size:7pt;font-weight:700;text-align:center;letter-spacing:1px;padding:1px 0}'+'.datetime{font-size:7pt;text-align:center}'+'.customer-row{padding:1px 0;font-size:8pt;border-bottom:1px solid #000;margin-bottom:2px;overflow:hidden;white-space:nowrap}'+'.customer-row .label{font-weight:600}'+'.customer-row .value{font-weight:700}'+'.items-header{display:flex;justify-content:space-between;font-size:7pt;font-weight:700;padding:1px 0;border-bottom:1px solid #000;margin-bottom:1px}'+'.item{display:flex;justify-content:space-between;align-items:baseline;padding:1px 0;font-size:8pt;border-bottom:1px dotted #ccc}'+'.item:last-child{border-bottom:1px solid #000}'+'.item-name{flex:1 1 auto;font-size:8pt;font-weight:600;padding:0 2px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}'+'.item-price{flex:0 0 32%;font-size:7pt;text-align:center;white-space:nowrap}'+'.item-total{flex:0 0 24%;font-size:8pt;text-align:right;font-weight:700;white-space:nowrap}'+'.items-count{text-align:right;font-size:6pt;color:#666;padding:1px 0}'+'.grand-total{border-top:2px solid #000;border-bottom:2px solid #000;padding:2px 4px;margin:3px 0;font-size:11pt;font-weight:900;display:flex;justify-content:space-between}'+'.amount-box{font-size:8pt;font-weight:700;text-align:center;padding:2px;border:1px solid #000;margin:2px 0}'+'.status{text-align:center;font-weight:900;font-size:9pt;letter-spacing:1px;padding:2px;border:1px solid #000;margin:2px 0}'+'.status.paid{border-style:double}'+'.status.debt{border:2px solid #000}'+'.status.return{border:2px solid #e74c3c;color:#e74c3c;font-weight:900}'+'.footer{margin-top:3px;text-align:center;border-top:1px solid #000;padding-top:2px}'+'.footer .thanks{font-size:9pt;font-weight:900}'+'.footer .small{font-size:6pt;color:#666}'+'.footer .number{font-size:6pt;color:#999}'+'.stars{text-align:center;font-size:6pt;color:#888;letter-spacing:2px;padding:1px 0}'+'.qr-wrapper{text-align:center;margin:3px 0;padding:2px;border:1px solid #000}'+'.qr-wrapper .qr-grid{image-rendering:pixelated;width:96px;height:96px;margin:0 auto}'+'.qr-caption{font-size:6pt;font-weight:700;letter-spacing:2px;margin-top:1px}'+'@page{size:auto;margin:0}'+'@media print{body{padding:2mm 3mm}.item{break-inside:avoid}}'+'</style></head><body><div class="receipt">'+(_0x270766?'<div class="shop-name">'+escapeHtml(_0x459f53)+'</div>':'')+'<div class="tagline">'+(_0x486104['isReturnReceipt']?t("receipt.403bec41"):t("receipt.b8c90aea"))+'</div>'+'<div class="datetime">'+_0x155d36+'  '+_0x5162b1+'</div>'+'<div class="hr-thick"></div>'+("<div class=\"customer-row\"><span class=\"label\">" + t("receipt.9c5b4ff1") + " </span><span class=\"value\">")+escapeHtml(_0x1bcccb)+'</span></div>'+'<div class="hr"></div>'+'<div class="items-header">'+("<span style=\"flex:1 1 auto\">" + t("receipt.4360c2dc") + "</span>")+("<span style=\"flex:0 0 32%;text-align:center\">" + t("analytics.2d5eddef") + "</span>")+("<span style=\"flex:0 0 24%;text-align:right\">" + t("total") + "</span>")+'</div>'+_0x5de11b+'<div class="items-count">'+_0x1d111e+' article'+(_0x1d111e>0x1?'s':'')+'</div>'+'<div class="grand-total"><span>'+(_0x486104['isReturnReceipt']?t('returnRefundLabel'):'TOTAL')+'</span><span>'+_0x4919f3['toFixed'](0x0)+' '+_0x48047d+'</span></div>'+(_0x4e2b69&&_0x44face>0x0?'<div class="hr"></div>'+("<div style=\"display:flex;justify-content:space-between;font-size:7pt\"><span>" + t("receipt.2ca17ae6") + "</span><span>")+(_0x4919f3/(0x1+_0x44face/0x64))['toFixed'](0x2)+' '+_0x48047d+'</span></div>'+'<div style="display:flex;justify-content:space-between;font-size:7pt"><span>TVA '+_0x44face+'%</span><span>'+(_0x4919f3-_0x4919f3/(0x1+_0x44face/0x64))['toFixed'](0x2)+' '+_0x48047d+'</span></div>'+'<div class="hr"></div>':'')+(()=>{const _pd=_0x486104['paymentDetails']||{},_cashRec=Number(_pd['cashReceived'])||0x0,_chg=Number(_pd['changeDue'])||0x0;let _h='';if(_0x2f0c1b){if(_0x2b09a6>0x0)_h+='<div class="amount-box">PAYE : '+_0x2b09a6['toFixed'](0x0)+' '+_0x48047d+'</div>';_h+=("<div class=\"amount-box\">" + t("receipt.2561e014") + " ")+_0xb996c1['toFixed'](0x0)+' '+_0x48047d+'</div>';}else{_h+='<div class="amount-box">PAYE : '+_0x2b09a6['toFixed'](0x0)+' '+_0x48047d+'</div>';if(_cashRec>0x0){_h+='<div class="amount-box">RECU : '+_cashRec['toFixed'](0x0)+' '+_0x48047d+'</div>';_h+='<div class="amount-box">RENDU : '+_chg['toFixed'](0x0)+' '+_0x48047d+'</div>';}}return _h;})()+_0x45db98+'<div class="hr-thick"></div>'+'<div class="status '+(_0x486104['isReturnReceipt']?'return':(_0x2f0c1b?'debt':'paid'))+'">'+(_0x486104['isReturnReceipt']?t('receiptReturnStatus')['toUpperCase']():(_0x2f0c1b?t('notPaid')['toUpperCase']():t('paid')['toUpperCase']()))+'</div>'+'<div class="hr-thick"></div>'+'<div class="stars">- - - - - - - - - - - - - - - -</div>'+'<div class="footer">'+("<div class=\"thanks\">" + t("receiptThanks") + "</div>")+("<div class=\"small\">" + t("receipt.f087465f") + "</div>")+'<div class="number">#'+_0x131e46+'</div>'+'</div>'+'</div></body></html>';}let printIframe=null;
+
+=== print.js printHTML ===
+function printHTML(_0x4abe8d,_0xce8767,_0x112dc5){const _0x3445a=document['createElement']('div');_0x3445a['id']='print-root',document['body']['appendChild'](_0x3445a),_0x3445a['innerHTML']=buildPrintSnippet(_0x4abe8d);const _0x1438fe=_0xce8767||0x1;let _0xf28cff=_0x1438fe,_0xd34f2b=0x0,_0x2463f4=![];function _0x1bcc59(){if(_0x2463f4)return;_0x2463f4=!![];if(_0x3445a['parentNode'])_0x3445a['parentNode']['removeChild'](_0x3445a);}function _0x3071fd(){_0xd34f2b++;if(_0xd34f2b>=_0x1438fe)_0x1bcc59();}window['addEventListener']&&window['addEventListener']('afterprint',_0x3071fd);setTimeout(_0x1bcc59,Math['max'](0x1388,_0x1438fe*0x1f40));function _0x29868b(){window['focus']();try{if(_0x112dc5&&window['vollarApp']&&typeof window['vollarApp']['printSilent']==='function')window['vollarApp']['printSilent']({printer:localStorage['getItem']('posLastPrinter')||''})['then'](function(_r){if(_r&&_r['ok']===!![])showToast(t('printError'),'error');})['catch'](function(_err){console['error']('Silent print error:',_err),showToast(t('printError'),'error');});else{window['focus']();window['print']();}}catch(_0x54aabf){console['error']('Print error:',_0x54aabf),showToast(t('printError'),'error');}_0xf28cff--,_0xf28cff>0x0&&setTimeout(_0x29868b,0x4b0);}return setTimeout(_0x29868b,0x3c),!![];}
+
+=== print.js helpers ===
+function getPrintIframe(){return!printIframe&&(printIframe=document['createElement']('iframe'),printIframe['id']='print-iframe',printIframe['setAttribute']('title',t("receipt.e4fa3788")),printIframe['style']['cssText']='position:fixed;left:-9999px;top:0;width:80mm;height:297mm;border:none;background:#fff;',document['body']['appendChild'](printIframe),console['log']('🖨️ Print iframe created')),printIframe;}function loadPrintIframe(_0x2cac0d){return new Promise(function(_0xf59002){const _0xfa79f0=getPrintIframe();let _0x182256=![];function _0x50ee2c(){if(_0x182256)return;_0x182256=!![],_0xf59002(_0xfa79f0);}_0xfa79f0['addEventListener']('load',_0x50ee2c,{'once':!![]}),_0xfa79f0['srcdoc']=_0x2cac0d,setTimeout(_0x50ee2c,0x190);});}function _extractPrintCSS(_0x535a2b){const _0x38f585=String(_0x535a2b)['match'](/<style>([\s\S]*?)<\/style>/i);if(!_0x38f585)return'';return _0x38f585[0x1]['replace'](/@media\s+print\s*\{[^{}]*\}/gi,'')['replace'](/@page\s*\{[^{}]*\}/gi,'')['trim']();}function _extractPrintBody(_0x6b9193){const _0x11b6a9=String(_0x6b9193)['match'](/<body[^>]*>([\s\S]*?)<\/body>/i);return _0x11b6a9?_0x11b6a9[0x1]['trim']():String(_0x6b9193);}function buildPrintSnippet(_0x4af25d){const _0x1d1f31=_extractPrintCSS(_0x4af25d);return'<style>@page{size:auto;margin:0}'+'@media print{'+_0x1d1f31+'.item{break-inside:avoid}}</style>'+_extractPrintBody(_0x4af25d);}function printHTML(_0x4abe8d,_0xce8767,_0x112dc5){const _0x3445a=document['createElement']('div');_0x3445a['id']='print-root',document['body']['appendChild'](_0x3445a),_0x3445a['innerHTML']=buildPrintSnippet(_0x4abe8d);const _0x1438fe=_0xce8767||0x1;let _0xf28cff=_0x1438fe,_0xd34f2b=0x0,_0x2463f4=![
+
+=== zreport.js createZReportHTML ===
+function createZReportHTML(_0x566586){const _0x2133c8=_0x566586['date']?new Date(_0x566586['date']+'T12:00:00')['toLocaleDateString']('fr-FR',{'weekday':'long','year':'numeric','month':'long','day':'numeric'}):t("dateInconnue"),_0x3ae6e5=_0x566586['generatedAt']?new Date(_0x566586['generatedAt'])['toLocaleString']('fr-FR'):'—';return("
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset=\"utf-8\">
+        <title>" + t("receipt.80915300") + " ")+_0x566586['date']+("</title>
+        <style>
+            * { margin: 0; padding: 0; box-sizing: border-box; }
+            body {
+                font-family: 'Courier New', monospace;
+                font-size: 13px;
+                width: 80mm;
+                padding: 4mm;
+                color: #000;
+                line-height: 1.5;
+            }
+            .center { text-align: center; }
+            .bold { font-weight: bold; }
+            .big { font-size: 16px; }
+            .separator { border-top: 1px dashed #000; margin: 4mm 0; }
+            .double-separator { border-top: 2px solid #000; margin: 4mm 0; }
+            .row { display: flex; justify-content: space-between; padding: 2px 0; }
+            .row .label { flex: 1; }
+            .row .value { text-align: right; font-weight: bold; }
+            .section-title { font-weight: bold; font-size: 13px; margin: 3mm 0 2mm 0; text-decoration: underline; }
+            @media print {
+                body { width: 80mm; padding: 3mm; }
+            }
+        </style>
+    </head>
+    <body>
+        <div class=\"center\">
+            <div class=\"big bold\">RAPPORT Z</div>
+            <div class=\"bold\">" + t("zReportClosing") + "</div>
+            <div>")+_0x2133c8+("</div>
+            <div style=\"font-size:11px;\">" + t("analytics.85dbdbb9") + " ")+_0x3ae6e5+("</div>
+        </div>
+
+        <div class=\"separator\"></div>
+
+        <div class=\"section-title\">OUVERTURE</div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.171c437e") + "</span>
+            <span class=\"value\">")+formatPrice(_0x566586['openingFloat']||0x0)+(" DA</span>
+        </div>
+
+        <div class=\"double-separator\"></div>
+
+        <div class=\"section-title\">" + t("receipt.74fc8c74") + ("</div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.f869d0c1") + "</span>
+            <span class=\"value\">"))+(_0x566586['totalSalesCount']||0x0)+("</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.20426c68") + "</span>
+            <span class=\"value\">")+(_0x566586['totalItems']||0x0)+("</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.ef23f8af") + "</span>
+            <span class=\"value\">")+formatPrice(_0x566586['totalRevenue']||0x0)+' DA</span>
+        </div>
+        <div class="row">
+            <span class="label">'+t('purchaseCostLabel')+'</span>
+            <span class="value">'+formatPrice(_0x566586['totalCost']||0x0)+(" DA</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.55085d57") + "</span>
+            <span class=\"value\" style=\"color:#e74c3c;\">-")+formatPrice(_0x566586['totalExpenses']||0x0)+(" DA</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.6df07c88") + "</span>
+            <span class=\"value\">")+formatPrice(_0x566586['netProfit']||0x0)+(" DA</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.9bca64e5") + "</span>
+            <span class=\"value\" style=\"color:#e74c3c;\">-")+formatPrice(_0x566586['totalDiscounts']||0x0)+(" DA</span>
+        </div>
+
+        <div class=\"double-separator\"></div>
+
+        <div class=\"section-title\">" + t("receipt.7a82f511") + ("</div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.b7bbe1b3") + "</span>
+            <span class=\"value\">"))+(_0x566586['expenseCount']||0x0)+("</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("expenseTotalLabel") + "</span>
+            <span class=\"value\" style=\"color:#e74c3c;\">-")+formatPrice(_0x566586['totalExpenses']||0x0)+(" DA</span>
+        </div>
+
+        <div class=\"double-separator\"></div>
+
+        <div class=\"section-title\">" + t("receipt.1dc690f2") + "</div>
+        ")+_zreportPaymentRows(_0x566586['paymentBreakdown'])+(("
+
+        <div class=\"double-separator\"></div>
+
+        <div class=\"section-title\">" + t("receipt.cba0d3d7") + "</div>
+        <div class=\"row\">
+            <span class=\"label\">") + t("receipt.171c437e") + "</span>
+            <span class=\"value\">")+formatPrice(_0x566586['openingFloat']||0x0)+(" DA</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.4fe7d955") + "</span>
+            <span class=\"value\">")+formatPrice(_0x566586['paymentBreakdown']['especes']||0x0)+(" DA</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.3eb1c02c") + "</span>
+            <span class=\"value\">−")+formatPrice(_0x566586['paymentBreakdown']['credit']||0x0)+(" DA</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.89bfeef3") + "</span>
+            <span class=\"value\">−")+formatPrice(_0x566586['effectiveExpenses']||0x0)+(" DA</span>
+        </div>
+        <div class=\"separator\"></div>
+        <div class=\"row bold big\">
+            <span class=\"label\">" + t("receipt.212c3228") + "</span>
+            <span class=\"value\">")+formatPrice(_0x566586['cashInDrawer']||0x0)+(" DA</span>
+        </div>
+
+        <div class=\"double-separator\"></div>
+
+        <div class=\"section-title\">" + t("receipt.e0f731cd") + ("</div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.10d41ce1") + "</span>
+            <span class=\"value\">"))+formatPrice(_0x566586['totalPaid']||0x0)+(" DA</span>
+        </div>
+        <div class=\"row\">
+            <span class=\"label\">" + t("receipt.24d0184a") + "</span>
+            <span class=\"value\">")+formatPrice(_0x566586['totalRemaining']||0x0)+(" DA</span>
+        </div>
+
+        <div class=\"double-separator\"></div>
+
+        <div class=\"center\" style=\"font-size:11px;margin-top:4mm;\">
+            <div>" + t("zReportThanks") + "</div>
+            <div class=\"bold\">— ")+(typeof getShopName==='function'?getShopName():'POS')+' —</div>
+        </div>
+    </body>
+    </html>';}
+
+=== cash-session.js printReport ===
+function printReport(session) {
+    var expected = expectedOf(session);
+    var html = '<!doctype html><html><head><meta charset="utf-8"><title>X</title>' +
+      '<style>body{font-family:Arial,sans-serif;font-size:12px;padding:12px;}h2{text-align:center;margin:0 0 4px;}table{width:100%;border-collapse:collapse;margin-top:8px;}td,th{border-bottom:1px solid #ccc;padding:3px 4px;text-align:left;}.r{text-align:right;}</style>' +
+      '</head><body>' +
+      '<h2>' + esc(t('cashXReport')) + '</h2>' +
+      '<div style="text-align:center;">' + esc(typeof getShopName === 'function' ? getShopName() : '') + '</div>' +
+      '<div style="text-align:center;">' + esc(new Date(session.openedAt).toLocaleString()) + (session.openedByName ? ' — ' + esc(session.openedByName) : '') + '</div>' +
+      '<table><tr><td>' + t('cashOpeningFloatLabel') + '</td><td class="r">' + money(session.openingFloat) + '</td></tr>' +
+      '<tr><td>' + t('cashSales') + '</td><td class="r">' + money(sumType(session, 'sale')) + '</td></tr>' +
+      '<tr><td>' + t('cashDebts') + '</td><td class="r">' + money(sumType(session, 'debt')) + '</td></tr>' +
+      '<tr><td>' + t('cashLayaways') + '</td><td class="r">' + money(sumType(session, 'layaway_deposit') + sumType(session, 'layaway_settle')) + '</td></tr>' +
+      '<tr><td>' + t('cashIn') + '</td><td class="r">' + money(sumType(session, 'in')) + '</td></tr>' +
+      '<tr><td>' + t('cashOut') + '</td><td class="r">' + money(sumType(session, 'out') + sumType(session, 'expense') + sumType(session, 'refund')) + '</td></tr>' +
+      '<tr><td><strong>' + t('cashExpected') + '</strong></td><td class="r"><strong>' + money(expected) + '</strong></td></tr>' +
+      '</table></body></html>';
+    try {
+      var f = document.createElement('iframe');
+      f.style.position = 'fixed'; f.style.right = '0'; f.style.bottom = '0';
+      f.style.width = '0'; f.style.height = '0'; f.style.border = '0';
+      f.onload = function () {
+        try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { console.error('[cash] print', e); }
+        setTimeout(function () { try { f.remove(); } catch (e) {} }, 1500);
+      };
+      f.srcdoc = html;
+      document.body.appendChild(f);
+    } catch (e) { console.error('[cash] print', e); }
+  }
+
+  // ------------------------------------------------------------
+  

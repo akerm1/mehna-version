@@ -1,0 +1,17 @@
+{
+  "PAYE :": { "area": "receipt", "ar": "المدفوع:", "key": "receiptPaidLabel" },
+  "RECU :": { "area": "receipt", "ar": "المستلم:", "key": "receiptCashReceived" },
+  "RENDU :": { "area": "receipt", "ar": "الباقي:", "key": "receiptChangeDue" },
+  "TVA": { "area": "receipt", "ar": "الرسم", "key": "receiptVatLabel" },
+  "PAYÉ": { "area": "receipt", "fr": "✅ PAYÉ", "ar": "مدفوع", "key": "receiptStatusPaid" },
+  "NON PAYÉ": { "area": "receipt", "fr": "❌ NON PAYÉ", "ar": "غير مدفوع", "key": "receiptStatusDebt" },
+  "RETOUR": { "area": "receipt", "fr": "RETOUR", "ar": "إرجاع", "key": "receiptStatusReturn" },
+  "OUVERTURE": { "area": "receipt", "ar": "الافتتاح", "key": "zReportOpening" },
+  "Recu": { "area": "receipt", "ar": "إيصال", "key": "receipt.5c009455" },
+  "receiptItemsCount_zero": { "area": "receipt", "fr": "{{count}} article", "ar": "لا مقالات", "key": "receiptItemsCount_zero" },
+  "receiptItemsCount_one": { "area": "receipt", "fr": "{{count}} article", "ar": "مقال واحد", "key": "receiptItemsCount_one" },
+  "receiptItemsCount_two": { "area": "receipt", "fr": "{{count}} articles", "ar": "مقالان", "key": "receiptItemsCount_two" },
+  "receiptItemsCount_few": { "area": "receipt", "fr": "{{count}} articles", "ar": "{{count}} مقالات", "key": "receiptItemsCount_few" },
+  "receiptItemsCount_many": { "area": "receipt", "fr": "{{count}} articles", "ar": "{{count}} مقالاً", "key": "receiptItemsCount_many" },
+  "receiptItemsCount_other": { "area": "receipt", "fr": "{{count}} articles", "ar": "{{count}} مقال", "key": "receiptItemsCount_other" }
+}

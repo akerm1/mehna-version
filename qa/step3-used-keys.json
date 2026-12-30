@@ -1,0 +1,7946 @@
+[
+  {
+    "key": "itemsServices",
+    "fr": "Prestations",
+    "usedIn": [
+      "js/analytics/analytics-core.js"
+    ]
+  },
+  {
+    "key": "items",
+    "fr": "Articles",
+    "usedIn": [
+      "js/analytics/analytics-core.js"
+    ]
+  },
+  {
+    "key": "amountReceived",
+    "fr": "Montant reçu :",
+    "usedIn": [
+      "js/analytics/analytics-ui.js",
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "paymentCreditLabel",
+    "fr": "❌ Crédit (dette)",
+    "usedIn": [
+      "js/analytics/analytics-ui.js",
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "statusPaid",
+    "fr": "Payé",
+    "usedIn": [
+      "js/analytics/analytics-ui.js",
+      "js/settings/exports.js",
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "expenseThisMonth",
+    "fr": "Ce mois",
+    "usedIn": [
+      "js/analytics/analytics-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseLastMonth",
+    "fr": "Mois dernier",
+    "usedIn": [
+      "js/analytics/analytics-ui.js"
+    ]
+  },
+  {
+    "key": "expenseDailyTrend",
+    "fr": "Tendance quotidienne (14 jours)",
+    "usedIn": [
+      "js/analytics/analytics-ui.js"
+    ]
+  },
+  {
+    "key": "expenseRecent",
+    "fr": "🕒 Dernières dépenses",
+    "usedIn": [
+      "js/analytics/analytics-ui.js"
+    ]
+  },
+  {
+    "key": "expenseSummaryTitle",
+    "fr": "📊 Résumé des dépenses",
+    "usedIn": [
+      "js/analytics/analytics-ui.js"
+    ]
+  },
+  {
+    "key": "expenseTotalLabel",
+    "fr": "Total dépenses:",
+    "usedIn": [
+      "js/analytics/analytics-ui.js"
+    ]
+  },
+  {
+    "key": "historyLoading",
+    "fr": "Chargement de l'historique...",
+    "usedIn": [
+      "js/analytics/analytics-ui.js"
+    ]
+  },
+  {
+    "key": "dayExportLabel",
+    "fr": "Exporter une plage de jours",
+    "usedIn": [
+      "js/analytics/day-export.js"
+    ]
+  },
+  {
+    "key": "dayExportFrom",
+    "fr": "Du",
+    "usedIn": [
+      "js/analytics/day-export.js"
+    ]
+  },
+  {
+    "key": "dayExportTo",
+    "fr": "Au",
+    "usedIn": [
+      "js/analytics/day-export.js"
+    ]
+  },
+  {
+    "key": "dayExportCsv",
+    "fr": "Exporter CSV",
+    "usedIn": [
+      "js/analytics/day-export.js"
+    ]
+  },
+  {
+    "key": "dayExportJson",
+    "fr": "Exporter JSON",
+    "usedIn": [
+      "js/analytics/day-export.js"
+    ]
+  },
+  {
+    "key": "dayExportPdf",
+    "fr": "Imprimer / PDF",
+    "usedIn": [
+      "js/analytics/day-export.js"
+    ]
+  },
+  {
+    "key": "noEntries",
+    "fr": "Aucune entrée",
+    "usedIn": [
+      "js/auth/audit.js"
+    ]
+  },
+  {
+    "key": "allActionsFilter",
+    "fr": "Toutes les actions",
+    "usedIn": [
+      "js/auth/audit.js"
+    ]
+  },
+  {
+    "key": "entriesCount",
+    "fr": "{{count}} entrée(s)",
+    "usedIn": [
+      "js/auth/audit.js"
+    ]
+  },
+  {
+    "key": "selectUserFilter",
+    "fr": "Tous les utilisateurs",
+    "usedIn": [
+      "js/auth/audit.js"
+    ]
+  },
+  {
+    "key": "entriesForUser",
+    "fr": "{{count}} entrée(s) pour cet utilisateur",
+    "usedIn": [
+      "js/auth/audit.js"
+    ]
+  },
+  {
+    "key": "userNotConfigured",
+    "fr": "Aucun utilisateur configuré",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "adminRole",
+    "fr": "Administrateur",
+    "usedIn": [
+      "js/auth/auth.js",
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "caissierRole",
+    "fr": "Caissier",
+    "usedIn": [
+      "js/auth/auth.js",
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "gerantRole",
+    "fr": "Gérant",
+    "usedIn": [
+      "js/auth/auth.js",
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "pinTooShort",
+    "fr": "PIN trop court (4-6 chiffres)",
+    "usedIn": [
+      "js/auth/auth.js",
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userNotFoundDisabled",
+    "fr": "Utilisateur introuvable ou désactivé",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "forgotPinNotAdmin",
+    "fr": "⚠️ Seul un administrateur peut réinitialiser le PIN.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinLockout",
+    "fr": "🔒 Trop de tentatives. Attendez {{seconds}} secondes...",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinTryAgain",
+    "fr": "Essayez à nouveau",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinIncorrect",
+    "fr": "PIN incorrect ({{attempt}}/{{max}})",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "changePinTitle",
+    "fr": "🔑 Changement de PIN obligatoire",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "changePinDesc",
+    "fr": "Votre PIN par défaut (0000) doit être changé pour des raisons de sécurité.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinSaved",
+    "fr": "✅ PIN enregistré",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinMinError",
+    "fr": "Le PIN doit contenir 4 à 6 chiffres",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinNoZero",
+    "fr": "Le PIN ne peut pas être 0000",
+    "usedIn": [
+      "js/auth/auth.js",
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "pinMismatch",
+    "fr": "Les PINs ne correspondent pas",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinChangedSuccess",
+    "fr": "✅ PIN changé avec succès",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pinChangeError",
+    "fr": "Erreur lors du changement de PIN",
+    "usedIn": [
+      "js/auth/auth.js",
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "adminPinIncorrect",
+    "fr": "PIN Admin incorrect",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "adminOnly",
+    "fr": "Réservé aux administrateurs",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "recoveryRegenerateConfirm",
+    "fr": "Régénérer le code de récupération ? L'ancien code sera définitivement invalidé.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "recoveryConfigured",
+    "fr": "✅ Un code de récupération est configuré.",
+    "usedIn": [
+      "js/auth/auth.js",
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "recoveryRegenerated",
+    "fr": "Code de récupération régénéré — conservez-le précieusement !",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "pleaseSelectProfile",
+    "fr": "⚠️ Veuillez d'abord sélectionner un profil",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "recoveryCodeRequired",
+    "fr": "Veuillez saisir le code de récupération.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "recoveryLockout",
+    "fr": "Trop de tentatives. Réessayez dans {{seconds}} s.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "recoveryWrongCode",
+    "fr": "Code incorrect ({{attempts}}/{{max}}). Réessayez.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "userNotFound",
+    "fr": "⚠️ Utilisateur introuvable",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "forgotPinTitle",
+    "fr": "🔑 Réinitialisation du PIN",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "forgotPinDesc",
+    "fr": "Créez un nouveau PIN pour votre compte.",
+    "usedIn": [
+      "js/auth/auth.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoverySuccess",
+    "fr": "Code valide. Vous pouvez maintenant choisir un nouveau PIN.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "forgotPinSelectAdmin",
+    "fr": "👑 Connectez-vous avec un compte administrateur pour réinitialiser le PIN.",
+    "usedIn": [
+      "js/auth/auth.js"
+    ]
+  },
+  {
+    "key": "accessDeniedRole",
+    "fr": "⚠️ Accès refusé — rôle insuffisant",
+    "usedIn": [
+      "js/auth/permissions.js"
+    ]
+  },
+  {
+    "key": "recoveryNotConfigured",
+    "fr": "Aucun code de récupération configuré.",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "recoveryCopied",
+    "fr": "Code copié dans le presse-papiers ✓",
+    "usedIn": [
+      "js/auth/users.js",
+      "js/bootstrap/app-welcome.js"
+    ]
+  },
+  {
+    "key": "noUsers",
+    "fr": "Aucun utilisateur",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userDeactivated",
+    "fr": "(désactivé)",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userSelf",
+    "fr": "(vous)",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userDefaultPin",
+    "fr": "⚠️ PIN par défaut",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userHistory",
+    "fr": "Historique",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userEdit",
+    "fr": "Modifier",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userChangePin",
+    "fr": "Changer le PIN",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userDeactivate",
+    "fr": "Désactiver",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userActivate",
+    "fr": "Activer",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userDelete",
+    "fr": "Supprimer",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "createUser",
+    "fr": "➕ Nouvel utilisateur",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "nameRequired",
+    "fr": "Nom requis",
+    "usedIn": [
+      "js/auth/users.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "pinMinMax",
+    "fr": "Le PIN doit contenir 4 à 6 chiffres",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userCreated",
+    "fr": "✅ Utilisateur créé",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userEdited",
+    "fr": "✅ Utilisateur modifié",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "editUser",
+    "fr": "✏️ Modifier l'utilisateur",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "pinLengthError",
+    "fr": "PIN invalide (4-6 chiffres)",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "pinChanged",
+    "fr": "✅ PIN modifié",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "cannotDeactivateSelf",
+    "fr": "⚠️ Vous ne pouvez pas vous désactiver vous-même",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userActivated",
+    "fr": "Utilisateur activé",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "confirmDeleteUser",
+    "fr": "Supprimer cet utilisateur ?",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "userDeleted",
+    "fr": "✅ Utilisateur supprimé",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "deleteFailed",
+    "fr": "❌ Échec de la suppression",
+    "usedIn": [
+      "js/auth/users.js",
+      "js/bootstrap/app-setup.js",
+      "js/customers/customers-detail.js",
+      "js/customers/customers-form.js",
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "js/inventory/inventory-categories.js",
+      "js/inventory/inventory-delete.js",
+      "js/suppliers/suppliers.js",
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "permSaleCreate",
+    "fr": "Créer des ventes",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permSaleView",
+    "fr": "Voir les ventes",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permSaleEdit",
+    "fr": "Modifier les ventes",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permSaleDelete",
+    "fr": "Supprimer des ventes",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permInventoryView",
+    "fr": "Voir le stock",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permInventoryCreate",
+    "fr": "Ajouter des produits",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permInventoryEdit",
+    "fr": "Modifier des produits",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permInventoryDelete",
+    "fr": "Supprimer des produits",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permCustomersView",
+    "fr": "Voir les clients",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permCustomersCreate",
+    "fr": "Créer des clients",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permCustomersDelete",
+    "fr": "Supprimer des clients",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permAnalyticsView",
+    "fr": "Voir les analyses",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permSuppliersView",
+    "fr": "Voir les fournisseurs",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permSuppliersCreate",
+    "fr": "Créer des fournisseurs",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permSettingsView",
+    "fr": "Voir les paramètres",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permSettingsEdit",
+    "fr": "Modifier les paramètres",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permUsersView",
+    "fr": "Voir les utilisateurs",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permUsersManage",
+    "fr": "Gérer les utilisateurs",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permZReport",
+    "fr": "Générer des Z-Rapports",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permDataClear",
+    "fr": "Effacer les données",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "permReturnsView",
+    "fr": "Gérer les retours",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "nameUpdated",
+    "fr": "✅ Nom mis à jour",
+    "usedIn": [
+      "js/auth/users.js"
+    ]
+  },
+  {
+    "key": "saveFailed",
+    "fr": "❌ Échec de l'enregistrement",
+    "usedIn": [
+      "js/auth/users.js",
+      "js/customers/customers-form.js",
+      "js/inventory/inventory-form.js",
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js",
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "backupSaved",
+    "fr": "✅ Sauvegarde enregistrée: {{filename}}",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "backupDownloaded",
+    "fr": "✅ Sauvegarde téléchargée: {{filename}}",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "folderNotSupported",
+    "fr": "⚠️ Votre navigateur ne supporte pas la sélection de dossier.",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "folderSelected",
+    "fr": "✅ Dossier sélectionné.",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "folderError",
+    "fr": "❌ Impossible de sélectionner le dossier",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "cloudBackupOn",
+    "fr": "☁️ Sauvegarde cloud ACTIVÉE",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "cloudBackupFolderNeeded",
+    "fr": "ℹ️ Sélectionnez un dossier pour la sauvegarde cloud",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "cloudBackupOff",
+    "fr": "☁️ Sauvegarde cloud DÉSACTIVÉE",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "hourlyExportUnavailable",
+    "fr": "Disponible uniquement dans la version bureau (exe).",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "hourlyExportFolderSaved",
+    "fr": "Dossier d export enregistré",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "settingsSaved",
+    "fr": "✅ Paramètres sauvegardés !",
+    "usedIn": [
+      "js/bootstrap/app-backup.js",
+      "js/expenses/expenses.js",
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "hourlyExportStatusOn",
+    "fr": "Export horaire ACTIVÉ",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "hourlyExportStatusOff",
+    "fr": "Export horaire DÉSACTIVÉ",
+    "usedIn": [
+      "js/bootstrap/app-backup.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "hourlyExportFolderNone",
+    "fr": "Non configuré",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "autoBackupWriteFailed",
+    "fr": "❌ Sauvegarde automatique échouée : {{error}}",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "backupMirrorSelected",
+    "fr": "Dossier secondaire de sauvegarde : {{path}}",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "backupMirrorCleared",
+    "fr": "Dossier secondaire de sauvegarde retiré.",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "backupMirrorNone",
+    "fr": "Non configuré",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "backupDestDefault",
+    "fr": "Dossier par défaut (Téléchargements)",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "backupDestBrowser",
+    "fr": "Téléchargements (navigateur)",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "driveSameData",
+    "fr": "le dossier d'export est sur le même disque que vos données",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "driveSameDataMirror",
+    "fr": "le dossier secondaire est sur le même disque que vos données",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "driveSameDisk",
+    "fr": "le dossier secondaire est sur le même disque que le dossier d'export",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "driveWarnTitle",
+    "fr": "⚠️ Attention sûreté des données :",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "autoBackupFolderSaved",
+    "fr": "Dossier d'auto-backup : {{path}}",
+    "usedIn": [
+      "js/bootstrap/app-backup.js"
+    ]
+  },
+  {
+    "key": "backupRestored",
+    "fr": "🔄 Sauvegarde automatique restaurée",
+    "usedIn": [
+      "js/bootstrap/app-init.js"
+    ]
+  },
+  {
+    "key": "noBackupData",
+    "fr": "ℹ️ Aucune sauvegarde trouvée. Commencez par ajouter des produits.",
+    "usedIn": [
+      "js/bootstrap/app-init.js"
+    ]
+  },
+  {
+    "key": "appReady",
+    "fr": "🧵 ShopPOS Pro prêt - Scannez un code-barres pour commencer !",
+    "usedIn": [
+      "js/bootstrap/app-init.js"
+    ]
+  },
+  {
+    "key": "initFailed",
+    "fr": "❌ Échec de l'initialisation: ",
+    "usedIn": [
+      "js/bootstrap/app-init.js"
+    ]
+  },
+  {
+    "key": "waitTransaction",
+    "fr": "⏳ Vente en cours... veuillez patienter",
+    "usedIn": [
+      "js/bootstrap/app-setup.js",
+      "js/scanner/scanner-barcode.js",
+      "js/transactions/returns.js",
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "deleteAllSalesConfirm",
+    "fr": "⚠️ Supprimer TOUTES les ventes ? Cette action est irréversible !",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "allSalesDeleted",
+    "fr": "✅ Toutes les ventes supprimées",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "resetAllConfirm",
+    "fr": "⚠️⚠️⚠️ RÉINITIALISER TOUTES LES DONNÉES ? Cette action est irréversible !",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "resetTypeToConfirm",
+    "fr": "Tapez exactement DELETE pour confirmer l'effacement complet de toutes les données :",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "packConversionConfirm",
+    "fr": "Confirmer",
+    "usedIn": [
+      "js/bootstrap/app-setup.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "cancel",
+    "fr": "Annuler",
+    "usedIn": [
+      "js/bootstrap/app-setup.js",
+      "js/cart/cart-meter.js",
+      "js/suppliers/supplier-bills-hub.js",
+      "js/transactions/customer-ask.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "resetCancelled",
+    "fr": "Réinitialisation annulée.",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "backupInProgress",
+    "fr": "💾 Sauvegarde en cours...",
+    "usedIn": [
+      "js/bootstrap/app-setup.js",
+      "js/core/backup.js"
+    ]
+  },
+  {
+    "key": "dataReset",
+    "fr": "✅ Toutes les données ont été réinitialisées",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "resetFailed",
+    "fr": "❌ Échec de la réinitialisation",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "printFunctionUnavailable",
+    "fr": "❌ Fonction d'impression non disponible",
+    "usedIn": [
+      "js/bootstrap/app-setup.js",
+      "js/settings/keyboard.js",
+      "js/transactions/print.js"
+    ]
+  },
+  {
+    "key": "cartEmptyAddFirst",
+    "fr": "❌ Panier vide - Ajoutez des articles d'abord",
+    "usedIn": [
+      "js/bootstrap/app-setup.js",
+      "js/settings/keyboard.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "settingsDefaultLoaded",
+    "fr": "↺ Paramètres par défaut chargés. Cliquez sur Sauvegarder pour appliquer.",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "printerDefault",
+    "fr": "🖨️ Imprimante par défaut",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "printerSaved",
+    "fr": "✅ Imprimante enregistrée",
+    "usedIn": [
+      "js/bootstrap/app-setup.js"
+    ]
+  },
+  {
+    "key": "printError",
+    "fr": "❌ Erreur d'impression",
+    "usedIn": [
+      "js/bootstrap/app-setup.js",
+      "js/transactions/print.js",
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "telegramNotConfigured",
+    "fr": "⚠️ Renseignez le jeton du bot et l’identifiant du chat Telegram.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramSent",
+    "fr": "✅ Sauvegarde envoyée sur Telegram.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramSendFailed",
+    "fr": "❌ Échec de l’envoi sur Telegram.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramDesktopOnly",
+    "fr": "ℹ️ Disponible dans la version bureau uniquement.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramTestOk",
+    "fr": "✅ Connexion Telegram réussie.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramTestFailed",
+    "fr": "❌ Échec de la connexion Telegram :",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramNeedToken",
+    "fr": "⚠️ Saisissez d’abord le jeton du bot.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramChatDetected",
+    "fr": "✅ Identifiant du chat détecté.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramNoChat",
+    "fr": "⚠️ Aucun chat trouvé — envoyez /start à votre bot puis réessayez.",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramStatusOff",
+    "fr": "Telegram désactivé",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramStatusOn",
+    "fr": "Telegram activé",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramEvery",
+    "fr": "toutes les",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "telegramOnCloseShort",
+    "fr": "à la fermeture",
+    "usedIn": [
+      "js/bootstrap/app-telegram.js"
+    ]
+  },
+  {
+    "key": "updateApplied",
+    "fr": "🔄 Nouvelle version détectée — rechargement...",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateReady",
+    "fr": "🔄 Nouvelle version disponible — recharger pour appliquer",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateDisabled",
+    "fr": "Mises à jour désactivées pour ce poste",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateSourceInvalid",
+    "fr": "Propriétaire ou dépôt GitHub invalide",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updatePortable",
+    "fr": "Version portable — téléchargez la nouvelle version depuis GitHub",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateSourceSaved",
+    "fr": "Source des mises à jour enregistrée",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateChecking",
+    "fr": "Vérification des mises à jour…",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateAvailable",
+    "fr": "Mise à jour {v} disponible — téléchargement…",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateDownloading",
+    "fr": "Téléchargement : {p}%",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateDownloaded",
+    "fr": "Mise à jour {v} prête — redémarrez pour installer",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateUpToDate",
+    "fr": "L'application est à jour",
+    "usedIn": [
+      "js/bootstrap/app-update.js"
+    ]
+  },
+  {
+    "key": "updateError",
+    "fr": "❌ Erreur lors de la mise à jour",
+    "usedIn": [
+      "js/bootstrap/app-update.js",
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-list.js",
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "waitingScan",
+    "fr": "📦 En attente d'un scan...",
+    "usedIn": [
+      "js/cart/cart-add.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "quantityZero",
+    "fr": "⚠️ La quantité doit être supérieure à 0",
+    "usedIn": [
+      "js/cart/cart-add.js",
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "insufficientStock",
+    "fr": "❌ Stock insuffisant pour \"{{name}}\" (disponible: {{stock}})",
+    "usedIn": [
+      "js/cart/cart-add.js",
+      "js/cart/cart-ops.js",
+      "js/core/utils.js",
+      "js/transactions/transaction.js",
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "stockWarning",
+    "fr": "⚠️ Stock faible pour \"{{name}}\" (disponible: {{stock}})",
+    "usedIn": [
+      "js/cart/cart-add.js",
+      "js/cart/cart-ops.js",
+      "js/core/utils.js",
+      "js/transactions/transaction.js",
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "toQuickCart",
+    "fr": "au panier rapide",
+    "usedIn": [
+      "js/cart/cart-add.js"
+    ]
+  },
+  {
+    "key": "toCart",
+    "fr": "au panier",
+    "usedIn": [
+      "js/cart/cart-add.js"
+    ]
+  },
+  {
+    "key": "addedToCartQty",
+    "fr": "✅ {{qty}}{{unit}} {{name}} ajouté {{location}}",
+    "usedIn": [
+      "js/cart/cart-add.js"
+    ]
+  },
+  {
+    "key": "enterMeterQty",
+    "fr": "Entrez la quantité en mètres",
+    "usedIn": [
+      "js/cart/cart-meter.js"
+    ]
+  },
+  {
+    "key": "confirmQty",
+    "fr": "✅ Ajouter",
+    "usedIn": [
+      "js/cart/cart-meter.js"
+    ]
+  },
+  {
+    "key": "stockAvailable",
+    "fr": "Stock disponible: <strong>{{stock}} m</strong>",
+    "usedIn": [
+      "js/cart/cart-meter.js"
+    ]
+  },
+  {
+    "key": "decimalHint",
+    "fr": "Utilisez le point (.) pour les décimales (ex: 2.5)",
+    "usedIn": [
+      "js/cart/cart-meter.js"
+    ]
+  },
+  {
+    "key": "cancelled",
+    "fr": "Annulé",
+    "usedIn": [
+      "js/cart/cart-meter.js"
+    ]
+  },
+  {
+    "key": "invalidQuantity",
+    "fr": "⚠️ Veuillez entrer une quantité valide (ex: 2.5)",
+    "usedIn": [
+      "js/cart/cart-meter.js"
+    ]
+  },
+  {
+    "key": "btnContextReset",
+    "fr": "Réinitialiser le bouton",
+    "usedIn": [
+      "js/cart/cart-name-style.js",
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextResetDone",
+    "fr": "Bouton réinitialisé",
+    "usedIn": [
+      "js/cart/cart-name-style.js",
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "quickBoxChange",
+    "fr": "Changer",
+    "usedIn": [
+      "js/cart/cart-name-style.js",
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxRemove",
+    "fr": "Retirer",
+    "usedIn": [
+      "js/cart/cart-name-style.js",
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "clear",
+    "fr": "🗑 Vider",
+    "usedIn": [
+      "js/cart/cart-ops.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "cartCleared",
+    "fr": "Panier vidé",
+    "usedIn": [
+      "js/cart/cart-ops.js"
+    ]
+  },
+  {
+    "key": "profitTooltip",
+    "fr": "Bénéfice",
+    "usedIn": [
+      "js/cart/cart-profit.js"
+    ]
+  },
+  {
+    "key": "quickClientOff",
+    "fr": "⚡ Mode client rapide désactivé",
+    "usedIn": [
+      "js/cart/cart-quick.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "quickClientOn",
+    "fr": "⚡ Mode client rapide activé",
+    "usedIn": [
+      "js/cart/cart-quick.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "quickClientNothing",
+    "fr": "⚡ Aucun article rapide à finaliser",
+    "usedIn": [
+      "js/cart/cart-quick.js"
+    ]
+  },
+  {
+    "key": "quickClientDone",
+    "fr": "⚡ Vente client rapide finalisée",
+    "usedIn": [
+      "js/cart/cart-quick.js"
+    ]
+  },
+  {
+    "key": "cartRestored",
+    "fr": "♻️ Panier restauré",
+    "usedIn": [
+      "js/cart/cart-quick.js"
+    ]
+  },
+  {
+    "key": "emptyCart",
+    "fr": "Aucun article dans le panier — Scannez un code-barres pour commencer",
+    "usedIn": [
+      "js/cart/cart-render.js",
+      "js/views/classic-pos.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "price",
+    "fr": "Prix (DA)",
+    "usedIn": [
+      "js/cart/cart-render.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "quickCartEmpty",
+    "fr": "Aucun article rapide pour le moment",
+    "usedIn": [
+      "js/cart/cart-render.js",
+      "js/views/classic-pos.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "accessDenied",
+    "fr": "⚠️ Accès refusé — rôle insuffisant",
+    "usedIn": [
+      "js/cart/cart-router.js",
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "fastClientsEmpty",
+    "fr": "Aucun client en attente",
+    "usedIn": [
+      "js/cart/fast-clients.js"
+    ]
+  },
+  {
+    "key": "fastClientDiscard",
+    "fr": "Retirer",
+    "usedIn": [
+      "js/cart/fast-clients.js"
+    ]
+  },
+  {
+    "key": "itemsInCart",
+    "fr": "articles dans le panier",
+    "usedIn": [
+      "js/cart/fast-clients.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "usePageUpInCheckout",
+    "fr": "ℹ️ Utilisez la touche Page Up dans la vue Caisse",
+    "usedIn": [
+      "js/cart/fast-clients.js",
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "fastParkEmpty",
+    "fr": "Panier vide — rien à déposer",
+    "usedIn": [
+      "js/cart/fast-clients.js"
+    ]
+  },
+  {
+    "key": "fastParked",
+    "fr": "Client n°{{num}} déposé en attente",
+    "usedIn": [
+      "js/cart/fast-clients.js"
+    ]
+  },
+  {
+    "key": "fastClientLoaded",
+    "fr": "Client n°{{num}} chargé dans la caisse",
+    "usedIn": [
+      "js/cart/fast-clients.js"
+    ]
+  },
+  {
+    "key": "fastClientDiscardConfirm",
+    "fr": "Retirer le client n°{{num}} ?",
+    "usedIn": [
+      "js/cart/fast-clients.js"
+    ]
+  },
+  {
+    "key": "outOfStock",
+    "fr": "❌ {{name}} est en rupture de stock !",
+    "usedIn": [
+      "js/cart/product-grid.js"
+    ]
+  },
+  {
+    "key": "quickBoxesLayerLabel",
+    "fr": "{{layer}} ⇄ {{other}}",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxesLayerTitle",
+    "fr": "Afficher la couche {{layer}} de produits rapides",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxEmpty",
+    "fr": "— vide —",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "clickToAdd",
+    "fr": "Cliquez pour ajouter au panier",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "outOfStockShort",
+    "fr": "Épuisé",
+    "usedIn": [
+      "js/cart/quick-boxes.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "quickBoxPickerTitle",
+    "fr": "🗂️ Choisir un produit — case {{n}}",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxChoose",
+    "fr": "Choisir le produit",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxSearchPlaceholder",
+    "fr": "Rechercher un produit...",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxTypeToSearch",
+    "fr": "💡 Tapez pour rechercher un produit...",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxCancel",
+    "fr": "Annuler",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "quickBoxNoneFound",
+    "fr": "Aucun produit trouvé",
+    "usedIn": [
+      "js/cart/quick-boxes.js"
+    ]
+  },
+  {
+    "key": "cashOpenFailed",
+    "fr": "❌ Échec de l'ouverture de la caisse",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashOpenToast",
+    "fr": "✅ Session de caisse ouverte",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashCloseFailed",
+    "fr": "❌ Échec de la clôture",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashClosedToast",
+    "fr": "✅ Session clôturée — écart : {diff}",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashNoSession",
+    "fr": "Aucune session de caisse ouverte",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashOpeningFloat",
+    "fr": "Fond de caisse initial (DA)",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashOpenBtn",
+    "fr": "Ouvrir la caisse",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashType_",
+    "fr": null,
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashNoMovements",
+    "fr": "Aucun mouvement",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashOpeningFloatLabel",
+    "fr": "Fond de caisse",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashSales",
+    "fr": "Ventes espèces",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashDebts",
+    "fr": "Règlements dettes",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashLayaways",
+    "fr": "Acomptes",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashIn",
+    "fr": "Entrées",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashOut",
+    "fr": "Sorties",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashExpected",
+    "fr": "Attendu en caisse",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashOpenedAt",
+    "fr": "Ouverte le",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashAmount",
+    "fr": "Montant",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashLabel",
+    "fr": "Libellé",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashInBtn",
+    "fr": "Entrée",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashOutBtn",
+    "fr": "Sortie",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashCount",
+    "fr": "Montant compté",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashCloseBtn",
+    "fr": "Clôturer",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashXReport",
+    "fr": "Rapport X",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashMovements",
+    "fr": "Mouvements",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashTypeHead",
+    "fr": "Type",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashTime",
+    "fr": "Date",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashAmountRequired",
+    "fr": "⚠️ Montant requis",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashMovementSaved",
+    "fr": "✅ Mouvement enregistré",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashCountRequired",
+    "fr": "⚠️ Saisissez le montant compté",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashCloseConfirm",
+    "fr": "Clôturer la session ?\\nCompté : {counted}\\nAttendu : {expected}\\nÉcart : {diff}",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "cashTypeSale",
+    "fr": "Vente",
+    "usedIn": [
+      "js/cash/cash-session.js"
+    ]
+  },
+  {
+    "key": "autoBackupOn",
+    "fr": "💾 Sauvegarde automatique ACTIVÉE",
+    "usedIn": [
+      "js/core/backup.js"
+    ]
+  },
+  {
+    "key": "autoBackupOff",
+    "fr": "⏸️ Sauvegarde automatique DÉSACTIVÉE",
+    "usedIn": [
+      "js/core/backup.js"
+    ]
+  },
+  {
+    "key": "backupAutoEnabled",
+    "fr": "💾 Sauvegarde automatique activée - Cliquez pour désactiver",
+    "usedIn": [
+      "js/core/backup.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupAutoDisabled",
+    "fr": "💾 Sauvegarde automatique désactivée - Cliquez pour activer",
+    "usedIn": [
+      "js/core/backup.js"
+    ]
+  },
+  {
+    "key": "noDataBackup",
+    "fr": "ℹ️ Aucune donnée à sauvegarder",
+    "usedIn": [
+      "js/core/backup.js"
+    ]
+  },
+  {
+    "key": "backupDone",
+    "fr": "✅ Sauvegarde terminée !",
+    "usedIn": [
+      "js/core/backup.js"
+    ]
+  },
+  {
+    "key": "backupError",
+    "fr": "❌ Erreur lors de la sauvegarde",
+    "usedIn": [
+      "js/core/backup.js"
+    ]
+  },
+  {
+    "key": "appName",
+    "fr": "Vollar",
+    "usedIn": [
+      "js/core/language.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "languageChanged",
+    "fr": "Langue de l'interface modifiée.",
+    "usedIn": [
+      "js/core/language.js"
+    ]
+  },
+  {
+    "key": "invalidBackupFormat",
+    "fr": "❌ Format de sauvegarde invalide",
+    "usedIn": [
+      "js/core/restore-safety.js",
+      "js/settings/backup-restore.js",
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "importError",
+    "fr": "❌ Échec de l'importation",
+    "usedIn": [
+      "js/core/restore-safety.js",
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "dataImported",
+    "fr": "✅ Données importées avec succès !",
+    "usedIn": [
+      "js/core/restore-safety.js",
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "importRolledBack",
+    "fr": "Échec de l'import. Les données d'origine ont été restaurées.",
+    "usedIn": [
+      "js/core/restore-safety.js",
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "clientNotFound",
+    "fr": "❌ Client non trouvé",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "noPhone",
+    "fr": "📱 Pas de téléphone",
+    "usedIn": [
+      "js/customers/customers-detail.js",
+      "js/customers/customers-list.js"
+    ]
+  },
+  {
+    "key": "noDebt",
+    "fr": "Aucune dette - Tout est payé !",
+    "usedIn": [
+      "js/customers/customers-detail.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "pending",
+    "fr": "⏳ En attente",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "paidStatus",
+    "fr": "✅ Payé",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "confirmDeleteSaleTransaction",
+    "fr": "Supprimer cette transaction et restituer le stock",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "paySelected",
+    "fr": "💰 Payer les dettes sélectionnées",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "allDebtsPaidShort",
+    "fr": "✅ Toutes les dettes sont payées",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "clientLoadError",
+    "fr": "❌ Échec du chargement des clients",
+    "usedIn": [
+      "js/customers/customers-detail.js",
+      "js/customers/customers-list.js"
+    ]
+  },
+  {
+    "key": "confirmDeleteCustomer",
+    "fr": "Supprimer ce client ?",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "customerDeleted",
+    "fr": "✅ Client supprimé",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "selectDebt",
+    "fr": "⚠️ Veuillez sélectionner au moins une dette",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "payDebtsConfirm",
+    "fr": "Payer {{count}} dette(s) pour un total de {{total}} {{currency}} ?",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "debtPaid",
+    "fr": "✅ {{count}} dette(s) marquée(s) comme payée(s) !",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "paymentFailed",
+    "fr": "❌ Échec du paiement",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "noUnpaidDebt",
+    "fr": "✅ Aucune dette impayée",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "markAllDebtsPaid",
+    "fr": "Marquer TOUTES les dettes ({{total}} {{currency}}) comme payées ?",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "allDebtsPaid",
+    "fr": "✅ Toutes les dettes marquées comme payées",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "invalidAmount",
+    "fr": "⚠️ Veuillez entrer un montant valide",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "amountExceedsDebt",
+    "fr": "⚠️ Le montant dépasse la dette totale ({{total}})",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "partialPaymentApplied",
+    "fr": "✅ Paiement partiel de {{amount}} appliqué !\nDette restante: {{remaining}}",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "partialPaymentError",
+    "fr": "❌ Échec du paiement partiel",
+    "usedIn": [
+      "js/customers/customers-detail.js"
+    ]
+  },
+  {
+    "key": "customerSaved",
+    "fr": "✅ Client \"{{name}}\" enregistré !",
+    "usedIn": [
+      "js/customers/customers-form.js"
+    ]
+  },
+  {
+    "key": "registrationFailed",
+    "fr": "❌ Échec de l'enregistrement: {{error}}",
+    "usedIn": [
+      "js/customers/customers-form.js"
+    ]
+  },
+  {
+    "key": "deleteAllCustomersConfirm",
+    "fr": "⚠️ Supprimer TOUS les clients ? Cette action est irréversible !",
+    "usedIn": [
+      "js/customers/customers-form.js"
+    ]
+  },
+  {
+    "key": "allCustomersDeleted",
+    "fr": "✅ Tous les clients supprimés",
+    "usedIn": [
+      "js/customers/customers-form.js"
+    ]
+  },
+  {
+    "key": "noCustomers",
+    "fr": "Aucun client trouvé",
+    "usedIn": [
+      "js/customers/customers-list.js",
+      "js/transactions/customer-ask.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "debtLabel",
+    "fr": "🔴 Dette",
+    "usedIn": [
+      "js/customers/customers-list.js"
+    ]
+  },
+  {
+    "key": "noClientSelected",
+    "fr": "❌ Aucun client sélectionné",
+    "usedIn": [
+      "js/customers/customers-payment.js"
+    ]
+  },
+  {
+    "key": "regularCustomerProfile",
+    "fr": "🔄 Client régulier (sans profil)",
+    "usedIn": [
+      "js/customers/customers-select.js"
+    ]
+  },
+  {
+    "key": "regularCustomerShort",
+    "fr": "Client régulier",
+    "usedIn": [
+      "js/customers/customers-select.js",
+      "js/settings/exports.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "customerHasDebt",
+    "fr": "💡 Ce client a une dette de {{total}}",
+    "usedIn": [
+      "js/customers/customers-select.js"
+    ]
+  },
+  {
+    "key": "expensePaymentCash",
+    "fr": "Espèces",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseEntriesCount",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseVsLastMonth",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseNoLastMonth",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "noExpenses",
+    "fr": "Aucune dépense",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expensePlanned",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseRecurring",
+    "fr": "🔁 Dépense récurrente (mensuelle)",
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseRecurShort",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseEditTitle",
+    "fr": "Modifier la dépense",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseMoveTitle",
+    "fr": "Déplacer vers une autre date",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseDeleteTitle",
+    "fr": "Supprimer la dépense",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseFilteredCount",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseNone",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseRecurDaily",
+    "fr": "Quotidienne",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "dayMon",
+    "fr": "Lun",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "dayTue",
+    "fr": "Mar",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "dayWed",
+    "fr": "Mer",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "dayThu",
+    "fr": "Jeu",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "dayFri",
+    "fr": "Ven",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "daySat",
+    "fr": "Sam",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "daySun",
+    "fr": "Dim",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseRecurWeekly",
+    "fr": "Hebdomadaire",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseRecurMonthly",
+    "fr": "Mensuelle",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseDayOfMonth",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseNoRecurring",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseRecurringPaused",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseNextDate",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseResumeRecurring",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expensePauseRecurring",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseNotFound",
+    "fr": "Dépense introuvable",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseRecurringPausedToast",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseRecurringResumedToast",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "saveFailedExcl",
+    "fr": "❌ Échec de la sauvegarde",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "expenseNoCustomCategories",
+    "fr": "Aucune catégorie personnalisée.",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseCategoryRemove",
+    "fr": "Supprimer",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseCategoryNameRequired",
+    "fr": "Entrez un nom de catégorie",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseCategoryExists",
+    "fr": "Cette catégorie existe déjà",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseCategoryAdded",
+    "fr": "✅ Catégorie ajoutée",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseCategoryRemoved",
+    "fr": "Catégorie supprimée",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseOtherCategory",
+    "fr": "Autre",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseAllCategories",
+    "fr": "Toutes les catégories",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseAllPayments",
+    "fr": null,
+    "usedIn": [
+      "js/expenses/expenses-ui.js"
+    ]
+  },
+  {
+    "key": "expenseAddTitle",
+    "fr": "Nouvelle dépense",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseSaveBtn",
+    "fr": "💾 Enregistrer la dépense",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseDateRequired",
+    "fr": "Veuillez saisir la date de la dépense",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseAmountRequired",
+    "fr": "Veuillez saisir un montant valide",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseCategoryRequired",
+    "fr": "Veuillez choisir une catégorie",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseUpdated",
+    "fr": "✅ Dépense modifiée",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseAdded",
+    "fr": "✅ Dépense enregistrée",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseEditBtn",
+    "fr": "💾 Enregistrer les modifications",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseConfirmDelete",
+    "fr": "⚠️ Supprimer cette dépense ?",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseDeleted",
+    "fr": "🗑️ Dépense supprimée",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseNoExpensesToExport",
+    "fr": "Aucune dépense à exporter",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseExported",
+    "fr": "✅ Dépenses exportées",
+    "usedIn": [
+      "js/expenses/expenses-ui.js",
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseMove",
+    "fr": "📆",
+    "usedIn": [
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseDayEmpty",
+    "fr": "Choisissez une date pour voir les dépenses du jour.",
+    "usedIn": [
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseDayTotal",
+    "fr": "Total du jour :",
+    "usedIn": [
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseNoExpensesForDay",
+    "fr": "Aucune dépense pour ce jour.",
+    "usedIn": [
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseDate",
+    "fr": "Date *",
+    "usedIn": [
+      "js/expenses/expenses.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseMoveBtn",
+    "fr": "Déplacer",
+    "usedIn": [
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseMoveCancel",
+    "fr": "Annuler",
+    "usedIn": [
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "expenseMoveSuccess",
+    "fr": "✅ Dépense déplacée",
+    "usedIn": [
+      "js/expenses/expenses.js"
+    ]
+  },
+  {
+    "key": "noCategoryCreated",
+    "fr": "Aucune catégorie créée",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "supplierDeleteTitle",
+    "fr": "Supprimer",
+    "usedIn": [
+      "js/inventory/inventory-categories.js",
+      "js/inventory/inventory-list.js",
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "selectCategory",
+    "fr": "-- Sélectionner une catégorie --",
+    "usedIn": [
+      "js/inventory/inventory-categories.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "newCategoryPlaceholder",
+    "fr": "➕ Nouvelle catégorie...",
+    "usedIn": [
+      "js/inventory/inventory-categories.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "categoryPrompt",
+    "fr": "Entrez le nom de la nouvelle catégorie:",
+    "usedIn": [
+      "js/inventory/inventory-categories.js",
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "categoryExists",
+    "fr": "⚠️ Cette catégorie existe déjà",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "categoryExistsWithProducts",
+    "fr": "⚠️ La catégorie \"{{name}}\" existe déjà (utilisée par des produits)",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "categoryCreated",
+    "fr": "✅ Catégorie \"{{name}}\" créée",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "categoryError",
+    "fr": "❌ Erreur lors de la création de la catégorie",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "categoryDeleteError",
+    "fr": "⚠️ Impossible de supprimer cette catégorie",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "categoryDeleted",
+    "fr": "✅ Catégorie \"{{name}}\" supprimée",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "categoryDeleteConfirm",
+    "fr": "⚠️ Supprimer la catégorie \"{{name}}\" ?\n{{count}} produit(s) seront déplacés vers \"{{uncategorized}}\".",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "uncategorized",
+    "fr": "Non catégorisé",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "categoryDeletedMoved",
+    "fr": "✅ Catégorie supprimée - {{count}} produits déplacés vers \"{{uncategorized}}\"",
+    "usedIn": [
+      "js/inventory/inventory-categories.js"
+    ]
+  },
+  {
+    "key": "confirmDeleteProduct",
+    "fr": "⚠️ Supprimer le produit \"{{barcode}}\" ?",
+    "usedIn": [
+      "js/inventory/inventory-delete.js"
+    ]
+  },
+  {
+    "key": "productDeleted",
+    "fr": "✅ Produit supprimé",
+    "usedIn": [
+      "js/inventory/inventory-delete.js"
+    ]
+  },
+  {
+    "key": "deleteAllProductsConfirm",
+    "fr": "⚠️ Supprimer TOUS les produits ? Cette action est irréversible !",
+    "usedIn": [
+      "js/inventory/inventory-delete.js"
+    ]
+  },
+  {
+    "key": "confirmDeleteAllProductsAgain",
+    "fr": "Êtes-vous absolument sûr ?",
+    "usedIn": [
+      "js/inventory/inventory-delete.js"
+    ]
+  },
+  {
+    "key": "allProductsDeleted",
+    "fr": "✅ Tous les produits supprimés",
+    "usedIn": [
+      "js/inventory/inventory-delete.js"
+    ]
+  },
+  {
+    "key": "productLoadError",
+    "fr": "❌ Produit non trouvé",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-list.js",
+      "js/inventory/pack-conversion.js",
+      "js/suppliers/suppliers.js",
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "imageTooLarge",
+    "fr": "⚠️ Image trop lourde (max 2 Mo)",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "unsupportedFormat",
+    "fr": "⚠️ Format non supporté. Utilisez JPG, PNG, GIF ou WebP",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "previewAlt",
+    "fr": "Aperçu",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "fillRequiredFields",
+    "fr": "Veuillez remplir tous les champs requis",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "invalidCategoryName",
+    "fr": "⚠️ Nom de catégorie invalide",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "packUnitNameRequired",
+    "fr": "Veuillez saisir le nom de l’unité",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "packConversionUnitsError",
+    "fr": "Unités par paquet invalide",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/inventory/pack-conversion.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "packUnitAutoCreateError",
+    "fr": "Impossible de créer le produit unité",
+    "usedIn": [
+      "js/inventory/inventory-edit.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "productUpdatedMsg",
+    "fr": "✅ {{name}} mis à jour",
+    "usedIn": [
+      "js/inventory/inventory-edit.js"
+    ]
+  },
+  {
+    "key": "autoBarcodeGenerated",
+    "fr": "🔢 Code-barres généré: {{barcode}}",
+    "usedIn": [
+      "js/inventory/inventory-form.js"
+    ]
+  },
+  {
+    "key": "barcodeRequired",
+    "fr": "⚠️ Code-barres requis",
+    "usedIn": [
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "productNameRequired",
+    "fr": "⚠️ Nom du produit requis",
+    "usedIn": [
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "invalidSellPrice",
+    "fr": "⚠️ Prix de vente invalide",
+    "usedIn": [
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "invalidPurchasePrice",
+    "fr": "⚠️ Prix d'achat invalide",
+    "usedIn": [
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "invalidStock",
+    "fr": "⚠️ Quantité en stock invalide",
+    "usedIn": [
+      "js/inventory/inventory-form.js",
+      "js/inventory/inventory-list.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "productAddedToStock",
+    "fr": "✅ {{name}} ajouté au stock",
+    "usedIn": [
+      "js/inventory/inventory-form.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "noProductsFound",
+    "fr": "Aucun produit ne correspond à la recherche",
+    "usedIn": [
+      "js/inventory/inventory-list.js"
+    ]
+  },
+  {
+    "key": "noProducts",
+    "fr": "Aucun produit dans le catalogue",
+    "usedIn": [
+      "js/inventory/inventory-list.js"
+    ]
+  },
+  {
+    "key": "noSupplierAssigned",
+    "fr": "—",
+    "usedIn": [
+      "js/inventory/inventory-list.js"
+    ]
+  },
+  {
+    "key": "packConversionOpenPack",
+    "fr": "📦 Ouvrir",
+    "usedIn": [
+      "js/inventory/inventory-list.js"
+    ]
+  },
+  {
+    "key": "variants",
+    "fr": "Variantes",
+    "usedIn": [
+      "js/inventory/inventory-list.js"
+    ]
+  },
+  {
+    "key": "supplierEditTitle",
+    "fr": "Modifier",
+    "usedIn": [
+      "js/inventory/inventory-list.js",
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "stockUpdatedMsg",
+    "fr": "✅ Stock mis à jour ({{name}})",
+    "usedIn": [
+      "js/inventory/inventory-list.js"
+    ]
+  },
+  {
+    "key": "loadFailed",
+    "fr": "❌ Échec du chargement",
+    "usedIn": [
+      "js/inventory/inventory-list.js"
+    ]
+  },
+  {
+    "key": "packUnitSuffix",
+    "fr": "(Unité)",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packUnitAutoCreated",
+    "fr": "Produit unité créé : {name}",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packAutoOpenedToast",
+    "fr": "{packs} paquet(s) ouvert(s) automatiquement — {units} unité(s) ajoutées à {name}",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packConversionSelectUnitError",
+    "fr": "Veuillez sélectionner un produit unité",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packConversionOpenLine",
+    "fr": "Ouvrir {packs} paquet(s) de {product}",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packConversionPreview",
+    "fr": "Ajoute {units} unités à {product}",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packConversionInsufficientStock",
+    "fr": "Stock insuffisant ({available} disponible)",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packConversionLogPattern",
+    "fr": "Ouvert {packs}x {pack} → {units} unités de {unit}",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packConversionSuccess",
+    "fr": "{packs} paquet(s) ouvert(s) → {units} unités ajoutées au stock",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packConversionNoHistory",
+    "fr": "Aucune conversion enregistrée",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "packAutoOpenedLabel",
+    "fr": "auto (vente)",
+    "usedIn": [
+      "js/inventory/pack-conversion.js"
+    ]
+  },
+  {
+    "key": "barcodeAliasDuplicate",
+    "fr": "Code-barres en double dans la liste.",
+    "usedIn": [
+      "js/scanner/barcode-aliases.js"
+    ]
+  },
+  {
+    "key": "barcodeAliasExists",
+    "fr": "Ce code-barres est déjà utilisé par un autre produit.",
+    "usedIn": [
+      "js/scanner/barcode-aliases.js"
+    ]
+  },
+  {
+    "key": "barcodeExists",
+    "fr": "⚠️ Un produit avec ce code-barres existe déjà: {{name}}",
+    "usedIn": [
+      "js/scanner/barcode-aliases.js"
+    ]
+  },
+  {
+    "key": "extraBarcodePlaceholder",
+    "fr": "ex: 123456789",
+    "usedIn": [
+      "js/scanner/barcode-aliases.js"
+    ]
+  },
+  {
+    "key": "extraBarcodeRemove",
+    "fr": "Supprimer ce barcode",
+    "usedIn": [
+      "js/scanner/barcode-aliases.js"
+    ]
+  },
+  {
+    "key": "barcodeNotFound",
+    "fr": "❌ Produit avec le code \"{{barcode}}\" introuvable",
+    "usedIn": [
+      "js/scanner/scanner-barcode.js"
+    ]
+  },
+  {
+    "key": "scanError",
+    "fr": "❌ Erreur lors du scan",
+    "usedIn": [
+      "js/scanner/scanner-barcode.js"
+    ]
+  },
+  {
+    "key": "scanBarcode",
+    "fr": "📦 Code-barres chargé",
+    "usedIn": [
+      "js/scanner/scanner-barcode.js"
+    ]
+  },
+  {
+    "key": "scannerInactive",
+    "fr": "⚠️ Scanner inactif dans cette vue",
+    "usedIn": [
+      "js/scanner/scanner-barcode.js"
+    ]
+  },
+  {
+    "key": "scannerReset",
+    "fr": "🔄 Scanner réinitialisé",
+    "usedIn": [
+      "js/scanner/scanner-main.js",
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "enterBarcodeOrName",
+    "fr": "⚠️ Entrez un code-barres ou un nom",
+    "usedIn": [
+      "js/scanner/scanner-setup.js"
+    ]
+  },
+  {
+    "key": "brListFailed",
+    "fr": "❌ Impossible de lire le dossier de sauvegarde",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "importReplaceConfirm",
+    "fr": "⚠️ L'import remplace les données actuelles par le contenu de la sauvegarde (les données ajoutées après la sauvegarde seront perdues). Continuer ?",
+    "usedIn": [
+      "js/settings/backup-restore.js",
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "brRestoring",
+    "fr": "⏳ Restauration en cours…",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brDeleteConfirm",
+    "fr": "⚠️ Supprimer définitivement ce fichier de sauvegarde ?",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brWhen",
+    "fr": "Modifié le",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brDesktop",
+    "fr": "Bureau",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brFolder",
+    "fr": "Dossier d’export",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brRestoreBtn",
+    "fr": "Restaurer",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brDeleteBtn",
+    "fr": "Supprimer",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brNone",
+    "fr": "Aucune sauvegarde trouvée",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brDetectedLabel",
+    "fr": "♻️ Sauvegardes détectées",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brPanelDesc",
+    "fr": "Sélectionnez une sauvegarde créée par l’application (export horaire, fermeture ou manuel) et cliquez Restaurer. Les données actuelles présentes dans le fichier seront remplacées.",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brRefresh",
+    "fr": "Actualiser",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "brOpenData",
+    "fr": "Ouvrir le dossier de données",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "crashNotifyNoBackup",
+    "fr": "Aucune sauvegarde trouvée à restaurer.",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "crashRestoreEmptyBody",
+    "fr": "Un arrêt anormal a été détecté et la base de données est vide. Voulez-vous restaurer le dernier backup trouvé ?",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "crashRestoreTitle",
+    "fr": "Récupération après arrêt anormal",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "crashNotify",
+    "fr": "L'arrêt précédent était anormal, mais vos données sont intactes. Les sauvegardes sont disponibles dans Paramètres > Restauration.",
+    "usedIn": [
+      "js/settings/backup-restore.js"
+    ]
+  },
+  {
+    "key": "noSales",
+    "fr": "Aucune vente enregistrée",
+    "usedIn": [
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "csvHeaderRow",
+    "fr": "ID Vente,Date,Client,Articles,Sous-total,TVA,Remise,Total,Payé,Reste,Statut",
+    "usedIn": [
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "debtStatus",
+    "fr": "⚠️ Dette",
+    "usedIn": [
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "csvExported",
+    "fr": "✅ CSV exporté avec succès !",
+    "usedIn": [
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "csvExportError",
+    "fr": "❌ Échec de l'export CSV",
+    "usedIn": [
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "jsonExported",
+    "fr": "✅ Sauvegarde JSON exportée !",
+    "usedIn": [
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "jsonExportError",
+    "fr": "❌ Échec de l'export JSON",
+    "usedIn": [
+      "js/settings/exports.js"
+    ]
+  },
+  {
+    "key": "editReducedPriceFor",
+    "fr": "📝 Modifier le prix réduit pour: {{name}}",
+    "usedIn": [
+      "js/settings/keyboard.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "itemRemoved",
+    "fr": "🗑️ Retiré: {{qty}}{{unit}} {{name}}",
+    "usedIn": [
+      "js/settings/keyboard.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "cartAlreadyEmpty",
+    "fr": "ℹ️ Panier déjà vide",
+    "usedIn": [
+      "js/settings/keyboard.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "newTransaction",
+    "fr": "🔄 Nouvelle transaction prête - Appuyez sur Espace pour recommencer",
+    "usedIn": [
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "printing",
+    "fr": "🖨️ Impression en cours...",
+    "usedIn": [
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "usePageDownInCheckout",
+    "fr": "ℹ️ Utilisez la touche Page Down dans la vue Caisse",
+    "usedIn": [
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "enterBarcodeManually",
+    "fr": "📝 Entrez le code-barres manuellement",
+    "usedIn": [
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "reducedPriceFor",
+    "fr": "📝 Prix réduit pour: {{name}}",
+    "usedIn": [
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "regularCustomer",
+    "fr": "Client régulier (sans profil)",
+    "usedIn": [
+      "js/settings/keyboard.js",
+      "js/transactions/print.js"
+    ]
+  },
+  {
+    "key": "quickClientLabel",
+    "fr": "⚡ Client rapide",
+    "usedIn": [
+      "js/settings/keyboard.js"
+    ]
+  },
+  {
+    "key": "settingsError",
+    "fr": "❌ Échec de la sauvegarde",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "database",
+    "fr": "Base de données",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "products",
+    "fr": "produits",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "transactions",
+    "fr": "🧾 Transactions",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "customers",
+    "fr": "Clients",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "suppliers",
+    "fr": "Fournisseurs",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "storage",
+    "fr": "Stockage",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "paymentFields",
+    "fr": "champ(s)",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "paymentRemove",
+    "fr": "Retirer",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "confirmRemovePaymentMethod",
+    "fr": "⚠️ Retirer ce moyen de paiement de la caisse ?",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "paymentMethodNameRequired",
+    "fr": "Veuillez saisir un nom pour le moyen de paiement",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "confirmResetPaymentMethods",
+    "fr": "⚠️ Restaurer tous les moyens de paiement par défaut ?",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "optimizeDbDone",
+    "fr": "✅ Base de données optimisée",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "records",
+    "fr": "enregistrements",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "cacheCleared",
+    "fr": "✅ Cache vidé",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "logsExported",
+    "fr": "✅ Logs exportés",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "dataFolderOpened",
+    "fr": "Dossier des données ouvert dans l’explorateur",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "dataFolderUnavailable",
+    "fr": "Dossier introuvable",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "dataFolderOpenManually",
+    "fr": "Vous pouvez y accéder manuellement.",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "dataFolderDesktopOnly",
+    "fr": "Disponible uniquement dans l’application de bureau (Electron).",
+    "usedIn": [
+      "js/settings/settings.js"
+    ]
+  },
+  {
+    "key": "supplierBillPickDate",
+    "fr": "Choisir la date",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "noSupplierRegistered",
+    "fr": "Aucun fournisseur enregistré",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierView",
+    "fr": "Voir le fournisseur",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierBillsBtn",
+    "fr": "Factures",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "unknownSupplier",
+    "fr": "Fournisseur inconnu",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierDetailTitle",
+    "fr": "👁️ Fiche Fournisseur",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "closeModal",
+    "fr": "Fermer",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/views/button-context.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierHubSearchPlaceholder",
+    "fr": "🔍 Rechercher par date, référence ou produit...",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierNewInvoice",
+    "fr": "🧾 Nouvelle facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierReceiptsTitle",
+    "fr": "📦 Réceptions de ce fournisseur",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierNoBills",
+    "fr": "Aucune facture enregistrée.",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "receptionInvoicePlaceholder",
+    "fr": "Facture fournisseur (optionnel)",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierHubSaveDate",
+    "fr": "💾",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "itemsCountSuffix",
+    "fr": "articles",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierEditBill",
+    "fr": "Modifier la facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierViewBill",
+    "fr": "📄 Voir les produits",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierHubAddItem",
+    "fr": "➕ Ajouter un produit",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "editProductAction",
+    "fr": "Modifier le produit",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "hubItemEdit",
+    "fr": "✏️ Modifier",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierTransferItem",
+    "fr": "Transférer vers une autre facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "hubItemMove",
+    "fr": "⇄ Déplacer",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "receptionItemDeleteButton",
+    "fr": "🗑️ Retirer",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "hubItemDelete",
+    "fr": "🗑️ Supprimer",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierBillEmpty",
+    "fr": "Facture sans produit.",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "tableBarcode",
+    "fr": "Code-barres",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js",
+      "js/transactions/variants.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableNom",
+    "fr": "Nom",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableQuantity",
+    "fr": "Quantité",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "tablePurchasePrice",
+    "fr": "Prix achat (DA)",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableLineAmount",
+    "fr": "Montant",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "purchaseNotFound",
+    "fr": "Réception introuvable",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierOption",
+    "fr": "-- Sélectionner --",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierEditBillTitle",
+    "fr": "Modification de la facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierBillDateLabel",
+    "fr": "Date de la facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierBillRefLabel",
+    "fr": "N° de facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierBillSupplierLabel",
+    "fr": "Fournisseur",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierBillEditSupplierHint",
+    "fr": "Changer le fournisseur met aussi à jour les produits de cette facture.",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierHubDeleteBill",
+    "fr": "🗑 Supprimer la facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "saveReceptionChanges",
+    "fr": "✅ Enregistrer les modifications",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductCancel",
+    "fr": "Annuler",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierBillSaved",
+    "fr": "Facture modifiée avec succès",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierNoTransferTargets",
+    "fr": "Aucune autre facture pour ce fournisseur",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierTransferTitle",
+    "fr": "Transférer un article vers une autre facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierTransferNewBill",
+    "fr": "Nouvelle facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierTransferNewBillDesc",
+    "fr": "Créer une nouvelle facture et y transférer cet article",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierTransferSuccess",
+    "fr": "Article transféré avec succès",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "supplierBillDateTitle",
+    "fr": "Facture du {{date}}",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "receptionSelectPrompt",
+    "fr": "-- Sélectionner --",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionInfoTitle",
+    "fr": "Informations de la facture",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "receptionSupplier",
+    "fr": "Fournisseur *",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionDate",
+    "fr": "Date *",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionInvoice",
+    "fr": "N° Facture / Référence",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionItems",
+    "fr": "Articles reçus",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addReceptionItem",
+    "fr": "➕ Ajouter un article",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionNoItemsHint",
+    "fr": "Cliquez sur \"Ajouter un article\" pour commencer",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js"
+    ]
+  },
+  {
+    "key": "totalLabel",
+    "fr": "Total",
+    "usedIn": [
+      "js/suppliers/supplier-bills-hub.js",
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierBillsLine",
+    "fr": "🧾 {{count}} facture(s) • {{total}} DA",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierNotFound",
+    "fr": "❌ Fournisseur introuvable",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierNameRequired",
+    "fr": "⚠️ Le nom du fournisseur est requis",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierUpdated",
+    "fr": "✅ Fournisseur mis à jour",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierAdded",
+    "fr": "✅ Fournisseur ajouté",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierEditBtn",
+    "fr": "✏️ Modifier",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierConfirmDelete",
+    "fr": "⚠️ Supprimer le fournisseur \"{{name}}\" ?\n\nLes produits liés ne seront pas supprimés.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierDeleted",
+    "fr": "✅ Fournisseur supprimé",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierNoReceipts",
+    "fr": "Aucune réception enregistrée pour ce fournisseur.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierCreatedOn",
+    "fr": "Créé le",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierAddAction",
+    "fr": "➕ Ajouter un produit / réception",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierNoProducts",
+    "fr": "Ce fournisseur ne fournit aucun produit pour le moment.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionDetailTitle",
+    "fr": "Détail de la réception",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "editReceptionTitle",
+    "fr": "✏️ Modifier la réception",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierChooserTitle",
+    "fr": "Ajouter / Réceptionner",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addNewProductOption",
+    "fr": "Nouveau produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addNewProductDesc",
+    "fr": "Créer un produit complètement neuf pour ce fournisseur.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addStockOption",
+    "fr": "Produit existant",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addStockDesc",
+    "fr": "Ajouter de la quantité achetée à un produit déjà existant (prix d'achat moyen).",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addStockTitle",
+    "fr": "Ajouter du stock à un produit existant",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addStockSearchLabel",
+    "fr": "Rechercher le produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addStockSearchPlaceholder",
+    "fr": "Rechercher par nom ou code-barres...",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "newBuyPriceLabel",
+    "fr": "Nouveau prix d'achat (DA) *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receivedQtyLabel",
+    "fr": "Quantité reçue *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "newSellPriceOptional",
+    "fr": "Nouveau prix de vente (DA) (optionnel)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "extraBarcodesLabel",
+    "fr": "Barcodes supplémentaires",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "extraBarcodeAdd",
+    "fr": "Ajouter un barcode",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "currentStock",
+    "fr": "Stock actuel",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "currentBuyPrice",
+    "fr": "Prix d'achat actuel",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "resultNewStock",
+    "fr": "Nouveau stock (résultat)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "resultAvgPrice",
+    "fr": "Prix d'achat moyen (résultat)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "tableSalePrice",
+    "fr": "Prix vente (DA)",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "js/transactions/variants.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "addStockConfirm",
+    "fr": "💾 Valider la réception",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "tableStock",
+    "fr": "Stock",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "js/transactions/variants.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableSupplier",
+    "fr": "Fournisseur",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierNoProductsFound",
+    "fr": "Aucun produit trouvé",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierLinkProductBtn",
+    "fr": "🔗 Lier ce produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "selectProductFirst",
+    "fr": "Veuillez sélectionner un produit d'abord",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "stockAddedAvg",
+    "fr": "✅ {{qty}} ajoutés à \"{{name}}\" (prix d'achat moyen mis à jour)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionModifyTitle",
+    "fr": "✏️ Modifier la réception du produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionOldQty",
+    "fr": "Quantité reçue (ancienne)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionOldPrice",
+    "fr": "Prix d'achat reçu (ancien)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "newSellPriceLabel",
+    "fr": "Nouveau prix de vente (DA) *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionItemDeleteConfirm",
+    "fr": "Retirer ce produit de la facture ? Le stock sera déduit.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionSaved",
+    "fr": "✅ Réception enregistrée — ",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierAddProductTitle",
+    "fr": "➕ Ajouter un produit au fournisseur",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierNewProductTitle",
+    "fr": "🆕 Nouveau produit pour ce fournisseur",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductBarcode",
+    "fr": "Code-barres (optionnel)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductReference",
+    "fr": "Code de référence",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductName",
+    "fr": "Nom du produit *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductCategory",
+    "fr": "Catégorie",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductUnit",
+    "fr": "Unité *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "pieceOption",
+    "fr": "Pièce",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "meterOption",
+    "fr": "Mètre",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierProductPurchasePrice",
+    "fr": "Prix d'achat (DA) *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductSalePrice",
+    "fr": "Prix (DA) *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductStock",
+    "fr": "Stock *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductMinStock",
+    "fr": "Stock minimum",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "supplierProductFor",
+    "fr": "Fournisseur",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "batchNumberLabel",
+    "fr": "N° de lot",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "expiryDateLabel",
+    "fr": "Date de péremption",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "packConversionToggle",
+    "fr": "Ce produit peut être ouvert en unités",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "packUnitSubName",
+    "fr": "Nom de l’unité (sous-produit)",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "packUnitNameSuggestionHint",
+    "fr": "Une suggestion est proposée automatiquement — modifiable",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "packConversionUnitsPerPack",
+    "fr": "Unités par paquet",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "packUnitPrice",
+    "fr": "Prix unité (DA)",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "packUnitPriceHint",
+    "fr": "À saisir (ex : prix du paquet ÷ unités)",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "imageLabel",
+    "fr": "Image du produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "imageHint",
+    "fr": "JPG, PNG, GIF, WebP • Max 2 Mo",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierProductSave",
+    "fr": "💾 Enregistrer le produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "barcodeGenerateError",
+    "fr": "⚠️ Impossible de générer un code-barres unique. Veuillez en saisir un.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "noSupplierOption",
+    "fr": "-- Aucun fournisseur --",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "standaloneAddProductTitle",
+    "fr": "Ajouter un produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "standaloneSupplierLabel",
+    "fr": "Fournisseur (optionnel)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "productPlaceholder",
+    "fr": "🔍 Produit...",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "fullName",
+    "fr": "Nom complet *",
+    "usedIn": [
+      "js/suppliers/suppliers.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "qtyPlaceholder",
+    "fr": "Qté",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "pricePlaceholder",
+    "fr": "Prix unit.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "removeItemTitle",
+    "fr": "Retirer",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "selectSupplier",
+    "fr": "⚠️ Veuillez sélectionner un fournisseur",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "selectDate",
+    "fr": "⚠️ Veuillez sélectionner une date",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "addAtLeastOneItem",
+    "fr": "⚠️ Ajoutez au moins un article",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "confirmSaveReception",
+    "fr": "📦 Enregistrer la réception de {{count}} article(s) ?\n\nTotal: {{total}} DA\n\nLe stock sera automatiquement mis à jour.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionEdited",
+    "fr": "✅ Réception modifiée",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "itemsAddedToStock",
+    "fr": "article(s) ajoutés au stock",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionErrorToast",
+    "fr": "❌ Erreur lors de l'enregistrement",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receiptDeleteConfirm",
+    "fr": "⚠️ Supprimer cet enregistrement de réception ?\n\nLe stock ne sera pas décrémenté automatiquement.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionDeleted",
+    "fr": "✅ Réception supprimée",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "cancelEditReception",
+    "fr": "Annuler la modification",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "aboveThreshold",
+    "fr": "Tous les stocks sont au-dessus du seuil",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "remainingCount",
+    "fr": "restant(s)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "thresholdLabel",
+    "fr": "/ seuil: ",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "errorTitle",
+    "fr": "Erreur",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionItemDeleted",
+    "fr": "Produit retiré de la facture.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserTitle",
+    "fr": "Produit non trouvé",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserExisting",
+    "fr": "➕ Ajouter un produit existant",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserExistingDesc",
+    "fr": "Sélectionner parmi le catalogue complet.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserNew",
+    "fr": "🆕 Créer un nouveau produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserNewDesc",
+    "fr": "Le produit sera créé à la sauvegarde.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserSearchPlaceholder",
+    "fr": "Rechercher un produit...(nom, code-barres)",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserNewName",
+    "fr": "Nom du produit *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserNewBarcode",
+    "fr": "Code-barres *",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserNewPrice",
+    "fr": "Prix d'achat",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserAdd",
+    "fr": "✅ Ajouter à la facture",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "receptionChooserNewHint",
+    "fr": "Ce produit sera enregistré dans le catalogue.",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "noProductItem",
+    "fr": "Aucun produit",
+    "usedIn": [
+      "js/suppliers/suppliers.js"
+    ]
+  },
+  {
+    "key": "askCustomerTitle",
+    "fr": "👤 Choisir un client",
+    "usedIn": [
+      "js/transactions/customer-ask.js"
+    ]
+  },
+  {
+    "key": "askCustomerSubtitle",
+    "fr": "Cette vente sera enregistrée sans client si vous continuez.",
+    "usedIn": [
+      "js/transactions/customer-ask.js"
+    ]
+  },
+  {
+    "key": "searchCustomer",
+    "fr": "🔍 Rechercher un client...",
+    "usedIn": [
+      "js/transactions/customer-ask.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "continueWithoutCustomer",
+    "fr": "Continuer sans client",
+    "usedIn": [
+      "js/transactions/customer-ask.js"
+    ]
+  },
+  {
+    "key": "payCash",
+    "fr": "💵 Espèces",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "payCheck",
+    "fr": "📝 Chèque",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "checkNumber",
+    "fr": "N° Chèque :",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "bankName",
+    "fr": "Banque :",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "ccpNumber",
+    "fr": "N° CCP :",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "referenceLabel",
+    "fr": "Référence :",
+    "usedIn": [
+      "js/transactions/payment.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "baridiMobNumber",
+    "fr": "N° BaridiMob :",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "payCredit",
+    "fr": "🔴 Crédit (dette)",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "paid",
+    "fr": "✅ Payé",
+    "usedIn": [
+      "js/transactions/payment.js",
+      "js/transactions/print.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "creditSaleLabel",
+    "fr": "⚠️ Vente à crédit (dette)",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "creditSaleDesc",
+    "fr": "Le montant total sera enregistré comme dette du client.",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "creditSaleNeedsClient",
+    "fr": "Un client doit être sélectionné pour cette option.",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "payCashShort",
+    "fr": "Espèces",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "paymentPaidLabel",
+    "fr": "✅ Payé — {{method}}",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "paymentPartialLabel",
+    "fr": "⏳ Partiel — {{method}}",
+    "usedIn": [
+      "js/transactions/payment.js"
+    ]
+  },
+  {
+    "key": "returnRefundLabel",
+    "fr": "Remboursement",
+    "usedIn": [
+      "js/transactions/print.js",
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "receiptReturnStatus",
+    "fr": "Retour",
+    "usedIn": [
+      "js/transactions/print.js"
+    ]
+  },
+  {
+    "key": "notPaid",
+    "fr": "❌ Non Payé",
+    "usedIn": [
+      "js/transactions/print.js"
+    ]
+  },
+  {
+    "key": "noArticlesPrint",
+    "fr": "❌ Aucun article à imprimer",
+    "usedIn": [
+      "js/transactions/print.js"
+    ]
+  },
+  {
+    "key": "printSent",
+    "fr": "🖨️ Impression envoyée !",
+    "usedIn": [
+      "js/transactions/print.js"
+    ]
+  },
+  {
+    "key": "error",
+    "fr": "❌ Erreur",
+    "usedIn": [
+      "js/transactions/print.js"
+    ]
+  },
+  {
+    "key": "promoManagement",
+    "fr": "🏷️ Gestion des Promotions",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoName",
+    "fr": "Nom de la promotion *",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoNamePlaceholder",
+    "fr": "ex: Soldes 2025",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoType",
+    "fr": "Type de promotion",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoPercentage",
+    "fr": "Pourcentage (%)",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoFixed",
+    "fr": "Montant fixe ({{currency}})",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoBuyXGetY",
+    "fr": "Achetez X, Obtenez Y Gratuit",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoTiered",
+    "fr": "Réduction par quantité (Achetez ≥ N)",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoCartPercentage",
+    "fr": "Réduction % sur total (min. achat)",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoCartFixed",
+    "fr": "Réduction fixe sur total (min. achat)",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoValue",
+    "fr": "Valeur (%)",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoBuyQty",
+    "fr": "Achetez (X) *",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoGetQty",
+    "fr": "Obtenez Gratuit (Y) *",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoMinQty",
+    "fr": "Quantité minimale (N) *",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoMinAmount",
+    "fr": "Montant minimum ({{currency}}) *",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoScope",
+    "fr": "Portée",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoAllProducts",
+    "fr": "Tous les produits",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoCategory",
+    "fr": "Catégorie spécifique",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoProduct",
+    "fr": "Produit spécifique (barcode)",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoSupplier",
+    "fr": "Fournisseur spécifique",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoClient",
+    "fr": "Client spécifique",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoPriceMin",
+    "fr": "Prix ≥ ({{currency}})",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoPriceMax",
+    "fr": "Prix ≤ ({{currency}})",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoScopeValue",
+    "fr": "Valeur de la portée",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoStartDate",
+    "fr": "Date début",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoEndDate",
+    "fr": "Date fin",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoSave",
+    "fr": "💾 Enregistrer",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoClear",
+    "fr": "Effacer",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoList",
+    "fr": "📋 Liste des Promotions",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoNoPromotions",
+    "fr": "Aucune promotion créée",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoBuyPrefix",
+    "fr": "Achetez ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoFreeSuffix",
+    "fr": " offert ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoTieredSuffix",
+    "fr": " si qty ≥ ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoCartPrefix",
+    "fr": "si total ≥ ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoCartPercentSuffix",
+    "fr": " sur le total",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoCartFixedSuffix",
+    "fr": " sur le total",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoLabelAll",
+    "fr": "Tous",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoLabelCat",
+    "fr": "Cat: ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoLabelProd",
+    "fr": "Prod: ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoLabelSupplier",
+    "fr": "Fourn: ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoLabelClient",
+    "fr": "Client: ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoLabelPriceMin",
+    "fr": "Prix ≥ ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoLabelPriceMax",
+    "fr": "Prix ≤ ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoActive",
+    "fr": "Actif",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoInactive",
+    "fr": "Inactif",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoTypeLabel",
+    "fr": "Type: ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoScopePrefix",
+    "fr": " | Portée: ",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoEditBtn",
+    "fr": "✏️ Modifier",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoScopePlaceholder",
+    "fr": "Nom de catégorie ou barcode",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoNameRequired",
+    "fr": "⚠️ Nom requis",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoInvalidPercent",
+    "fr": "⚠️ Pourcentage invalide (1-100)",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoInvalidAmount",
+    "fr": "⚠️ Montant invalide",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoInvalidQtyXY",
+    "fr": "⚠️ Quantités X/Y invalides",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoInvalidMinQty",
+    "fr": "⚠️ Quantité minimale invalide",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoInvalidMinAmount",
+    "fr": "⚠️ Montant minimum invalide",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoScopeValueRequired",
+    "fr": "⚠️ Valeur de portée requise",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoUpdated",
+    "fr": "✅ Promotion mise à jour",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoCreated",
+    "fr": "✅ Promotion créée",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoUpdate",
+    "fr": "💾 Mettre à jour",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoDeleteConfirm",
+    "fr": "⚠️ Supprimer cette promotion ?",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "promoDeleted",
+    "fr": "✅ Promotion supprimée",
+    "usedIn": [
+      "js/transactions/promotions.js"
+    ]
+  },
+  {
+    "key": "returnsDisabled",
+    "fr": "Les retours sont désactivés dans les paramètres",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsPermissionDenied",
+    "fr": "Permission refusée : retours non autorisés pour ce compte",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnNoOriginalSale",
+    "fr": "Aucun achat antérieur trouvé pour {name} — retour autorisé",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnQtyClamped",
+    "fr": "Quantité ajustée : {requested} → {available} (maximum vendu)",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnValidateBtn",
+    "fr": "↩️ Valider le retour",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "completeSale",
+    "fr": "✅ Finaliser la vente",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnCancelMode",
+    "fr": "✖ Annuler le retour",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "btnReturn",
+    "fr": "↩️ Retour",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnFailedMsg",
+    "fr": "Erreur retour : {error}",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "dayLockedMsg",
+    "fr": "⚠️ La journée est clôturée (rapport Z). Aucune vente possible.",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "returnCompletedMsg",
+    "fr": "Retour enregistré - {total} {currency} remboursés",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnRestoreBlocked",
+    "fr": "Impossible de restaurer une vente de type retour",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnEditBlocked",
+    "fr": "Impossible de modifier une vente de type retour",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnDeleteBlocked",
+    "fr": "Impossible de supprimer une vente de type retour",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "errorFetchingSales",
+    "fr": "❌ Échec de la récupération des ventes",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsSearchEmpty",
+    "fr": "Aucun retour ne correspond à la recherche",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsHistoryEmpty",
+    "fr": "Aucun retour enregistre",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnReasonDefective",
+    "fr": "Défectueux",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnReasonChange",
+    "fr": "Changement",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnReasonError",
+    "fr": "Erreur",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnReasonOther",
+    "fr": "Autre",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnsHistoryId",
+    "fr": "N°",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsDeleteBtn",
+    "fr": "Supprimer",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "product",
+    "fr": "Produit",
+    "usedIn": [
+      "js/transactions/returns.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnsHistoryRefundTotal",
+    "fr": "Total remboursé",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsHistoryNotFound",
+    "fr": "Retour introuvable",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsDeleteConfirm",
+    "fr": "Supprimer ce retour ?\n\nLe stock sera décrémenté en conséquence.",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsDeleted",
+    "fr": "✅ Retour supprimé",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsDeleteFailed",
+    "fr": "❌ Échec de la suppression du retour",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsDeleteAllConfirm",
+    "fr": "Supprimer les {count} retours enregistrés ?\n\nLe stock sera décrémenté en conséquence.",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "returnsAllDeleted",
+    "fr": "✅ Retours supprimés",
+    "usedIn": [
+      "js/transactions/returns.js"
+    ]
+  },
+  {
+    "key": "cartEmpty",
+    "fr": "❌ Panier vide !",
+    "usedIn": [
+      "js/transactions/transaction.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "saleCreditNeedsClient",
+    "fr": "⚠️ La vente à crédit nécessite un client sélectionné",
+    "usedIn": [
+      "js/transactions/transaction.js",
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "productNotFound",
+    "fr": "❌ Produit \"{{name}}\" introuvable",
+    "usedIn": [
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "quickCustomerBtn",
+    "fr": "⚡ Client rapide",
+    "usedIn": [
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "transactionCompleteMsg",
+    "fr": "✅ Transaction complète ! Total: {{total}} {{currency}} | Profit: {{profit}} {{currency}}",
+    "usedIn": [
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "debtRecordedMsg",
+    "fr": "⚠️ Vente enregistrée - Dette: {{total}} {{currency}}",
+    "usedIn": [
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "statusPartial",
+    "fr": "Partiel",
+    "usedIn": [
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "statusCredit",
+    "fr": "Crédit",
+    "usedIn": [
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "transactionFailed",
+    "fr": "❌ Échec de la transaction: {{error}}",
+    "usedIn": [
+      "js/transactions/transaction.js"
+    ]
+  },
+  {
+    "key": "variantFor",
+    "fr": "Variante pour {{name}}",
+    "usedIn": [
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "noVariants",
+    "fr": "Aucune variante pour ce produit",
+    "usedIn": [
+      "js/transactions/variants.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantDeleteConfirm",
+    "fr": "Supprimer la variante « {{name}} » ?",
+    "usedIn": [
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "variantDeleted",
+    "fr": "Variante supprimée",
+    "usedIn": [
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "variantSaved",
+    "fr": "Variante enregistrée",
+    "usedIn": [
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "chooseVariant",
+    "fr": "Choisir une variante",
+    "usedIn": [
+      "js/transactions/variants.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantAddedToCart",
+    "fr": "{{name}} ({{variant}}) ajouté au panier",
+    "usedIn": [
+      "js/transactions/variants.js"
+    ]
+  },
+  {
+    "key": "purchaseCostLabel",
+    "fr": "Coût d'achat:",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "noReportToPrint",
+    "fr": "❌ Aucun rapport à imprimer",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "zReportPrintSent",
+    "fr": "🖨️ Rapport Z envoyé à l'imprimante",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "zReportAlreadyClosed",
+    "fr": "⚠️ La journée d'aujourd'hui est déjà clôturée",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "zReportNoSales",
+    "fr": "⚠️ Aucune vente enregistrée aujourd'hui.\n\nVoulez-vous quand même générer un rapport Z vide ?",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "zReportClosingConfirm",
+    "fr": "🔒 Clôture de caisse — {{count}} vente(s) aujourd'hui\n\nCela va :\n  1. Générer le Rapport Z\n  2. Verrouiller les ventes du jour (pas de suppression/modification)\n  3. Imprimer le rapport\n\nContinuer ?",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "zReportGenerating",
+    "fr": "⏳ Génération du rapport Z...",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "zReportDone",
+    "fr": "✅ Rapport Z généré et journée verrouillée !",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "zReportError",
+    "fr": "❌ Erreur lors de la clôture: ",
+    "usedIn": [
+      "js/transactions/zreport.js"
+    ]
+  },
+  {
+    "key": "btnContextColor",
+    "fr": "Couleur",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShow",
+    "fr": "Afficher le bouton",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextHide",
+    "fr": "Masquer le bouton",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShortcutSet",
+    "fr": "Appuyez sur une touche pour définir le raccourci (la même touche le retire)",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShortcutRemove",
+    "fr": "Effacer le raccourci",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextLarge",
+    "fr": "Bouton agrandi",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextHiddenRestored",
+    "fr": "Bouton réaffiché",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShortcut",
+    "fr": "Raccourci clavier",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextHiddenTitle",
+    "fr": "Boutons masqués",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextHiddenNone",
+    "fr": "Aucun bouton masqué",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShortcutEsc",
+    "fr": "Échap : annuler",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnCustomNone",
+    "fr": "Aucun bouton personnalisé — cliquez droit sur un bouton pour le personnaliser",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnCustomHidden",
+    "fr": "Masqué",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnCustomRestore",
+    "fr": "👁 Réafficher",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnCustomResetOne",
+    "fr": "↺ Réinitialiser",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnCustomResetAllDone",
+    "fr": "Boutons réinitialisés",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShortcutCancel",
+    "fr": "Raccourci annulé",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShortcutCleared",
+    "fr": "Raccourci retiré",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "btnContextShortcutSaved",
+    "fr": "Raccourci enregistré",
+    "usedIn": [
+      "js/views/button-context.js"
+    ]
+  },
+  {
+    "key": "classicSearch",
+    "fr": "Recherche",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicQuickCart",
+    "fr": "⚡ Client rapide",
+    "usedIn": [
+      "js/views/classic-pos.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicClient",
+    "fr": "Client",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicClearCart",
+    "fr": "Vider panier",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicExit",
+    "fr": "Quitter",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicCash",
+    "fr": "Espèces",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicCheck",
+    "fr": "Chèque",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicCredit",
+    "fr": "Crédit",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicDiscountPct",
+    "fr": "Remise %",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicDiscountAmount",
+    "fr": "Remise montant",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicFreePrice",
+    "fr": "Prix libre",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicSetQty",
+    "fr": "Qté libre",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicSelectRowFirst",
+    "fr": "Sélectionnez d’abord un article",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicSearchPlaceholder",
+    "fr": "Rechercher un produit...",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicSearchNoResult",
+    "fr": "Aucun résultat",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicDecimalHint",
+    "fr": "Valeur décimale acceptée (ex : 2.5)",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicReducedPrice",
+    "fr": "Réduit",
+    "usedIn": [
+      "js/views/classic-pos.js",
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicAllCat",
+    "fr": "Tous",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "classicNoProducts",
+    "fr": "Aucun produit",
+    "usedIn": [
+      "js/views/classic-pos.js"
+    ]
+  },
+  {
+    "key": "pageTitle",
+    "fr": "Vollar",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "lockTitle",
+    "fr": "Sélectionnez votre profil",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "back",
+    "fr": "← Retour",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryCodePath",
+    "fr": "Code de récupération",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryAdminPath",
+    "fr": "Réinitialiser par un administrateur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "scannerIndicatorTitle",
+    "fr": "Scanner prêt - Double-clic pour réinitialiser",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "userSwitchTitle",
+    "fr": "Changer d'utilisateur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "navSettings",
+    "fr": "⚙️ Paramètres",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicCartTitle",
+    "fr": "Panier — Caisse",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "qty",
+    "fr": "Qté",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "subtotal",
+    "fr": "Sous-total (DA)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicEdit",
+    "fr": "Éditer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicDelete",
+    "fr": "Effacer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicQuickTotal",
+    "fr": "Total rapide",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicCatTitle",
+    "fr": "Produits rapides",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicThisSale",
+    "fr": "Montant de la vente",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicTendered",
+    "fr": "Tendue",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicLastSale",
+    "fr": "Dernière vente",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicChange",
+    "fr": "Monnaie",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicPay",
+    "fr": "PAYER",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicVoid",
+    "fr": "ANN",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicPrint",
+    "fr": "IMPRIMER",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "classicTicket",
+    "fr": "TICKET",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "btnPrintDirect",
+    "fr": "⚡ Impression directe",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "customer",
+    "fr": "Client:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "newCustomer",
+    "fr": "➕ Nouveau",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "manualBarcodePlaceholder",
+    "fr": "🔍 Code-barres manuel",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "btnAdd",
+    "fr": "🔍 Ajouter",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "cashSessionTitle",
+    "fr": "Session de caisse",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "zReportBtn",
+    "fr": "Clôture de caisse (Z)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "scannerReady",
+    "fr": "Scanner actif",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "downloadBackup",
+    "fr": "💾 Télécharger la sauvegarde",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "fastDepositClient",
+    "fr": "➕ Déposer client",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "barcode",
+    "fr": "Code-barres",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "unit",
+    "fr": "Unité",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "reducedPrice",
+    "fr": "Prix réduit",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "quickClient",
+    "fr": "⚡ Client rapide",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "quickProducts",
+    "fr": "🛍️ Produits rapides",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "total",
+    "fr": "Total",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "subtotalLabel",
+    "fr": "Sous-total",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "discountPromo",
+    "fr": "🏷️ Remise (Promo)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "transactionSummary",
+    "fr": "🧾 Résumé de la Transaction",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "paymentSection",
+    "fr": "💵 Paiement",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "amountPaid",
+    "fr": "Montant payé (DA):",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "remaining",
+    "fr": "Reste à payer:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "paymentStatus",
+    "fr": "Statut de paiement:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "fastClientsTitle",
+    "fr": "Clients en attente",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "cashBlockTitle",
+    "fr": "Espèces",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "receivedMoney",
+    "fr": "Montant reçu (DA)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "changeDue",
+    "fr": "Monnaie à rendre",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "btnPrint",
+    "fr": "🖨️ Imprimer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "printer",
+    "fr": "🖨️ Imprimante:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "printerReady",
+    "fr": "✅ Prêt",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnReasonLabel",
+    "fr": "Motif du retour",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnModeHint",
+    "fr": "↩️ Mode retour actif — scannez les articles à retourner",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "stockManagementTitle",
+    "fr": "📦 Stock",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "categoryManagement",
+    "fr": "🏷️ Gestion des Catégories",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "newCategoryInputPlaceholder",
+    "fr": "Nom de la nouvelle catégorie",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "addCategory",
+    "fr": "➕ Ajouter",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "loadingCategories",
+    "fr": "Chargement des catégories...",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnsHistoryTitle",
+    "fr": "📋 Historique des retours",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnsDeleteAll",
+    "fr": "🗑 Tout supprimer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "returnsSearchPlaceholder",
+    "fr": "Rechercher un retour (article, code-barres, n°)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "loading",
+    "fr": "Chargement...",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "searchProductPlaceholder",
+    "fr": "Rechercher un produit (nom, code-barres, catégorie, référence)...",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "clearSearch",
+    "fr": "✕ Effacer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableImage",
+    "fr": "Image",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableCategory",
+    "fr": "Catégorie",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableUnit",
+    "fr": "Unité",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableProfitUnit",
+    "fr": "Profit/unité",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableMargin",
+    "fr": "Marge",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableActions",
+    "fr": "Actions",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "noProductsInCatalog",
+    "fr": "Aucun produit dans le catalogue",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "customerManagement",
+    "fr": "👤 Gestion des Clients",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "phone",
+    "fr": "Téléphone",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "address",
+    "fr": "Adresse",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "saveCustomer",
+    "fr": "💾 Enregistrer le client",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "clearForm",
+    "fr": "Effacer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "deleteAllCustomers",
+    "fr": "⚠️ Supprimer tous les clients",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierFormTitle",
+    "fr": "Ajouter / modifier un fournisseur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierNameLabel",
+    "fr": "Nom du fournisseur *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierPhone",
+    "fr": "Téléphone",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierAddress",
+    "fr": "Adresse",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierEmail",
+    "fr": "Email (optionnel)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierNif",
+    "fr": "NIF / NIS (optionnel)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierNifPlaceholder",
+    "fr": "Numéro fiscal",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "save",
+    "fr": "💾 Enregistrer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "lowStockPanelTitle",
+    "fr": "⚠️ Stock bas",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierSearchPlaceholder",
+    "fr": "🔍 Rechercher un fournisseur...",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "addProductWithoutSupplier",
+    "fr": "➕ Nouveau produit",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "noSuppliers",
+    "fr": "Aucun fournisseur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseTitle",
+    "fr": "💸 Gestion des Dépenses",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseSubtitle",
+    "fr": "Suivez, maîtrisez et optimisez vos sorties d'argent.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseExportCsv",
+    "fr": "📤 Exporter CSV",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseToday",
+    "fr": "Aujourd'hui",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseTotal",
+    "fr": "Total dépenses",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseAmount",
+    "fr": "Montant (DA) *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseCategory",
+    "fr": "Catégorie *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expensePaymentMethod",
+    "fr": "Moyen de paiement",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseBeneficiary",
+    "fr": "Bénéficiaire / Fournisseur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseBeneficiaryPlaceholder",
+    "fr": "ex: SONELGAZ, fournisseur...",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseRecurFrequency",
+    "fr": "🔁 Récurrence",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseRecurNone",
+    "fr": "Une seule fois",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseRecurWeeklyDays",
+    "fr": "Jours de la semaine :",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseRecurMonthlyDay",
+    "fr": "Jour du mois :",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseDescription",
+    "fr": "Description",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseDescriptionPlaceholder",
+    "fr": "Détail de la dépense (optionnel)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseAffectProfit",
+    "fr": "➗ Déduire les dépenses du profit net (analytics + rapport Z)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseCategoriesTitle",
+    "fr": "🗂️ Catégories",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseNewCategoryPlaceholder",
+    "fr": "Nouvelle catégorie...",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseDayTitle",
+    "fr": "📅 Dépenses d'un jour précis",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseDayToday",
+    "fr": "Aujourd'hui",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "expenseHistoryTitle",
+    "fr": "📋 Historique des dépenses",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "settingsTitle",
+    "fr": "⚙️ Paramètres",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "settingsSubtitle",
+    "fr": "Configuration du système",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "settingsBusinessDomain",
+    "fr": "🏢 Type d'activité",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "settingsBusinessDomainHelp",
+    "fr": "Adapte les tableaux et rapports analytiques au type d'activité (affichage du stock, des dettes et des libellés).",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "businessDomainRetail",
+    "fr": "Magasin / Commerce de détail",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "businessDomainRestaurant",
+    "fr": "Restaurant / Café",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "businessDomainServices",
+    "fr": "Services / Prestations",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "businessDomainWholesale",
+    "fr": "Grossiste / Semi-gros",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "languageTitle",
+    "fr": "Langue de l'interface",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "languageHelp",
+    "fr": "Changez la langue sans perdre le panier en cours.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "languageFrench",
+    "fr": "Français",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "languageArabic",
+    "fr": "العربية",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "quickBoxesEnabled",
+    "fr": "Produits rapides (26 cases)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "quickBoxesEnabledDesc",
+    "fr": "Affiche une rangée de 26 produits rapides en bas de la caisse. Cliquez sur une case vide (+) pour choisir un produit ; clic droit sur une case pleine pour la modifier ou la vider.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupPanelSubtitle",
+    "fr": "Sauvegarde automatique, export horaire, copie de sûreté, restauration",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupAutoToggle",
+    "fr": "Activer auto-backup",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupDestLabel",
+    "fr": "Emplacement des sauvegardes",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "autoBackupPickBtn",
+    "fr": "📁 Choisir le dossier",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideAuto",
+    "fr": "💡 Recommandé : laissez cette option activée. Après chaque vente ou modification, une copie de vos données est créée automatiquement dans le dossier que vous choisissez ci-dessous.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "hourlyExportCardTitle",
+    "fr": "Export Horaire",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "hourlyExport",
+    "fr": "Export automatique",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "hourlyExportFolder",
+    "fr": "Dossier d export",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "hourlyExportPickFolderBtn",
+    "fr": "📁 Choisir le dossier d export",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "hourlyExportInterval",
+    "fr": "Intervalle (min)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "hourlyExportRetention",
+    "fr": "Rétention (jours)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideHourly",
+    "fr": "💡 L'export horaire écrit un fichier export_AAAA-MM-JJ_HH-MM.json à l'intervalle choisi. Ces fichiers contiennent toute la base : produits, ventes, clients et réglages.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideFolder",
+    "fr": "💡 Dossier principal : toutes les sauvegardes et exports y sont écrits. Choisissez un emplacement stable pour retrouver vos données même si le poste doit être réinstallé.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideRetention",
+    "fr": "💡 Intervalle : fréquence des exports. Rétention : nombre de jours de fichiers conservés — les plus anciens sont supprimés automatiquement pour ne pas saturer le disque.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupMirrorCardTitle",
+    "fr": "Copie de sûreté (dossier secondaire)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupMirror",
+    "fr": "Dossier secondaire (copie de sûreté)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupMirrorPickBtn",
+    "fr": "📁 Choisir",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupMirrorClearBtn",
+    "fr": "Retirer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideMirror",
+    "fr": "💡 Copie de sûreté : une seconde copie de chaque sauvegarde est écrite dans ce dossier supplémentaire (clé USB, second disque). Protège contre la perte du disque principal.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramCardTitle",
+    "fr": "Sauvegarde Telegram",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramToggle",
+    "fr": "Envoyer les sauvegardes sur Telegram",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramTokenLabel",
+    "fr": "Jeton du bot (BotFather)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramShow",
+    "fr": "Afficher",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramChatLabel",
+    "fr": "Identifiant du chat",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramDetect",
+    "fr": "Détecter",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramIntervalLabel",
+    "fr": "Intervalle d’envoi",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramIntervalOff",
+    "fr": "Désactivé (fermeture uniquement)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramOnClose",
+    "fr": "Envoyer à la fermeture",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramTestBtn",
+    "fr": "🔗 Tester la connexion",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramSendNow",
+    "fr": "📨 Envoyer maintenant",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "telegramGuide",
+    "fr": "💡 Version bureau uniquement. Créez un bot avec @BotFather, envoyez-lui /start, collez le jeton ici puis cliquez sur « Détecter » pour récupérer l’identifiant du chat. Une sauvegarde est envoyée sur Telegram à la fermeture de l’application et à l’intervalle choisi.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupShutdownCardTitle",
+    "fr": "Sauvegarde à la fermeture",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupShutdownStatus",
+    "fr": "🟢 Toujours active : une copie backup_SHUTDOWN est écrite à chaque fermeture normale de l'application.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "shutdownDestLabel",
+    "fr": "Emplacement",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "shutdownRetentionLabel",
+    "fr": "Les 30 plus récentes sauvegardes sont conservées.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideShutdown",
+    "fr": "💡 À chaque fermeture normale de l'application, une copie nommée backup_SHUTDOWN_AAAA-MM-JJ_HH-MM.json est enregistrée dans le dossier « Données du POS auto » sur le Bureau. Les 30 plus récentes sauvegardes y sont conservées ; les plus anciennes sont supprimées automatiquement.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupCloudCardTitle",
+    "fr": "Sauvegarde navigateur (dossier)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "cloudToggleName",
+    "fr": "Sauvegarde vers un dossier (navigateur)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideCloud",
+    "fr": "💡 Navigateur uniquement. Dans la version installée, les sauvegardes sont écrites par l'« Export horaire » ci-dessous — ce réglage n'a pas d'effet sur le poste installé.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "manualBackupCardTitle",
+    "fr": "Sauvegarde manuelle",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideManual",
+    "fr": "💡 Faites une sauvegarde manuelle avant une opération importante. « Télécharger » enregistre un fichier .json immédiatement ; « Sauvegarde complète » crée un fichier de sauvegarde complet.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideRestore",
+    "fr": "💡 Restaurer remplace les données actuelles par celles du fichier choisi. La liste « Sauvegardes détectées » (ci-dessous) restaure en un clic, avec validation et annulation automatique en cas d'erreur.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "backupGuideDanger",
+    "fr": "⚠️ Actions irréversibles : les données supprimées sont perdues définitivement. Faites d'abord une sauvegarde manuelle avant d'utiliser ces boutons.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "skipLoginToggleName",
+    "fr": "Désactiver l'écran de connexion",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "skipLoginToggleDesc",
+    "fr": "Ouvre l'application directement sans écran de connexion (utilisateurs/PIN). Désactivé par défaut.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "settingsUpdateSection",
+    "fr": "Mise à jour de l'application",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateMasterToggle",
+    "fr": "Activer les mises à jour pour ce poste",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateMasterDesc",
+    "fr": "Si désactivé, ce poste ne vérifie jamais les mises à jour.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateAutoDownloadToggle",
+    "fr": "Téléchargement automatique",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateAutoDownloadDesc",
+    "fr": "Télécharge et installe automatiquement les mises à jour disponibles",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateSourceOwner",
+    "fr": "Propriétaire GitHub",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateSourceRepo",
+    "fr": "Dépôt GitHub",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateSourceSaveBtn",
+    "fr": "💾 Enregistrer la source",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateStatusLabel",
+    "fr": "Statut des mises à jour",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateCheckNow",
+    "fr": "↻ Vérifier les mises à jour",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "updateInstallNowBtn",
+    "fr": "🚀 Redémarrer et installer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "usersManagement",
+    "fr": "🗣️ Gestion des utilisateurs",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "addUser",
+    "fr": "➕ Ajouter un utilisateur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryPanelTitle",
+    "fr": "🔑 Code de récupération du PIN",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryPanelDesc",
+    "fr": "Permet de réinitialiser le PIN de n'importe quel profil (y compris l'administrateur) depuis l'écran de verrouillage. Régénérer un code invalide l'ancien.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryRegenerate",
+    "fr": "🔄 Régénérer le code",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryCopyBtn",
+    "fr": "📋 Copier le code",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "activityLog",
+    "fr": "📋 Historique des activités",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "viewAllHistory",
+    "fr": "📄 Voir tout l'historique",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "activityHint",
+    "fr": "Consultez toutes les actions effectuées par les utilisateurs. Cliquez sur 📋 dans la liste d'un utilisateur pour voir son historique individuel.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "selfProfileTitle",
+    "fr": "👤 Mon Profil",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "profileNameLabel",
+    "fr": "Nom",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "profileRoleLabel",
+    "fr": "Rôle",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "saveProfile",
+    "fr": "💾 Enregistrer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "changeMyPinBtn",
+    "fr": "🔑 Changer mon PIN",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "editProductModal",
+    "fr": "✏️ Modifier le produit",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "barcodeLabel",
+    "fr": "Code-barres *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "nameLabel",
+    "fr": "Nom du produit *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "categoryLabel",
+    "fr": "Catégorie",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "selectCategoryPrompt",
+    "fr": "-- Sélectionner une catégorie --",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "unitLabel",
+    "fr": "Unité *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "priceLabel",
+    "fr": "Prix (DA) *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "stockLabelInput",
+    "fr": "Stock *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "purchasePriceLabel",
+    "fr": "Prix d'achat (DA) *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "purchasePriceHint",
+    "fr": "Coût d'achat du produit (pour calculer les bénéfices)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "supplierLabel",
+    "fr": "Fournisseur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "noSupplier",
+    "fr": "-- Aucun fournisseur --",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "minStockLabel",
+    "fr": "Stock minimum",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "update",
+    "fr": "💾 Mettre à jour",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "cancelBtn",
+    "fr": "Annuler",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "manageVariants",
+    "fr": "🎨 Gérer les variantes",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantName",
+    "fr": "Nom de la variante",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantType",
+    "fr": "Type",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantTypeColor",
+    "fr": "Couleur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantTypeSize",
+    "fr": "Taille",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantTypeOther",
+    "fr": "Autre",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantPrice",
+    "fr": "Prix (optionnel)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantStock",
+    "fr": "Stock (optionnel)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantBarcode",
+    "fr": "Code-barres (optionnel)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "scanVariantBarcode",
+    "fr": "Scanner le code-barres de la variante",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "variantSave",
+    "fr": "💾 Enregistrer la variante",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "packConversionModalTitle",
+    "fr": "📦 Ouvrir un paquet",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "packConversionQuantity",
+    "fr": "Nombre de paquets",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "customerDetailTitle",
+    "fr": "👤 Client",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "phoneLabel",
+    "fr": "Téléphone:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "addressLabel",
+    "fr": "Adresse:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "registrationDateLabel",
+    "fr": "Date d'inscription:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "totalDebtLabel",
+    "fr": "Dette totale:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "partialPayment",
+    "fr": "💰 Paiement Partiel",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "amountToPay",
+    "fr": "Montant à payer (DA):",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "remainingAfterPayment",
+    "fr": "Dette restante après paiement:",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "applyPartialPayment",
+    "fr": "💰 Appliquer le paiement partiel",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "debtHistoryTitle",
+    "fr": "📋 Historique des dettes",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableHeaderDate",
+    "fr": "Date",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableHeaderArticles",
+    "fr": "Articles",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "tableHeaderStatut",
+    "fr": "Statut",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "payDebtsBtn",
+    "fr": "💰 Payer les dettes sélectionnées",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "newUserTitle",
+    "fr": "➕ Nouvel utilisateur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "userFullName",
+    "fr": "Nom complet *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "userPinLabel",
+    "fr": "PIN (4-6 chiffres) *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "userRoleLabel",
+    "fr": "Rôle *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "roleCaissier",
+    "fr": "Caissier",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "roleGerant",
+    "fr": "Gérant",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "roleAdmin",
+    "fr": "Administrateur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "forcePinChangeLabel",
+    "fr": "🔑 Forcer le changement de PIN à la prochaine connexion",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "permissionsLabel",
+    "fr": "🔐 Permissions personnalisées",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "permissionsOptionalLabel",
+    "fr": "(optionnel)",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "permissionsHintLabel",
+    "fr": "Laissez vide pour utiliser les permissions par défaut du rôle.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "saveUserBtn",
+    "fr": "💾 Enregistrer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "pinChangeTitle",
+    "fr": "🔑 Changer le PIN de ",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "newPinLabel",
+    "fr": "Nouveau PIN (4-6 chiffres) *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "changePinBtn",
+    "fr": "💾 Changer le PIN",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "adminPinConfirmTitle",
+    "fr": "🔐 Confirmation Admin requise",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "adminPinSubtitle",
+    "fr": "Entrez le PIN d'un administrateur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryCodeTitle",
+    "fr": "🔑 Code de récupération",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryCodeSubtitle",
+    "fr": "Entrez le code de récupération du magasin pour réinitialiser le PIN du profil sélectionné.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryCodePlaceholder",
+    "fr": "Ex : ABCD EFGH JKLM",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "recoveryEnterBtn",
+    "fr": "Valider le code",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "mandatoryPinTitle",
+    "fr": "🔑 Changement de PIN obligatoire",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "mandatoryPinDesc",
+    "fr": "Votre PIN par défaut (0000) doit être changé pour des raisons de sécurité.",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "confirmPinLabel",
+    "fr": "Confirmer le PIN *",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "welcomeRecoveryTitle",
+    "fr": "🔐 Code de récupération",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "welcomeRecoveryDesc",
+    "fr": "Voici le code de récupération de votre caisse. Conservez-le précieusement (notez-le sur papier) : il permet de réinitialiser n'importe quel PIN si vous êtes bloqué(e).",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "welcomeRecoveryDone",
+    "fr": "✅ J'ai noté le code",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditLogTitle",
+    "fr": "📋 Journal d'audit",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditFilterAllUsers",
+    "fr": "Tous les utilisateurs",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditFilterAllActions",
+    "fr": "Toutes les actions",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditFilterBtn",
+    "fr": "🔍 Filtrer",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditDateHeader",
+    "fr": "Date",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditUserHeader",
+    "fr": "Utilisateur",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditActionHeader",
+    "fr": "Action",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditDetailsHeader",
+    "fr": "Détails",
+    "usedIn": [
+      "index.html"
+    ]
+  },
+  {
+    "key": "auditLoading",
+    "fr": "Chargement...",
+    "usedIn": [
+      "index.html"
+    ]
+  }
+]
