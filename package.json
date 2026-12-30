@@ -1,6 +1,6 @@
 {
-  "name": "vollar-pos-mehna",
-  "version": "2.0.60",
+  "name": "vollar-pos-client",
+  "version": "2.0.61",
   "description": "Vollar POS — Caisse pour magasin",
   "main": "electron/main.js",
   "author": "Vollar",
@@ -22,9 +22,9 @@
     "playwright": "^1.66.1"
   },
   "build": {
-    "appId": "com.vollar.pos.mehna",
-    "productName": "Vollar POS Mehna",
-    "artifactName": "Vollar-POS-Mehna-Setup-${version}.${ext}",
+    "appId": "com.vollar.pos.client",
+    "productName": "Vollar POS",
+    "artifactName": "Vollar-POS-Setup-${version}.${ext}",
     "asar": true,
     "files": [
       "index.html",
@@ -44,7 +44,7 @@
     "publish": {
       "provider": "github",
       "owner": "akerm1",
-      "repo": "mehna-version"
+      "repo": "vollar-pos-updates"
     },
     "win": {
       "target": [

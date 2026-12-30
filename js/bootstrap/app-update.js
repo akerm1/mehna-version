@@ -181,6 +181,9 @@ function _applyDesktopVisibility() {
 }
 
 function initAppUpdate() {
+    // Settings > Système: show the installed app version (no update UI/toasts).
+    const versionEl = document.getElementById('settings-app-version');
+    if (versionEl) versionEl.textContent = APP_VERSION;
     // Silent-update build: no Settings > Update card, no status events, no toasts.
     return;
     _applyDesktopVisibility();

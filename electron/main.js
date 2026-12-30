@@ -18,7 +18,7 @@ const { ServerApi, DEFAULT_PORT } = require('./server-api.js');
 
 // Separate installation/userData from the original Vollar POS while keeping
 // the same visible POS branding and desktop/Start Menu shortcut ("Vollar POS").
-app.setPath('userData', path.join(app.getPath('appData'), 'vollar-pos-mehna'));
+app.setPath('userData', path.join(app.getPath('appData'), 'vollar-pos-client'));
 
 // === Licence: machine-bound Ed25519, checked here before the window loads ===
 // The private key never leaves tools/keygen.js. No network call, no expiry.

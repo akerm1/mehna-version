@@ -18,7 +18,7 @@ const TAG        = 'v' + VERSION;
 // Output dir: mirror build-release.js (SAMTEX_OUTPUT / VOLLAR_OUTPUT).
 const OUTPUT_DIR = process.env.SAMTEX_OUTPUT || process.env.VOLLAR_OUTPUT || path.join(ROOT, 'release');
 
-const EXE       = path.join(OUTPUT_DIR, `Vollar-POS-Mehna-Setup-${VERSION}.exe`);
+const EXE       = path.join(OUTPUT_DIR, `Vollar-POS-Setup-${VERSION}.exe`);
 const BLOCKMAP  = EXE + '.blockmap';
 const LATEST    = path.join(OUTPUT_DIR, 'latest.yml');
 
